@@ -62,6 +62,9 @@ def build(t):
 
     index = ["# Catalogue", "",
              f"{len(designs):,} designs and {len(apps)} apps. Every entry credits its creator and links to the original post where one is known.", ""]
+    repo = f"https://github.com/{REPO}/blob/main/" if t.wiki else "../"
+    index += [f"Also browse by [tag]({repo}tags/README.md) or [creator]({repo}creators/README.md). "
+              f"Scripts and AI agents should start with [AGENTS.md]({repo}AGENTS.md) and the JSON in [data/]({repo}data/README.md).", ""]
     sidebar = [f"**[Home]({t.page('Home') if t.wiki else 'README.md'})**", "", f"- [Apps]({t.page('Apps')})"]
 
     for s in sections:
@@ -102,7 +105,8 @@ def build(t):
 
     if t.wiki:
         t.write("Home", "\n".join(index).replace("# Catalogue", "# UI Catalogue", 1))
-        t.write("_Sidebar", "\n".join(sidebar))
+        t.write("_Sidebar", "\n".join(sidebar + ["", f"- [Tags]({repo}tags/README.md)", f"- [Creators]({repo}creators/README.md)",
+                                                  f"- [Data for AI agents]({repo}AGENTS.md)"]))
     else:
         t.write("README", "\n".join(index))
 
