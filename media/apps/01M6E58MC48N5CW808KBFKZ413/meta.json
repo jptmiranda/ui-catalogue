@@ -1,0 +1,115 @@
+{
+ "id": "01M6E58MC48N5CW808KBFKZ413",
+ "slug": "uniswap-web",
+ "name": "Uniswap",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "charts",
+  "product detail",
+  "checkout"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/uniswap-web",
+ "screens": [
+  {
+   "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp9qm3qa831enw0ps1-lg-f27135c3.webp",
+   "position": 1,
+   "caption": "Cryptocurrency swap homepage with Sell and Buy inputs, navigation bar, and Connect button."
+  },
+  {
+   "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppr0x9tzpedhhns9bg-lg-62da3a63.webp",
+   "position": 2,
+   "caption": "Swap homepage with an open modal panel displaying available crypto wallet connection options."
+  },
+  {
+   "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppkqqks0pba0qbdd2v-lg-cd80a2e3.webp",
+   "position": 3,
+   "caption": "Token swap trading form displaying Sell and Buy inputs with a connected wallet address in the header."
+  },
+  {
+   "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppyss12dnmemrqtv1j-lg-cd0b0b5e.webp",
+   "position": 4,
+   "caption": "Modal dialog displaying a QR code to connect using the Uniswap mobile app wallet."
+  },
+  {
+   "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp7brp0qjwk3d7jn1t-lg-c93c2d90.webp",
+   "position": 5,
+   "caption": "Token swap trading interface with a floating network warning notification in the bottom right."
+  },
+  {
+   "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp0a9j00zkm7k0psz5-lg-006b7ffe.webp",
+   "position": 6,
+   "caption": "Cryptocurrency swap form with input sell amount and an insufficient balance alert button."
+  },
+  {
+   "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppmxxbfym0y65g32r0-lg-f27e581b.webp",
+   "position": 7,
+   "caption": "Token selection modal dialog displaying a search input and a list of available crypto tokens."
+  },
+  {
+   "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppwexwnjr5453zf9z7-lg-28102c56.webp",
+   "position": 8,
+   "caption": "Swap interface showing a network notification toast in the upper right corner."
+  },
+  {
+   "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pph9vrvqwb078vktew-lg-0565c909.webp",
+   "position": 9,
+   "caption": "Crypto swap widget with a specified sell amount and a prompt to choose a target token."
+  },
+  {
+   "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppktcx9wxvjpz04zkg-lg-f8c22330.webp",
+   "position": 10,
+   "caption": "Select token dialog with skeleton placeholder rows indicating data loading."
+  },
+  {
+   "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppznjtwndjxp5wy2n2-lg-bc5436a3.webp",
+   "position": 11,
+   "caption": "Token selection modal showing quick-pick chips, cross-network options, and a token list."
+  },
+  {
+   "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppkc6whnrr5cvyy0kw-lg-6bb664d4.webp",
+   "position": 12,
+   "caption": "Swap form showing calculated exchange rate between ETH and USDC with a review button."
+  },
+  {
+   "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppebyykqnqg34hd6h2-lg-0d4c6a41.webp",
+   "position": 13,
+   "caption": "Confirmation modal detailing swap amounts, transaction fee, network cost, and a confirm button."
+  },
+  {
+   "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppzf2h5fahmj1vq8tk-lg-4e424add.webp",
+   "position": 14,
+   "caption": "Swap confirmation dialog displaying token amounts, estimated fees, and a confirmation button."
+  },
+  {
+   "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppmqxd1291w1nmdq2b-lg-7f97fac0.webp",
+   "position": 15,
+   "caption": "Swap confirmation modal prompting the user to confirm the transaction in their connected wallet."
+  },
+  {
+   "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp67j5axk5q9newt56-lg-ae0ddf95.webp",
+   "position": 16,
+   "caption": "Expanded swap modal showing transaction breakdown details such as exchange rate and slippage."
+  },
+  {
+   "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp0c315hrg091mw32n-lg-9e58c713.webp",
+   "position": 17,
+   "caption": "Swap confirmation modal with an active wallet menu overlay in the upper corner."
+  },
+  {
+   "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppg801zgkvg5v0gckk-lg-ce218782.webp",
+   "position": 18,
+   "caption": "Token swap form with a pending transaction notification banner in the top right corner."
+  },
+  {
+   "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppjj0mqrjmwg7ear34-lg-6cbbaa19.webp",
+   "position": 19,
+   "caption": "Token swap interface with sell and buy fields and a connected crypto wallet address."
+  },
+  {
+   "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp7gemc9ybcrc1r0xw-lg-6651d07f.webp",
+   "position": 20,
+   "caption": "Cryptocurrency swap form with token selection and an announcement banner for Unichain."
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "id": "01M8D5AFF0HSHVHD89R8JD80F8",
+ "slug": "7-eleven",
+ "name": "7-Eleven",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "order detail",
+  "verification",
+  "checkout"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/7-eleven",
+ "screens": [
+  {
+   "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp3yrs6cejw3t2vkq9-lg-64c1634d.webp",
+   "position": 1,
+   "caption": "App launch screen displaying the central brand logo on a plain white background."
+  },
+  {
+   "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppkkam2p7ww7hbrdrs-lg-10d353c0.webp",
+   "position": 2,
+   "caption": "Welcome screen featuring a photo carousel with options to sign in, register, or continue as a guest."
+  },
+  {
+   "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp2amzm2rdtfc1k0e1-lg-75b98ed0.webp",
+   "position": 3,
+   "caption": "Intro screen slide showing delivery options with sign-in and guest buttons."
+  },
+  {
+   "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppg7t5vnnsjmjbw8r0-lg-a543bf8b.webp",
+   "position": 4,
+   "caption": "Phone number input screen with a numeric keypad and country code field."
+  },
+  {
+   "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp55jgbrnbff274trw-lg-38717be7.webp",
+   "position": 5,
+   "caption": "Mobile number entry form displaying an error message for an invalid number."
+  },
+  {
+   "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp30gxca207rszqv1b-lg-a3b4c97c.webp",
+   "position": 6,
+   "caption": "Phone number entry form with a completed number and active continue button."
+  },
+  {
+   "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppern2nk489f2gme0h-lg-5e02ed6f.webp",
+   "position": 7,
+   "caption": "Verification screen with empty input boxes for entering a one-time SMS code."
+  },
+  {
+   "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppapj80nb5hy41tn22-lg-2a4c706e.webp",
+   "position": 8,
+   "caption": "Account verification screen with a six-digit code filled into the input boxes."
+  },
+  {
+   "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppnn8nsepher4kfr77-lg-ffad0b3d.webp",
+   "position": 9,
+   "caption": "Email address input field with an opt-in checkbox for promotional emails."
+  },
+  {
+   "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp97pt6ga2ejkfxhrr-lg-718c6659.webp",
+   "position": 10,
+   "caption": "Filled email input with promotional opt-in checkbox and a continue button."
+  },
+  {
+   "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppefvsfdfbf2mrwrds-lg-197fc71f.webp",
+   "position": 11,
+   "caption": "Form fields for entering first and last name during onboarding."
+  },
+  {
+   "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppnygm8z04q2qxep75-lg-95b94cec.webp",
+   "position": 12,
+   "caption": "Completed name entry form with a continue button."
+  },
+  {
+   "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp98qgqqgc90n29g9m-lg-945a30e0.webp",
+   "position": 13,
+   "caption": "Country selection with radio buttons and a zip code entry field."
+  },
+  {
+   "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp9g0xsyycrs60xnfh-lg-14c30625.webp",
+   "position": 14,
+   "caption": "Location permission prompt featuring an isometric smartphone and map pin illustration."
+  },
+  {
+   "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppgyj7fta5ft3wpcvp-lg-77e763f9.webp",
+   "position": 15,
+   "caption": "Gold Pass subscription paywall offering a 30-day free trial with Apple Pay checkout."
+  },
+  {
+   "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppp32t6extec70z9y6-lg-af36b939.webp",
+   "position": 16,
+   "caption": "App home dashboard displaying rewards points, perks, and bottom navigation."
+  },
+  {
+   "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppmz4knf8bzxsw4sfy-lg-fdb310a2.webp",
+   "position": 17,
+   "caption": "Home screen showing loyalty points, wallet balance, membership perks, and promo banners."
+  },
+  {
+   "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pprnw7smsf92rmkeyw-lg-c4264790.webp",
+   "position": 18,
+   "caption": "Home feed with mobile checkout promo card, age verification banner, and game sweepstakes card."
+  },
+  {
+   "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppwvagtyk15pbb3wmv-lg-8b6de5e8.webp",
+   "position": 19,
+   "caption": "Home feed showing wallet savings benefit card and sweepstakes banner."
+  },
+  {
+   "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppya4yf84bby9x3hr6-lg-7c73670b.webp",
+   "position": 20,
+   "caption": "Home feed displaying menu promo, festival sweepstakes card, and military community banner."
+  }
+ ]
+}

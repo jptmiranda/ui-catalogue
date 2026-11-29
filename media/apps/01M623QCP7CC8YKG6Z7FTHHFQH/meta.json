@@ -1,0 +1,115 @@
+{
+ "id": "01M623QCP7CC8YKG6Z7FTHHFQH",
+ "slug": "todoist-9apf",
+ "name": "Todoist",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "comments",
+  "invite teammates",
+  "reminder"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/todoist-9apf",
+ "screens": [
+  {
+   "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppxbsqncmwfcyy6v44-lg-81b56e77.webp",
+   "position": 1,
+   "caption": "Welcome page with logo, tagline, calendar and phone illustration, and email, Apple and Google sign-in buttons."
+  },
+  {
+   "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp5pp1ge60xc0s2qsf-lg-b2785429.webp",
+   "position": 2,
+   "caption": "Welcome page with a popup menu offering log in or sign up with email above Apple and Google buttons."
+  },
+  {
+   "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp0ewzwydmf77xrby5-lg-62689be2.webp",
+   "position": 3,
+   "caption": "Sign up form with empty email and password fields, a show-password icon and keyboard open."
+  },
+  {
+   "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp468j2qrfbshwfqnk-lg-fb72ae0b.webp",
+   "position": 4,
+   "caption": "Sign up form with filled email and password fields and a red sign up button."
+  },
+  {
+   "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppwm35ng2fy943vs9m-lg-14135fc2.webp",
+   "position": 5,
+   "caption": "Sign up form dimmed by a gray overlay with a spinner while the account is created."
+  },
+  {
+   "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppcbp8xkgv1dew26sr-lg-065f5c3e.webp",
+   "position": 6,
+   "caption": "Check your email prompt with an envelope illustration and resend, refresh and change account buttons."
+  },
+  {
+   "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppqjhjc2wmrjkprvka-lg-6ac7c651.webp",
+   "position": 7,
+   "caption": "Welcome step with a checklist of crossed-off benefits, a progress bar and a Let's go button."
+  },
+  {
+   "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pprxm2s50esbm55r79-lg-78617e15.webp",
+   "position": 8,
+   "caption": "Name entry step with a profile photo placeholder, camera button, filled name field and progress bar."
+  },
+  {
+   "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp60scnnnkkpmw2zsm-lg-63fc3a04.webp",
+   "position": 9,
+   "caption": "Empty name field with placeholder text, avatar placeholder with camera button and a disabled Next button."
+  },
+  {
+   "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppzpyk0rntxw7cbv33-lg-cddaf794.webp",
+   "position": 10,
+   "caption": "Name field filled with a full name, clear button, avatar placeholder and an active Next button."
+  },
+  {
+   "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppbnh0515z7ymf1e7w-lg-eb1707c4.webp",
+   "position": 11,
+   "caption": "Usage question with two illustrated option cards, For Myself and With My Team, and a disabled Next button."
+  },
+  {
+   "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppyp3zmvaj8rxecwh7-lg-a800d3b2.webp",
+   "position": 12,
+   "caption": "Usage question with the For Myself option selected and checked, plus an active Next button."
+  },
+  {
+   "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp38vwa46nh18yjc70-lg-f40cb9f3.webp",
+   "position": 13,
+   "caption": "Notification setup with a sample alert preview, morning and evening reminders and a daily email toggle."
+  },
+  {
+   "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppada26cthp5h5fr9t-lg-14144fff.webp",
+   "position": 14,
+   "caption": "Welcome bottom sheet with an intro video thumbnail, presenter photo and an I'm Ready button."
+  },
+  {
+   "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp123g489stwe56b5t-lg-4a91dce8.webp",
+   "position": 15,
+   "caption": "Empty inbox with a tray illustration, falling confetti, add task button and bottom tab bar."
+  },
+  {
+   "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp56qebme4d0kxdh06-lg-0ef7974e.webp",
+   "position": 16,
+   "caption": "Empty inbox with an illustrated tray, a short tip about quick task capture and a red add button."
+  },
+  {
+   "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp8ftasykcwb1rzmfp-lg-a64a1059.webp",
+   "position": 17,
+   "caption": "Morning task overview setting with the notification toggle on and an 8:00 AM send time."
+  },
+  {
+   "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp2yz5bgn5f0va56xf-lg-be0b0a41.webp",
+   "position": 18,
+   "caption": "Morning task overview setting with the notification toggle switched off and an 8:00 AM time."
+  },
+  {
+   "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppf9qze82943xj15pw-lg-303e0826.webp",
+   "position": 19,
+   "caption": "Onboarding step for enabling notifications, with a sample alert and morning, evening and email options."
+  },
+  {
+   "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppb8grk337yg1gyfdb-lg-aad60d42.webp",
+   "position": 20,
+   "caption": "Empty quick add task sheet with Date, Deadline, Priority and Reminder chips above the keyboard."
+  }
+ ]
+}

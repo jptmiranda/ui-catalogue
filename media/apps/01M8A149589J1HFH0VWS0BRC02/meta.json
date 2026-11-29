@@ -1,0 +1,115 @@
+{
+ "id": "01M8A149589J1HFH0VWS0BRC02",
+ "slug": "h-and-m",
+ "name": "H&M",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "signup",
+  "product detail",
+  "checkout"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/h-and-m",
+ "screens": [
+  {
+   "file": "media/apps/01M8A149589J1HFH0VWS0BRC02/pp7hexj5y6vmz7fqg7-lg-ea42d6e9.webp",
+   "position": 1,
+   "caption": "Fashion storefront home screen with navigation header and an editorial photo showcasing apparel."
+  },
+  {
+   "file": "media/apps/01M8A149589J1HFH0VWS0BRC02/ppzc8crcf6ave5rvyt-lg-4b2d9888.webp",
+   "position": 2,
+   "caption": "Sign-in modal dialog prompting for email to sign in or create a member account."
+  },
+  {
+   "file": "media/apps/01M8A149589J1HFH0VWS0BRC02/pphq1y91sdj0t77fm3-lg-30bec018.webp",
+   "position": 3,
+   "caption": "Sign-in modal dialog with an email address entered into the input field."
+  },
+  {
+   "file": "media/apps/01M8A149589J1HFH0VWS0BRC02/ppks2w23evr57vs8d9-lg-4ddd7dbe.webp",
+   "position": 4,
+   "caption": "Member registration dialog with prefilled email and fields for password and birth date."
+  },
+  {
+   "file": "media/apps/01M8A149589J1HFH0VWS0BRC02/ppt7d7entjykqxprk5-lg-fb4f2bc6.webp",
+   "position": 5,
+   "caption": "Member registration form displaying live password validation with a missing uppercase error."
+  },
+  {
+   "file": "media/apps/01M8A149589J1HFH0VWS0BRC02/pp5dxz7xsv7t2frdk9-lg-d7d5e95b.webp",
+   "position": 6,
+   "caption": "Member registration modal with password input and validation feedback."
+  },
+  {
+   "file": "media/apps/01M8A149589J1HFH0VWS0BRC02/ppd7er7afbwda0xfc8-lg-c64995cf.webp",
+   "position": 7,
+   "caption": "Member registration modal with password criteria fully met and verified with green checks."
+  },
+  {
+   "file": "media/apps/01M8A149589J1HFH0VWS0BRC02/ppf6418smypz8v7m88-lg-c9692af8.webp",
+   "position": 8,
+   "caption": "Member registration modal with completed email, password, and birth date ready for submission."
+  },
+  {
+   "file": "media/apps/01M8A149589J1HFH0VWS0BRC02/ppkf0a63xrdqyghty2-lg-646cc73e.webp",
+   "position": 9,
+   "caption": "Sign-up modal dialog with form fields to create an account."
+  },
+  {
+   "file": "media/apps/01M8A149589J1HFH0VWS0BRC02/pptcatbycdspmz1dg0-lg-3d0e8b7f.webp",
+   "position": 10,
+   "caption": "Lower section of sign-up modal with name fields and account creation button."
+  },
+  {
+   "file": "media/apps/01M8A149589J1HFH0VWS0BRC02/pp7ywb6hzsd1hb589d-lg-c67b6592.webp",
+   "position": 11,
+   "caption": "Homepage hero section showcasing a tailoring collection with a shoppable price tag."
+  },
+  {
+   "file": "media/apps/01M8A149589J1HFH0VWS0BRC02/ppwjfsvyt29httf4dy-lg-3847aa3e.webp",
+   "position": 12,
+   "caption": "New arrivals section displaying a clean grid of clothing items on white backgrounds."
+  },
+  {
+   "file": "media/apps/01M8A149589J1HFH0VWS0BRC02/pppbfywdbm635s2jth-lg-68b1b34f.webp",
+   "position": 13,
+   "caption": "Curated fashion category blocks featuring denim and summer basics photography."
+  },
+  {
+   "file": "media/apps/01M8A149589J1HFH0VWS0BRC02/ppnhv4g1ep0c264s4d-lg-51e655a9.webp",
+   "position": 14,
+   "caption": "Store website footer featuring navigation columns, legal information, and payment options."
+  },
+  {
+   "file": "media/apps/01M8A149589J1HFH0VWS0BRC02/pp601c8cpdkmkc0fqy-lg-db0e1ccd.webp",
+   "position": 15,
+   "caption": "Shipping location selector modal with continental accordion list on a website footer."
+  },
+  {
+   "file": "media/apps/01M8A149589J1HFH0VWS0BRC02/ppzb9td8mf5g9680bn-lg-b5854d00.webp",
+   "position": 16,
+   "caption": "Shipping location modal expanded to show country options under Asia."
+  },
+  {
+   "file": "media/apps/01M8A149589J1HFH0VWS0BRC02/ppnqj6jnqdsfkf40ay-lg-7cff4f06.webp",
+   "position": 17,
+   "caption": "Homepage banner with a model wearing a black top and holding a leather bag."
+  },
+  {
+   "file": "media/apps/01M8A149589J1HFH0VWS0BRC02/pp1gc4cqrk4dcx3v2x-lg-c3479a0f.webp",
+   "position": 18,
+   "caption": "Men's category navigation overlay menu with links and promotional photos."
+  },
+  {
+   "file": "media/apps/01M8A149589J1HFH0VWS0BRC02/pp4rrbez1c9xwtmqwb-lg-93a0ae71.webp",
+   "position": 19,
+   "caption": "Men's clothing subcategory menu list with a back arrow and editorial photo backdrop."
+  },
+  {
+   "file": "media/apps/01M8A149589J1HFH0VWS0BRC02/ppwv8hbztxgfsdh14d-lg-aa1766bc.webp",
+   "position": 20,
+   "caption": "Product listing grid for men's t-shirts and tops with filter bar and category chips."
+  }
+ ]
+}

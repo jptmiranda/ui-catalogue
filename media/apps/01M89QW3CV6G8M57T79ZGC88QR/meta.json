@@ -1,0 +1,115 @@
+{
+ "id": "01M89QW3CV6G8M57T79ZGC88QR",
+ "slug": "apple-music",
+ "name": "Apple Music",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "playlists",
+  "audio player",
+  "home"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/apple-music",
+ "screens": [
+  {
+   "file": "media/apps/01M89QW3CV6G8M57T79ZGC88QR/pp6bk495wf3t2ydzwr-lg-67c44eda.webp",
+   "position": 1,
+   "caption": "Intro sheet detailing new features and privacy terms with a continue button."
+  },
+  {
+   "file": "media/apps/01M89QW3CV6G8M57T79ZGC88QR/pp6bbzg8agdhyveyr9-lg-2b4a6cae.webp",
+   "position": 2,
+   "caption": "Notification prompt sheet with a preview illustration of lock screen music alerts."
+  },
+  {
+   "file": "media/apps/01M89QW3CV6G8M57T79ZGC88QR/pp37mqx5rh0x5w8hb4-lg-3454399e.webp",
+   "position": 3,
+   "caption": "Home feed with prominent subscription offer cards and audio player controls at the bottom."
+  },
+  {
+   "file": "media/apps/01M89QW3CV6G8M57T79ZGC88QR/ppx7tjj8dcdcgv0yse-lg-12381c1b.webp",
+   "position": 4,
+   "caption": "Home screen displaying individual and family plan discount offer cards."
+  },
+  {
+   "file": "media/apps/01M89QW3CV6G8M57T79ZGC88QR/ppq3egrc7fkhr6zhkw-lg-c36f4e23.webp",
+   "position": 5,
+   "caption": "In-app purchase confirmation sheet with pricing details and double-click side button prompt."
+  },
+  {
+   "file": "media/apps/01M89QW3CV6G8M57T79ZGC88QR/ppm8xwn74e4axk8pj7-lg-90c107ac.webp",
+   "position": 6,
+   "caption": "Subscription promotion card showing a loading spinner on the button."
+  },
+  {
+   "file": "media/apps/01M89QW3CV6G8M57T79ZGC88QR/ppg4jad31h0zykqn07-lg-b21eafbb.webp",
+   "position": 7,
+   "caption": "Home screen showing personalized top picks, favourite songs, and recently played albums."
+  },
+  {
+   "file": "media/apps/01M89QW3CV6G8M57T79ZGC88QR/pppmbvq775snrt1pxa-lg-1088181c.webp",
+   "position": 8,
+   "caption": "Home screen featuring curated party tracks and personalized playlists."
+  },
+  {
+   "file": "media/apps/01M89QW3CV6G8M57T79ZGC88QR/pphjezs3whkwjss2et-lg-1a16f096.webp",
+   "position": 9,
+   "caption": "Personalized radio stations, pop playlists, and mood categories on the home feed."
+  },
+  {
+   "file": "media/apps/01M89QW3CV6G8M57T79ZGC88QR/ppzmvxkwc96mwzsm2j-lg-3b625038.webp",
+   "position": 10,
+   "caption": "Featured Today's Hits playlist card and regional music recommendations."
+  },
+  {
+   "file": "media/apps/01M89QW3CV6G8M57T79ZGC88QR/ppfnkr62c0nz3ttdcz-lg-040c6341.webp",
+   "position": 11,
+   "caption": "Music feed with workout playlists and a banner prompt to find nearby concerts."
+  },
+  {
+   "file": "media/apps/01M89QW3CV6G8M57T79ZGC88QR/ppvnxt01yhhdypnfjj-lg-eee820fe.webp",
+   "position": 12,
+   "caption": "Upcoming local concert dates with artist photos beneath workout playlists."
+  },
+  {
+   "file": "media/apps/01M89QW3CV6G8M57T79ZGC88QR/pp04j9wphrvw8g6ven-lg-e710b389.webp",
+   "position": 13,
+   "caption": "Empty state prompting to set a location to discover nearby concerts with filter chips."
+  },
+  {
+   "file": "media/apps/01M89QW3CV6G8M57T79ZGC88QR/ppbb4553jpzg4ex0as-lg-c341f5e2.webp",
+   "position": 14,
+   "caption": "Concerts discovery page with location filter, popular artist cards, and upcoming dates."
+  },
+  {
+   "file": "media/apps/01M89QW3CV6G8M57T79ZGC88QR/ppjz3c2gknknw6xcqr-lg-96922348.webp",
+   "position": 15,
+   "caption": "Upcoming concerts list for the current week showing artists, venues, dates, and times."
+  },
+  {
+   "file": "media/apps/01M89QW3CV6G8M57T79ZGC88QR/pp56x5fpmv4q54njs0-lg-b4455e24.webp",
+   "position": 16,
+   "caption": "Music discovery feed featuring workout playlists and a carousel of upcoming concerts."
+  },
+  {
+   "file": "media/apps/01M89QW3CV6G8M57T79ZGC88QR/ppa63nt9nwnmkh7zxf-lg-8686c071.webp",
+   "position": 17,
+   "caption": "Location selection screen with an option to see concerts nearby and a city search bar."
+  },
+  {
+   "file": "media/apps/01M89QW3CV6G8M57T79ZGC88QR/ppz993eywva8v0e3m4-lg-560607b8.webp",
+   "position": 18,
+   "caption": "City search results list for concert location selection with an active keyboard."
+  },
+  {
+   "file": "media/apps/01M89QW3CV6G8M57T79ZGC88QR/ppsdhfdr3mawraynce-lg-b45595bd.webp",
+   "position": 19,
+   "caption": "Concert event details page with artist photo, date, venue info, ticket button, and set list."
+  },
+  {
+   "file": "media/apps/01M89QW3CV6G8M57T79ZGC88QR/pp3qkvggvtn1cg3v25-lg-100cfbed.webp",
+   "position": 20,
+   "caption": "Concert details scrolled to show the tour set list card and more upcoming concert dates."
+  }
+ ]
+}

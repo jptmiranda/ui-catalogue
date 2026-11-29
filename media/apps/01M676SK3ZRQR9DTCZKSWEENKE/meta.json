@@ -1,0 +1,115 @@
+{
+ "id": "01M676SK3ZRQR9DTCZKSWEENKE",
+ "slug": "amazon-shopping",
+ "name": "Amazon Shopping",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "product detail",
+  "home",
+  "article detail"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/amazon-shopping",
+ "screens": [
+  {
+   "file": "media/apps/01M676SK3ZRQR9DTCZKSWEENKE/ppsem4bk5ws5b1hnsh-lg-5865470c.webp",
+   "position": 1,
+   "caption": "App launch screen displaying the company logo centered on a plain white background."
+  },
+  {
+   "file": "media/apps/01M676SK3ZRQR9DTCZKSWEENKE/ppvbzcvdkf5j3s0rse-lg-f17d5835.webp",
+   "position": 2,
+   "caption": "Glowing smile icon centered on a solid blue splash background."
+  },
+  {
+   "file": "media/apps/01M676SK3ZRQR9DTCZKSWEENKE/ppp2z0735mca31mrcc-lg-6cbd61cd.webp",
+   "position": 3,
+   "caption": "Prime Day promotion screen with bold text and an illustrated cardboard package on a blue background."
+  },
+  {
+   "file": "media/apps/01M676SK3ZRQR9DTCZKSWEENKE/ppacgdhn6vbcmqfbpz-lg-ec15487b.webp",
+   "position": 4,
+   "caption": "Store homepage showing a search bar, promotional cards carousel, and a sign-in banner at the bottom."
+  },
+  {
+   "file": "media/apps/01M676SK3ZRQR9DTCZKSWEENKE/ppq0zc6fgfy1w0yfkv-lg-32f5c893.webp",
+   "position": 5,
+   "caption": "Sign in or create account form with a text input field for mobile number or email and a continue button."
+  },
+  {
+   "file": "media/apps/01M676SK3ZRQR9DTCZKSWEENKE/ppr16mmc1pxk86knhc-lg-055550c7.webp",
+   "position": 6,
+   "caption": "Sign-in screen showing a filled text field with an obscured email address and a continue button."
+  },
+  {
+   "file": "media/apps/01M676SK3ZRQR9DTCZKSWEENKE/ppyajwkvn9b8fyxmq5-lg-a5523afe.webp",
+   "position": 7,
+   "caption": "Account prompt screen identifying a new user and prompting to proceed with account creation."
+  },
+  {
+   "file": "media/apps/01M676SK3ZRQR9DTCZKSWEENKE/ppqpr28jk9fa4dfvm8-lg-4520a697.webp",
+   "position": 8,
+   "caption": "Registration form with input fields for mobile or email, name, password, and a verify email button."
+  },
+  {
+   "file": "media/apps/01M676SK3ZRQR9DTCZKSWEENKE/pphy4nxs6243nk18zk-lg-654e5a54.webp",
+   "position": 9,
+   "caption": "Account registration form with fields for email, name, and password."
+  },
+  {
+   "file": "media/apps/01M676SK3ZRQR9DTCZKSWEENKE/pphbgt2ay3e21djcyb-lg-6ec541c0.webp",
+   "position": 10,
+   "caption": "Email verification prompt with an empty security code input box."
+  },
+  {
+   "file": "media/apps/01M676SK3ZRQR9DTCZKSWEENKE/ppymtp5mac0x0qhk0s-lg-ca37f5ed.webp",
+   "position": 11,
+   "caption": "Email verification screen with a six-digit security code entered."
+  },
+  {
+   "file": "media/apps/01M676SK3ZRQR9DTCZKSWEENKE/ppwnvja4y6z2ymanvf-lg-caa63bbd.webp",
+   "position": 12,
+   "caption": "Success banner and prompt to set up a passkey for biometric sign-in."
+  },
+  {
+   "file": "media/apps/01M676SK3ZRQR9DTCZKSWEENKE/ppsgyx6e4zrmpygte6-lg-556d11b1.webp",
+   "position": 13,
+   "caption": "E-commerce home feed with promotional banners and discounted product deals."
+  },
+  {
+   "file": "media/apps/01M676SK3ZRQR9DTCZKSWEENKE/pp8r4db66zxbthjk82-lg-06500d98.webp",
+   "position": 14,
+   "caption": "Home feed featuring promotional deal cards, category chips, and a top search bar."
+  },
+  {
+   "file": "media/apps/01M676SK3ZRQR9DTCZKSWEENKE/pp8nmafqs69pew9hns-lg-4c729dbd.webp",
+   "position": 15,
+   "caption": "Grid of discounted smart home device deals displayed on the home feed."
+  },
+  {
+   "file": "media/apps/01M676SK3ZRQR9DTCZKSWEENKE/pps3hcbayp0wgfjqsy-lg-9dff6578.webp",
+   "position": 16,
+   "caption": "Category shortcuts and product deal carousels for gift cards and essentials."
+  },
+  {
+   "file": "media/apps/01M676SK3ZRQR9DTCZKSWEENKE/pph2bb9z13wmj1jcg4-lg-0bcde2c0.webp",
+   "position": 17,
+   "caption": "Curated top deals grid highlighting discounted products with sale badges."
+  },
+  {
+   "file": "media/apps/01M676SK3ZRQR9DTCZKSWEENKE/ppef8v7kz0m0m1arqt-lg-4ec789f6.webp",
+   "position": 18,
+   "caption": "Promotional banner for Amazon Haul above a carousel of limited-time discounts."
+  },
+  {
+   "file": "media/apps/01M676SK3ZRQR9DTCZKSWEENKE/pp7h7tcfrvzem2cyty-lg-d4b9750c.webp",
+   "position": 19,
+   "caption": "Product deal carousels organized by kitchen and lawn and garden departments."
+  },
+  {
+   "file": "media/apps/01M676SK3ZRQR9DTCZKSWEENKE/ppp183j20ev8bczx56-lg-242fd327.webp",
+   "position": 20,
+   "caption": "Smart device bundle deals grid with a call-to-action banner for Prime Day deals."
+  }
+ ]
+}

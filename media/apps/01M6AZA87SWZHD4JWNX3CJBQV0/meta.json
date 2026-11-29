@@ -1,0 +1,115 @@
+{
+ "id": "01M6AZA87SWZHD4JWNX3CJBQV0",
+ "slug": "midday-web",
+ "name": "Midday",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "dashboard",
+  "billing",
+  "calendar"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/midday-web",
+ "screens": [
+  {
+   "file": "media/apps/01M6AZA87SWZHD4JWNX3CJBQV0/ppddwemhphx0g7c7gz-lg-f46b336e.webp",
+   "position": 1,
+   "caption": "Marketing landing page with a serif headline, a start-trial button and a dashboard preview below."
+  },
+  {
+   "file": "media/apps/01M6AZA87SWZHD4JWNX3CJBQV0/pp4hemw2hb8kg23pay-lg-5ba75209.webp",
+   "position": 2,
+   "caption": "Split sign-in page with a customer quote on a dark panel and an empty email field."
+  },
+  {
+   "file": "media/apps/01M6AZA87SWZHD4JWNX3CJBQV0/ppmxtb7r4fdr34kkaf-lg-e50972e6.webp",
+   "position": 3,
+   "caption": "Split sign-in page with a filled email field and a testimonial on a dark grainy panel."
+  },
+  {
+   "file": "media/apps/01M6AZA87SWZHD4JWNX3CJBQV0/pp4f8719gy5a3kc97k-lg-21885cc6.webp",
+   "position": 4,
+   "caption": "Six empty code boxes for an emailed sign-in code with a resend link beside a testimonial."
+  },
+  {
+   "file": "media/apps/01M6AZA87SWZHD4JWNX3CJBQV0/ppdhg82b547et43erf-lg-271dd5a9.webp",
+   "position": 5,
+   "caption": "Verification code boxes partly filled with digits next to a customer testimonial panel."
+  },
+  {
+   "file": "media/apps/01M6AZA87SWZHD4JWNX3CJBQV0/ppn6e16gqj2v9wxrh6-lg-246556c6.webp",
+   "position": 6,
+   "caption": "Sign-in code field replaced by a verifying spinner while the code is checked."
+  },
+  {
+   "file": "media/apps/01M6AZA87SWZHD4JWNX3CJBQV0/ppxh9yzmc346hm905d-lg-dd611be9.webp",
+   "position": 7,
+   "caption": "Welcome page listing the user's teams with launch buttons and an option to create a team."
+  },
+  {
+   "file": "media/apps/01M6AZA87SWZHD4JWNX3CJBQV0/ppb6axchh99zdkhzfh-lg-97e4ff69.webp",
+   "position": 8,
+   "caption": "Finance dashboard greeting with an AI prompt box, quick actions and summary metric cards."
+  },
+  {
+   "file": "media/apps/01M6AZA87SWZHD4JWNX3CJBQV0/pp6tx615wrkna9gtfg-lg-47074bee.webp",
+   "position": 9,
+   "caption": "Finance dashboard with a greeting, AI prompt box, quick action buttons and summary metric cards."
+  },
+  {
+   "file": "media/apps/01M6AZA87SWZHD4JWNX3CJBQV0/pprw9vz00wpscvqbeb-lg-becba35b.webp",
+   "position": 10,
+   "caption": "Dashboard AI prompt box with an attached receipt file chip above an empty message field."
+  },
+  {
+   "file": "media/apps/01M6AZA87SWZHD4JWNX3CJBQV0/ppw89xvhw04tar3r18-lg-ec8df7a7.webp",
+   "position": 11,
+   "caption": "AI prompt box with an attached receipt and a typed question asking which transaction matches it."
+  },
+  {
+   "file": "media/apps/01M6AZA87SWZHD4JWNX3CJBQV0/pp0k59zjcw7pnxd32v-lg-5e19bb7b.webp",
+   "position": 12,
+   "caption": "AI chat thread where the assistant asks for the receipt to match a transaction, with a reply box."
+  },
+  {
+   "file": "media/apps/01M6AZA87SWZHD4JWNX3CJBQV0/ppxsxn8ndz24fn3xwd-lg-bbc16291.webp",
+   "position": 13,
+   "caption": "AI chat thread with a receipt file attached in the reply box, ready to send."
+  },
+  {
+   "file": "media/apps/01M6AZA87SWZHD4JWNX3CJBQV0/ppss7g7hed830e08xq-lg-3f3c60d7.webp",
+   "position": 14,
+   "caption": "AI chat reply saying no transaction matches the receipt and offering to create a manual transaction."
+  },
+  {
+   "file": "media/apps/01M6AZA87SWZHD4JWNX3CJBQV0/pp99yh65f3b7fxrj57-lg-6286e1ab.webp",
+   "position": 15,
+   "caption": "AI prompt box with a dropdown of suggested question templates about revenue, expenses and invoices."
+  },
+  {
+   "file": "media/apps/01M6AZA87SWZHD4JWNX3CJBQV0/ppgt7fte48cv8n4a3a-lg-08ed0697.webp",
+   "position": 16,
+   "caption": "AI chat answer comparing this month's revenue with last month, with a reply box below."
+  },
+  {
+   "file": "media/apps/01M6AZA87SWZHD4JWNX3CJBQV0/ppc1znc94bnzva6arw-lg-5cec5d98.webp",
+   "position": 17,
+   "caption": "Dashboard AI prompt box with a connected apps dropdown showing Google Calendar above quick actions and stats."
+  },
+  {
+   "file": "media/apps/01M6AZA87SWZHD4JWNX3CJBQV0/ppaa90595bb0pvs0f3-lg-8a22003b.webp",
+   "position": 18,
+   "caption": "Dashboard AI prompt box with a Google Calendar tag inserted, above quick action buttons and summary cards."
+  },
+  {
+   "file": "media/apps/01M6AZA87SWZHD4JWNX3CJBQV0/pp9gjkcxj2v7281hzx-lg-640cee4b.webp",
+   "position": 19,
+   "caption": "AI prompt typed on the dashboard asking to create a Google Calendar meeting on a set date."
+  },
+  {
+   "file": "media/apps/01M6AZA87SWZHD4JWNX3CJBQV0/pphm327gxmrqpdxrr0-lg-ab012440.webp",
+   "position": 20,
+   "caption": "AI chat thread with a meeting request sent and a used tools indicator while the reply is generated."
+  }
+ ]
+}

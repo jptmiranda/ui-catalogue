@@ -1,0 +1,115 @@
+{
+ "id": "01M4KFY0HNH05NE010Q870V8JC",
+ "slug": "airbnb-288s",
+ "name": "Airbnb",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "calendar",
+  "verification",
+  "account setup"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/airbnb-288s",
+ "screens": [
+  {
+   "file": "media/apps/01M4KFY0HNH05NE010Q870V8JC/ppx50txb5pfksawde6-lg-69146e1a.webp",
+   "position": 1,
+   "caption": "Homes listing page with a destination search bar and rows of rental photos for Philadelphia and Miami."
+  },
+  {
+   "file": "media/apps/01M4KFY0HNH05NE010Q870V8JC/pp44x56nn6c58a0ezm-lg-04f4ee4e.webp",
+   "position": 2,
+   "caption": "Dialog over the homes listing announcing that prices now include all fees, with a Got it button."
+  },
+  {
+   "file": "media/apps/01M4KFY0HNH05NE010Q870V8JC/ppx1q19f34hyj0b40h-lg-59a2cc37.webp",
+   "position": 3,
+   "caption": "Homes listing page with a small floating toast noting that prices include all fees."
+  },
+  {
+   "file": "media/apps/01M4KFY0HNH05NE010Q870V8JC/pp6k39d8d9zc5ecryd-lg-a90aff1a.webp",
+   "position": 4,
+   "caption": "Menu dropdown opened from the header with Help Center, Become a host, gift cards and log in options."
+  },
+  {
+   "file": "media/apps/01M4KFY0HNH05NE010Q870V8JC/ppcspb46ma1trz7jtj-lg-5f7713b9.webp",
+   "position": 5,
+   "caption": "Log in or sign up dialog with country code, phone number field and Google, Apple, email, Facebook options."
+  },
+  {
+   "file": "media/apps/01M4KFY0HNH05NE010Q870V8JC/ppxaky4szb50xyghke-lg-01e120c8.webp",
+   "position": 6,
+   "caption": "Log in or sign up dialog with a phone number being typed into the focused field."
+  },
+  {
+   "file": "media/apps/01M4KFY0HNH05NE010Q870V8JC/pp2y3y9sv88kye5vb1-lg-7eedba71.webp",
+   "position": 7,
+   "caption": "Security check dialog asking to complete a short puzzle to prove you're not a robot, with Start now button."
+  },
+  {
+   "file": "media/apps/01M4KFY0HNH05NE010Q870V8JC/pp1yfstcvmkwaeg64h-lg-b7aa8144.webp",
+   "position": 8,
+   "caption": "Security check dialog showing a pink checkmark and the message You're all set."
+  },
+  {
+   "file": "media/apps/01M4KFY0HNH05NE010Q870V8JC/ppy68vacay5kzka7ct-lg-0e920dfe.webp",
+   "position": 9,
+   "caption": "Modal asking for an SMS code with an empty six-digit field over a homes listing page."
+  },
+  {
+   "file": "media/apps/01M4KFY0HNH05NE010Q870V8JC/ppek9875zy149s32sc-lg-6afc87a7.webp",
+   "position": 10,
+   "caption": "SMS code modal with three digits entered and the Continue button still disabled."
+  },
+  {
+   "file": "media/apps/01M4KFY0HNH05NE010Q870V8JC/pp690sanyj6vmmyssk-lg-f7bc2de5.webp",
+   "position": 11,
+   "caption": "Confirm-number modal checking a complete six-digit code with a loading dot in the button."
+  },
+  {
+   "file": "media/apps/01M4KFY0HNH05NE010Q870V8JC/ppk4x5q7g6n53nkc5y-lg-e4953d85.webp",
+   "position": 12,
+   "caption": "Finish signing up form with legal name, birthday dropdowns, email field and Agree and continue button."
+  },
+  {
+   "file": "media/apps/01M4KFY0HNH05NE010Q870V8JC/ppt44pn94gbm4mbpxq-lg-a4f55392.webp",
+   "position": 13,
+   "caption": "Sign-up form with name and birthday filled while the email field is typed in and highlighted."
+  },
+  {
+   "file": "media/apps/01M4KFY0HNH05NE010Q870V8JC/ppz728619f0c6t8sfk-lg-a283f622.webp",
+   "position": 14,
+   "caption": "Completed sign-up form with name, birthday and email filled, ready to agree and continue."
+  },
+  {
+   "file": "media/apps/01M4KFY0HNH05NE010Q870V8JC/ppvz3pjbpp4f7rx7dd-lg-46f5b512.webp",
+   "position": 15,
+   "caption": "Community commitment modal asking to agree to treat everyone with respect, with Agree and Decline buttons."
+  },
+  {
+   "file": "media/apps/01M4KFY0HNH05NE010Q870V8JC/pp18gq6bjz19enrw1r-lg-f28ca995.webp",
+   "position": 16,
+   "caption": "Welcome modal with logo inviting the new user to create a profile, with a Continue button."
+  },
+  {
+   "file": "media/apps/01M4KFY0HNH05NE010Q870V8JC/ppvgrj5ddyxnwc4eex-lg-76607e0f.webp",
+   "position": 17,
+   "caption": "Create profile dialog prompting to add a profile photo with upload and Facebook photo options."
+  },
+  {
+   "file": "media/apps/01M4KFY0HNH05NE010Q870V8JC/ppm6e61r2s53v3g6b3-lg-5e4a4b2c.webp",
+   "position": 18,
+   "caption": "Profile photo preview dialog saying looking good, with done and change photo buttons."
+  },
+  {
+   "file": "media/apps/01M4KFY0HNH05NE010Q870V8JC/ppvgq1qdtfan3p9ec2-lg-da2d4bc3.webp",
+   "position": 19,
+   "caption": "Stays homepage with search bar, listing rows by city and a skip to content button in focus."
+  },
+  {
+   "file": "media/apps/01M4KFY0HNH05NE010Q870V8JC/ppjz8t8j00p7y6ch6d-lg-852872ea.webp",
+   "position": 20,
+   "caption": "Stays homepage with the new profile photo in the header and rows of rental listings by city."
+  }
+ ]
+}

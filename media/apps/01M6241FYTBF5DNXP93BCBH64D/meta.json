@@ -1,0 +1,115 @@
+{
+ "id": "01M6241FYTBF5DNXP93BCBH64D",
+ "slug": "apple-wallet",
+ "name": "Apple Wallet",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "payment method",
+  "billing",
+  "order detail"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/apple-wallet",
+ "screens": [
+  {
+   "file": "media/apps/01M6241FYTBF5DNXP93BCBH64D/pp88wy8wpsmxbn074c-lg-ce33cc18.webp",
+   "position": 1,
+   "caption": "Wallet home with an Apple Card credit limit offer card in a carousel above a stacked debit card."
+  },
+  {
+   "file": "media/apps/01M6241FYTBF5DNXP93BCBH64D/ppybtyj2knka95jse8-lg-0002be89.webp",
+   "position": 2,
+   "caption": "Wallet home showing a Passes and Tickets promo card with ticket illustrations and a Get button."
+  },
+  {
+   "file": "media/apps/01M6241FYTBF5DNXP93BCBH64D/pp3av4yqschavbc3et-lg-762389b4.webp",
+   "position": 3,
+   "caption": "Stacked wallet of many bank, transit and debit cards overlapping in a vertical pile."
+  },
+  {
+   "file": "media/apps/01M6241FYTBF5DNXP93BCBH64D/ppztmpnzmth9xzzwvz-lg-86ca586f.webp",
+   "position": 4,
+   "caption": "Credit card detail with balance, weekly activity, nothing-to-pay tile and declined transactions list."
+  },
+  {
+   "file": "media/apps/01M6241FYTBF5DNXP93BCBH64D/pp5ztbk08vny83txan-lg-dc324611.webp",
+   "position": 5,
+   "caption": "Gradient credit card detail with balance, payment due date, Pay Early button and recent transactions."
+  },
+  {
+   "file": "media/apps/01M6241FYTBF5DNXP93BCBH64D/pp65z9decwghars5er-lg-8bc61462.webp",
+   "position": 6,
+   "caption": "Scrolled list of latest card transactions, mostly declined, with merchant icons and struck-through amounts."
+  },
+  {
+   "file": "media/apps/01M6241FYTBF5DNXP93BCBH64D/ppnr8pqm9sdvhfsanb-lg-fbe0ab41.webp",
+   "position": 7,
+   "caption": "End of transaction list with a Previous Years section grouping transactions by year and disclosures."
+  },
+  {
+   "file": "media/apps/01M6241FYTBF5DNXP93BCBH64D/pp5xwgbhsq7mrc4dmt-lg-befb38ea.webp",
+   "position": 8,
+   "caption": "Gold credit card ready for contactless payment with a double-click to pay hint and stacked cards below."
+  },
+  {
+   "file": "media/apps/01M6241FYTBF5DNXP93BCBH64D/pp4ngxtg5xrhnxz33d-lg-632dc3d1.webp",
+   "position": 9,
+   "caption": "Payment completed with a blue checkmark and Done label below the gold credit card."
+  },
+  {
+   "file": "media/apps/01M6241FYTBF5DNXP93BCBH64D/ppb81qrz6k38kh4jm0-lg-ecd90c43.webp",
+   "position": 10,
+   "caption": "Credit card detail with balance, payment due status, yearly activity chart and latest transactions list."
+  },
+  {
+   "file": "media/apps/01M6241FYTBF5DNXP93BCBH64D/ppz3840z3jfr7q1snc-lg-2846971a.webp",
+   "position": 11,
+   "caption": "Balance details with card balance, monthly spending, credit limit and a list of monthly statements."
+  },
+  {
+   "file": "media/apps/01M6241FYTBF5DNXP93BCBH64D/pp6fk4g0x99wq8kkhn-lg-fdea2311.webp",
+   "position": 12,
+   "caption": "Balance details showing new spending, total balance, available credit and monthly statements list."
+  },
+  {
+   "file": "media/apps/01M6241FYTBF5DNXP93BCBH64D/ppnwng0h62edry3dda-lg-4d6996d2.webp",
+   "position": 13,
+   "caption": "Scrolled list of monthly card statements with date ranges and amounts under a blurred header."
+  },
+  {
+   "file": "media/apps/01M6241FYTBF5DNXP93BCBH64D/ppgr7qrzk9zztr86kr-lg-1e3e3d89.webp",
+   "position": 14,
+   "caption": "Monthly statement summary with balances, interest, daily cash and links to download PDF or export."
+  },
+  {
+   "file": "media/apps/01M6241FYTBF5DNXP93BCBH64D/ppvx7vgv5gtcgqfqmg-lg-d4dcfb8a.webp",
+   "position": 15,
+   "caption": "PDF credit card statement preview with page counter, share button and preview toolbar."
+  },
+  {
+   "file": "media/apps/01M6241FYTBF5DNXP93BCBH64D/pp3mx17zmdevxy8q6h-lg-78d10f74.webp",
+   "position": 16,
+   "caption": "Monthly card statement summary with an overlay to pick an export file format such as CSV or OFX."
+  },
+  {
+   "file": "media/apps/01M6241FYTBF5DNXP93BCBH64D/ppg45myyhc0zc66a63-lg-84111568.webp",
+   "position": 17,
+   "caption": "Exported transactions spreadsheet preview with column headers, a close button and a share button."
+  },
+  {
+   "file": "media/apps/01M6241FYTBF5DNXP93BCBH64D/pprjjwt1hgzncc8gad-lg-1cf5029f.webp",
+   "position": 18,
+   "caption": "Weekly card spending view with an empty bar chart, Daily Cash summary and nothing-to-pay balance."
+  },
+  {
+   "file": "media/apps/01M6241FYTBF5DNXP93BCBH64D/pp8e63ync220kmr2m1-lg-14e0c641.webp",
+   "position": 19,
+   "caption": "Weekly spending bar chart with Daily Cash summary and spending split by category or merchant."
+  },
+  {
+   "file": "media/apps/01M6241FYTBF5DNXP93BCBH64D/pptypfhx48dqw0js0r-lg-300dd314.webp",
+   "position": 20,
+   "caption": "Daily Cash detail with a gradient icon and a list of two pending transactions."
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "id": "01M5Z5VW06JZ4M6KVWATDMC7HC",
+ "slug": "gentler-streak",
+ "name": "Gentler Streak",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "dashboard",
+  "progress",
+  "charts"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/gentler-streak",
+ "screens": [
+  {
+   "file": "media/apps/01M5Z5VW06JZ4M6KVWATDMC7HC/ppbgek2x47dctmc61h-lg-1ae2fbfe.webp",
+   "position": 1,
+   "caption": "Introductory welcome screen introducing the mascot Yorhart with an illustration."
+  },
+  {
+   "file": "media/apps/01M5Z5VW06JZ4M6KVWATDMC7HC/ppy75ef06srcja33jm-lg-ceb916af.webp",
+   "position": 2,
+   "caption": "Name entry prompt with a placeholder text field and the keyboard visible over the mascot."
+  },
+  {
+   "file": "media/apps/01M5Z5VW06JZ4M6KVWATDMC7HC/ppfqsz36gspptq7wgc-lg-6cb7240e.webp",
+   "position": 3,
+   "caption": "Name input field filled with Alex and a circular proceed button above the software keyboard."
+  },
+  {
+   "file": "media/apps/01M5Z5VW06JZ4M6KVWATDMC7HC/pp68w1xv2p2agkg09q-lg-32cb7c68.webp",
+   "position": 4,
+   "caption": "Personalized message greeting the user by name before explaining features, with the mascot."
+  },
+  {
+   "file": "media/apps/01M5Z5VW06JZ4M6KVWATDMC7HC/ppavew18g0f16mvgh8-lg-91ac76df.webp",
+   "position": 5,
+   "caption": "Explanation screen introducing the Activity Path graph with an orange continue button."
+  },
+  {
+   "file": "media/apps/01M5Z5VW06JZ4M6KVWATDMC7HC/ppb1w5wggtdj823f33-lg-c084c309.webp",
+   "position": 6,
+   "caption": "Explanation of the Daily Condition gauge showing an optimal range graphic."
+  },
+  {
+   "file": "media/apps/01M5Z5VW06JZ4M6KVWATDMC7HC/ppbjzwvpgmwrk45tpm-lg-c06c414c.webp",
+   "position": 7,
+   "caption": "Feature overview for workout suggestions showing an Apple Watch preview and cards."
+  },
+  {
+   "file": "media/apps/01M5Z5VW06JZ4M6KVWATDMC7HC/ppdvewee51sdgp2vt2-lg-2bc19656.webp",
+   "position": 8,
+   "caption": "Transition screen with the mascot prompting the user to begin personal profile questions."
+  },
+  {
+   "file": "media/apps/01M5Z5VW06JZ4M6KVWATDMC7HC/pphjj7ahj7es4h0j7v-lg-55a857ef.webp",
+   "position": 9,
+   "caption": "Health data permission request explaining how Apple Health is used to build activity insights."
+  },
+  {
+   "file": "media/apps/01M5Z5VW06JZ4M6KVWATDMC7HC/ppnzsdyh0zsa0gh0zx-lg-ef5082c4.webp",
+   "position": 10,
+   "caption": "Demographic selection screen for choosing biological sex and year of birth using a wheel picker."
+  },
+  {
+   "file": "media/apps/01M5Z5VW06JZ4M6KVWATDMC7HC/ppbh2whrfay6yvzkak-lg-ddb23023.webp",
+   "position": 11,
+   "caption": "Demographics form with male selected and year of birth scrolled to nineteen ninety-five."
+  },
+  {
+   "file": "media/apps/01M5Z5VW06JZ4M6KVWATDMC7HC/ppbfb4hmam5b1c9drw-lg-44ec5827.webp",
+   "position": 12,
+   "caption": "Push notification prompt explaining reminder features alongside a preview illustration."
+  },
+  {
+   "file": "media/apps/01M5Z5VW06JZ4M6KVWATDMC7HC/ppj8smvsz04v3n8xmq-lg-7f6dafd2.webp",
+   "position": 13,
+   "caption": "Newsletter subscription screen with an email input field and an illustrated mascot character."
+  },
+  {
+   "file": "media/apps/01M5Z5VW06JZ4M6KVWATDMC7HC/ppjetsa7ybefmdb25s-lg-c4815fe1.webp",
+   "position": 14,
+   "caption": "Email input screen with an active on-screen software keyboard and next arrow button."
+  },
+  {
+   "file": "media/apps/01M5Z5VW06JZ4M6KVWATDMC7HC/ppc1vdr2a8sraz765c-lg-5785161f.webp",
+   "position": 15,
+   "caption": "Onboarding completion screen featuring an encouraging mascot illustration and a start button."
+  },
+  {
+   "file": "media/apps/01M5Z5VW06JZ4M6KVWATDMC7HC/pp896h8feb5bwxyymt-lg-b04cff87.webp",
+   "position": 16,
+   "caption": "Promotional bottom sheet offering fifty percent off subscription over the home dashboard."
+  },
+  {
+   "file": "media/apps/01M5Z5VW06JZ4M6KVWATDMC7HC/pp32963ks3dkk1w2yq-lg-90a6682c.webp",
+   "position": 17,
+   "caption": "Home screen setup guide prompting to track activities with a smartwatch to calculate fitness."
+  },
+  {
+   "file": "media/apps/01M5Z5VW06JZ4M6KVWATDMC7HC/pp8rrqn97z8fpr42hk-lg-d8039e39.webp",
+   "position": 18,
+   "caption": "Home dashboard with daily rest recommendations, activity gauge, and a premium upgrade banner."
+  },
+  {
+   "file": "media/apps/01M5Z5VW06JZ4M6KVWATDMC7HC/ppvgam7sphenvbqt07-lg-0d3d3fe2.webp",
+   "position": 19,
+   "caption": "Daily activity overview showing rest and recovery recommendations, and wellness preview cards."
+  },
+  {
+   "file": "media/apps/01M5Z5VW06JZ4M6KVWATDMC7HC/pph2wb034tkgj48tqx-lg-d02b9f94.webp",
+   "position": 20,
+   "caption": "Home screen showing wellness metrics with step count and past workout activities list."
+  }
+ ]
+}

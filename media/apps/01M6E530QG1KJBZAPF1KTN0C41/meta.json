@@ -1,0 +1,115 @@
+{
+ "id": "01M6E530QG1KJBZAPF1KTN0C41",
+ "slug": "clay-web",
+ "name": "Clay",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "dashboard",
+  "chat bot",
+  "Multi-Column layout"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/clay-web",
+ "screens": [
+  {
+   "file": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp9b1mrt25bjrdwaew-lg-1cbefd57.webp",
+   "position": 1,
+   "caption": "Landing page with headline, call to action button, and customer logo showcase."
+  },
+  {
+   "file": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppb9y4tc7898qtyaft-lg-cb5ddbc2.webp",
+   "position": 2,
+   "caption": "Sign-up form with social login and input fields beside a product preview graphic."
+  },
+  {
+   "file": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp9b8ywrez3xqdy0bj-lg-1b6b7ac2.webp",
+   "position": 3,
+   "caption": "Sign-up form with name field filled out, alongside product preview graphic."
+  },
+  {
+   "file": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppm43gv007g62xh8w5-lg-ac313353.webp",
+   "position": 4,
+   "caption": "Sign-up form displaying validation error message on the full name input field."
+  },
+  {
+   "file": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp8jx15jnfv6jdk96n-lg-0d0131d8.webp",
+   "position": 5,
+   "caption": "Sign-up form with completed name and email fields."
+  },
+  {
+   "file": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pprst9370ktyr7fxps-lg-fc884d09.webp",
+   "position": 6,
+   "caption": "Password creation step with character requirement list."
+  },
+  {
+   "file": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppf5kr68tjqsf27j5c-lg-51d71805.webp",
+   "position": 7,
+   "caption": "Masked password entry with satisfied requirement validation indicator."
+  },
+  {
+   "file": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp1v7wweq9egx0taqm-lg-33477a88.webp",
+   "position": 8,
+   "caption": "Unmasked password entry with satisfied requirement validation indicator."
+  },
+  {
+   "file": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppkaee3zzypkq2f0bc-lg-90093dc0.webp",
+   "position": 9,
+   "caption": "Registration form with text fields, password requirements, and an inline error alert."
+  },
+  {
+   "file": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp9yq0qkrjyqqyvmbe-lg-5d413ada.webp",
+   "position": 10,
+   "caption": "Registration form displaying a masked password and an error notification banner."
+  },
+  {
+   "file": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppttqkw71c85148ha2-lg-236acbd4.webp",
+   "position": 11,
+   "caption": "Email verification screen with an envelope illustration and a resend link button."
+  },
+  {
+   "file": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppzh386nwntn1jphv9-lg-83f16ac1.webp",
+   "position": 12,
+   "caption": "Workspace creation screen with workspace name input and image upload placeholder."
+  },
+  {
+   "file": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppyae46n7t9dznxy45-lg-4bd32151.webp",
+   "position": 13,
+   "caption": "Workspace setup form with an uploaded avatar icon and workspace name input field."
+  },
+  {
+   "file": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppfvjp4v79tb1mx4sa-lg-8e7f1b5f.webp",
+   "position": 14,
+   "caption": "Role selection questionnaire with option chips for team department."
+  },
+  {
+   "file": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp7vm3ex04a8bxtevg-lg-0eb9913d.webp",
+   "position": 15,
+   "caption": "Role selection step with the Agency option chip highlighted and an active continue button."
+  },
+  {
+   "file": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppptjvebjfb4z8tjhj-lg-f99bda90.webp",
+   "position": 16,
+   "caption": "Integration preference screen with clickable tool and CRM service chips."
+  },
+  {
+   "file": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppm9ke3k6medqtk5h7-lg-2ae37598.webp",
+   "position": 17,
+   "caption": "Onboarding survey question asking for CRM or database selection with option chips."
+  },
+  {
+   "file": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp3614p3jy8c8wrc22-lg-6605bfef.webp",
+   "position": 18,
+   "caption": "Onboarding question to choose existing workflow tools using interactive chips."
+  },
+  {
+   "file": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppt86983amw9hstx50-lg-1fbc73e8.webp",
+   "position": 19,
+   "caption": "Tool selection screen with multiple integration options highlighted."
+  },
+  {
+   "file": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppg1zymxnnc49jmr4d-lg-e0835806.webp",
+   "position": 20,
+   "caption": "Survey prompt asking how the user heard about the platform with an empty input field."
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "id": "01M4KHG069Z3TG06PH2G4BW79V",
+ "slug": "lovable-ucht",
+ "name": "Lovable",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "chat bot",
+  "dashboard",
+  "home"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/lovable-ucht",
+ "screens": [
+  {
+   "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppk128jaacpyram6w2-lg-8e60955c.webp",
+   "position": 1,
+   "caption": "Landing page with an AI prompt input bar, action buttons, and template suggestions."
+  },
+  {
+   "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp6xkbbyrq38p2awz9-lg-d885a5ea.webp",
+   "position": 2,
+   "caption": "Sign-up dialog overlay with social login buttons and an email option."
+  },
+  {
+   "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppc7vz91tjs5vm900g-lg-da1caf82.webp",
+   "position": 3,
+   "caption": "Split screen sign-up page with social auth options and an email text field."
+  },
+  {
+   "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp1hztxav0df3e5jfm-lg-d108ed02.webp",
+   "position": 4,
+   "caption": "Registration form with an email entered into the text field."
+  },
+  {
+   "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppmap00mshfe2vaha9-lg-c8b168a0.webp",
+   "position": 5,
+   "caption": "Account registration form with email confirmed and a password field showing requirements."
+  },
+  {
+   "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppctq68xs1vhxn2269-lg-92b4049e.webp",
+   "position": 6,
+   "caption": "Account creation form with valid password entered and requirements met."
+  },
+  {
+   "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppmrrmvvqw9k3a8nmz-lg-75422d04.webp",
+   "position": 7,
+   "caption": "Sign-up form in a loading state after submitting account credentials."
+  },
+  {
+   "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppn803rfr96dfphf38-lg-16568137.webp",
+   "position": 8,
+   "caption": "Email verification prompt card with a button to open Gmail and resend options."
+  },
+  {
+   "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppvn0bbbzpybh2hxv5-lg-b70dd7ca.webp",
+   "position": 9,
+   "caption": "Email verification message with a redirect notice and toast notification in the corner."
+  },
+  {
+   "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppz2rz16eq63fd7kcj-lg-de7910f2.webp",
+   "position": 10,
+   "caption": "Personalization step with a name input field and light or dark theme selector tiles."
+  },
+  {
+   "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppv19hz9kjn662n9m4-lg-ee3d106e.webp",
+   "position": 11,
+   "caption": "Personalization form showing an entered name and theme preview options."
+  },
+  {
+   "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp33ft01rxv9aq8zx2-lg-fb8863f4.webp",
+   "position": 12,
+   "caption": "Grid of job role tiles for choosing professional background during onboarding."
+  },
+  {
+   "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppm35swn24fsx4yyjv-lg-8ff0cb48.webp",
+   "position": 13,
+   "caption": "Company size options presented as selectable tiles in onboarding."
+  },
+  {
+   "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppz4m61zze27yjk2pa-lg-4c8fa3ad.webp",
+   "position": 14,
+   "caption": "Workspace dashboard featuring a central prompt input bar, side menu, and templates."
+  },
+  {
+   "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp4kyy9qq6zz7efba0-lg-32522b1d.webp",
+   "position": 15,
+   "caption": "Central AI creation prompt input box over a colorful background with recent projects below."
+  },
+  {
+   "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp7zwbgq3j628ewmng-lg-712c34aa.webp",
+   "position": 16,
+   "caption": "Recently viewed tab displaying user project cards with previews and timestamps."
+  },
+  {
+   "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppa6cstrfc4phw2gag-lg-b519272e.webp",
+   "position": 17,
+   "caption": "Shared with me tab showing collaborative projects on a minimal canvas."
+  },
+  {
+   "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp80685f9tbs6p1yp9-lg-eba2a6ef.webp",
+   "position": 18,
+   "caption": "Templates tab featuring a grid of starter app and website templates with thumbnails."
+  },
+  {
+   "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppdgrnymrd2sc9phm5-lg-58972973.webp",
+   "position": 19,
+   "caption": "Home screen featuring a central prompt input card to generate an app, with sidebar navigation and templates."
+  },
+  {
+   "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppt8w70datw12n2da2-lg-3638e47c.webp",
+   "position": 20,
+   "caption": "Dual-pane AI builder workspace showing an active generation request with live preview loading."
+  }
+ ]
+}

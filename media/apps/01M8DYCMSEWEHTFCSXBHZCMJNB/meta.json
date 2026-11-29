@@ -1,0 +1,115 @@
+{
+ "id": "01M8DYCMSEWEHTFCSXBHZCMJNB",
+ "slug": "atoms-ntdk",
+ "name": "Atoms",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "progress",
+  "home",
+  "reminder"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/atoms-ntdk",
+ "screens": [
+  {
+   "file": "media/apps/01M8DYCMSEWEHTFCSXBHZCMJNB/ppm33bdez9a2rvv70d-lg-fa240c22.webp",
+   "position": 1,
+   "caption": "Yellow splash screen displaying the app name and tagline centered."
+  },
+  {
+   "file": "media/apps/01M8DYCMSEWEHTFCSXBHZCMJNB/ppbfk9g137y9j8q2jd-lg-0d339332.webp",
+   "position": 2,
+   "caption": "Intro screen with app title, tagline, and an interactive press-and-hold button."
+  },
+  {
+   "file": "media/apps/01M8DYCMSEWEHTFCSXBHZCMJNB/ppwvgkpb1anqdaccyw-lg-56a39a58.webp",
+   "position": 3,
+   "caption": "Interactive start screen with an expanding circular button during press-and-hold."
+  },
+  {
+   "file": "media/apps/01M8DYCMSEWEHTFCSXBHZCMJNB/ppdc6wenx7jefh9b91-lg-83351bf3.webp",
+   "position": 4,
+   "caption": "Transition screen showing fluid graphic shapes filling the background."
+  },
+  {
+   "file": "media/apps/01M8DYCMSEWEHTFCSXBHZCMJNB/ppdwxzy8apvy7g5zcs-lg-8e9ab78e.webp",
+   "position": 5,
+   "caption": "Feature overview carousel slide explaining impactful habits with action buttons."
+  },
+  {
+   "file": "media/apps/01M8DYCMSEWEHTFCSXBHZCMJNB/ppqyg3pw39pjefj0dt-lg-f8466652.webp",
+   "position": 6,
+   "caption": "Second onboarding slide introducing habit check-ins and progress tracking."
+  },
+  {
+   "file": "media/apps/01M8DYCMSEWEHTFCSXBHZCMJNB/ppbcxstjb09m5ancjc-lg-5ce56f66.webp",
+   "position": 7,
+   "caption": "Third onboarding slide describing mindset principles with call-to-action buttons."
+  },
+  {
+   "file": "media/apps/01M8DYCMSEWEHTFCSXBHZCMJNB/ppn0bk7x5dgqvszden-lg-94eaa89f.webp",
+   "position": 8,
+   "caption": "Bottom sheet asking to accept terms and conditions to continue with an account."
+  },
+  {
+   "file": "media/apps/01M8DYCMSEWEHTFCSXBHZCMJNB/ppk3k9pfxvrd69x1z2-lg-8b67d29c.webp",
+   "position": 9,
+   "caption": "Sign-up bottom sheet with options to continue with Email, Google, or Apple."
+  },
+  {
+   "file": "media/apps/01M8DYCMSEWEHTFCSXBHZCMJNB/pp0jm469hkf9d33mn3-lg-6acbce25.webp",
+   "position": 10,
+   "caption": "Email address entry field with a prompt to send a verification code."
+  },
+  {
+   "file": "media/apps/01M8DYCMSEWEHTFCSXBHZCMJNB/pp2v3mv61w6x7m5tny-lg-b4625eca.webp",
+   "position": 11,
+   "caption": "Completed email address entry with an active keyboard and enabled send button."
+  },
+  {
+   "file": "media/apps/01M8DYCMSEWEHTFCSXBHZCMJNB/ppdeehy9tnm90f1bn8-lg-ae922a0b.webp",
+   "position": 12,
+   "caption": "Verification code input screen with resend link and instructions to check email."
+  },
+  {
+   "file": "media/apps/01M8DYCMSEWEHTFCSXBHZCMJNB/pp5yrb86pzebxegxrf-lg-7aed5832.webp",
+   "position": 13,
+   "caption": "Entered verification code with an active keyboard and continue button."
+  },
+  {
+   "file": "media/apps/01M8DYCMSEWEHTFCSXBHZCMJNB/ppqm5vngxz4f5ds1er-lg-8d865264.webp",
+   "position": 14,
+   "caption": "Dimmed verification screen with a loading indicator verifying the entered code."
+  },
+  {
+   "file": "media/apps/01M8DYCMSEWEHTFCSXBHZCMJNB/pp9wem3re5wveqxnc7-lg-9c1331e5.webp",
+   "position": 15,
+   "caption": "Centered loading spinner on a solid dark background."
+  },
+  {
+   "file": "media/apps/01M8DYCMSEWEHTFCSXBHZCMJNB/ppz8nszvej0bj9pd3a-lg-a14ab52d.webp",
+   "position": 16,
+   "caption": "Name entry form with fields for first and last name and a progress bar."
+  },
+  {
+   "file": "media/apps/01M8DYCMSEWEHTFCSXBHZCMJNB/ppafe4kftz7dzpspq0-lg-49c2537a.webp",
+   "position": 17,
+   "caption": "Name entry screen with first and last name input fields and an on-screen keyboard."
+  },
+  {
+   "file": "media/apps/01M8DYCMSEWEHTFCSXBHZCMJNB/pphqyxatkww35key1m-lg-6c155f1c.webp",
+   "position": 18,
+   "caption": "Profile photo setup screen featuring a circular placeholder and a button to create an account."
+  },
+  {
+   "file": "media/apps/01M8DYCMSEWEHTFCSXBHZCMJNB/ppq07kq2a1krp1p4sz-lg-6aa774c5.webp",
+   "position": 19,
+   "caption": "Photo selection modal displaying a portrait image preview with Cancel and Choose actions."
+  },
+  {
+   "file": "media/apps/01M8DYCMSEWEHTFCSXBHZCMJNB/pp9ctbv8e33rh08jck-lg-7a315187.webp",
+   "position": 20,
+   "caption": "Profile photo confirmation screen displaying the selected user photo inside the circular frame."
+  }
+ ]
+}

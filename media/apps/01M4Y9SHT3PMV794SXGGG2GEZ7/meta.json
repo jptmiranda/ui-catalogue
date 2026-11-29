@@ -1,0 +1,115 @@
+{
+ "id": "01M4Y9SHT3PMV794SXGGG2GEZ7",
+ "slug": "klarna-5ici",
+ "name": "Klarna",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "account setup",
+  "payment method",
+  "home"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/klarna-5ici",
+ "screens": [
+  {
+   "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp9e11thrfcw3pmzwy-lg-be7920e1.webp",
+   "position": 1,
+   "caption": "Splash screen displaying a centered pink logo badge on a plain white background."
+  },
+  {
+   "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppf482wf8xfgjvrx52-lg-c98ed102.webp",
+   "position": 2,
+   "caption": "Terms agreement and welcome screen with benefit bullets, a region selector, and an unchecked consent box."
+  },
+  {
+   "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppmgw3k5q22cvht4qe-lg-e95a6529.webp",
+   "position": 3,
+   "caption": "Terms agreement screen with a checked consent box and an enabled continue button."
+  },
+  {
+   "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp2ff19dh3na5k3sre-lg-11995a77.webp",
+   "position": 4,
+   "caption": "Shopping home screen featuring top cards, search bar, store grid, and bottom navigation tab bar."
+  },
+  {
+   "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pppv5s7sr5fhfkpnwj-lg-bd262f4f.webp",
+   "position": 5,
+   "caption": "Shopping feed scrolled horizontally across featured cards above popular partner stores."
+  },
+  {
+   "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppwpr3j9v8ppjgyjqz-lg-a33ec3c9.webp",
+   "position": 6,
+   "caption": "Country selection sheet showing a search field and a list of countries with radio options."
+  },
+  {
+   "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppyxbw9kzm90dhnz4g-lg-d409a6df.webp",
+   "position": 7,
+   "caption": "Filtered country picker sheet displaying a single search match for Canada."
+  },
+  {
+   "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp0cxsh6qdmx07mmvt-lg-2c496391.webp",
+   "position": 8,
+   "caption": "Sign-in prompt with an input field for phone number or email and a continue button."
+  },
+  {
+   "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppe54g2daw1zxst1qp-lg-0d65ed82.webp",
+   "position": 9,
+   "caption": "Account registration prompt with an input field for a phone number."
+  },
+  {
+   "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppac7e0xadsrp7tx2f-lg-e6ff8926.webp",
+   "position": 10,
+   "caption": "Account registration form with an entered phone number and a continue button."
+  },
+  {
+   "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp218rtnmssn1141x1-lg-5454b9ea.webp",
+   "position": 11,
+   "caption": "Six-digit SMS verification code entry with a notification banner confirming the code was sent."
+  },
+  {
+   "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp2xr927re5cnvs7cj-lg-ba684d48.webp",
+   "position": 12,
+   "caption": "Email collection step with an input field and a continue button."
+  },
+  {
+   "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppknee089ey17qbjqe-lg-8da9bb2c.webp",
+   "position": 13,
+   "caption": "Email address entry step with a populated email field and an active continue button."
+  },
+  {
+   "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppx7fjnytqttv8s6ac-lg-38b1d1b7.webp",
+   "position": 14,
+   "caption": "Email verification step asking for a six-digit code, with a confirmation banner."
+  },
+  {
+   "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppzmvy2jb0qq78ydm2-lg-b6791b8d.webp",
+   "position": 15,
+   "caption": "Email verification code input filled with a 6-digit code and a loading spinner on the submit button."
+  },
+  {
+   "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppzvsvrwq0ghb28m8k-lg-1e299e68.webp",
+   "position": 16,
+   "caption": "Six-digit PIN creation screen with an on-screen numeric keypad."
+  },
+  {
+   "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp371zae6kxg3fpf2f-lg-ab547f88.webp",
+   "position": 17,
+   "caption": "PIN confirmation screen prompting user to repeat their security code with a number pad."
+  },
+  {
+   "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp88665x8c4dh2eqd0-lg-19777e19.webp",
+   "position": 18,
+   "caption": "PIN confirmation screen with filled dots indicating entered digits above a number pad."
+  },
+  {
+   "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppr2pqnc9yw0yme0yd-lg-b27668bc.webp",
+   "position": 19,
+   "caption": "Biometric authentication prompt asking to enable Face ID login with a Continue button."
+  },
+  {
+   "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp4n27eyas0mxsssr0-lg-abd28d73.webp",
+   "position": 20,
+   "caption": "Notification permission prompt explaining fraud alerts, confirmations, and reminders."
+  }
+ ]
+}

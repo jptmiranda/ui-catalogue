@@ -1,0 +1,115 @@
+{
+ "id": "01M4Y9QWG1QMB7F21PYWAJ80XM",
+ "slug": "headspace-imfa",
+ "name": "Headspace",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "progress",
+  "reminder",
+  "account setup"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/headspace-imfa",
+ "screens": [
+  {
+   "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp0gj1hbmqvzbe9v7d-lg-86b7060f.webp",
+   "position": 1,
+   "caption": "Headspace, screen 1"
+  },
+  {
+   "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppz0garycpyyc71eax-lg-2613cac9.webp",
+   "position": 2,
+   "caption": "Breathing exercise animation prompting the user to breathe out."
+  },
+  {
+   "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppb41nrn7z6mys63q4-lg-eb7dbad1.webp",
+   "position": 3,
+   "caption": "Welcome screen with legal agreement checkbox and account options."
+  },
+  {
+   "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp7346a72x3phwc3pt-lg-a4f5047a.webp",
+   "position": 4,
+   "caption": "Welcome screen showing checked terms checkbox with active registration buttons."
+  },
+  {
+   "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pptzd6by7byk9e6jsy-lg-18b1f8d7.webp",
+   "position": 5,
+   "caption": "Account registration options with social login buttons."
+  },
+  {
+   "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppx0h3sgn36z3axtg4-lg-b7e41931.webp",
+   "position": 6,
+   "caption": "Account creation form with empty input fields."
+  },
+  {
+   "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppvgncs1v50rtgjhaq-lg-8e7db8a2.webp",
+   "position": 7,
+   "caption": "Filled sign up form displaying password requirements."
+  },
+  {
+   "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp365n2ybpchkzjs89-lg-1d140a71.webp",
+   "position": 8,
+   "caption": "Onboarding carousel slide highlighting mindfulness benefits."
+  },
+  {
+   "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp5kjxr6bqyjzw4qxx-lg-0dfe9d36.webp",
+   "position": 9,
+   "caption": "Onboarding carousel slide highlighting science-backed meditation stats."
+  },
+  {
+   "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppx7n6w8bjvtenyenj-lg-7568dcca.webp",
+   "position": 10,
+   "caption": "Mindfulness goal selection screen with a list of unselected radio options."
+  },
+  {
+   "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppheg8rwkk08sdrk4d-lg-c666f736.webp",
+   "position": 11,
+   "caption": "Mindfulness goal selection screen with an active choice and a Continue button."
+  },
+  {
+   "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppfaw9arrkvaswwf6e-lg-d7660691.webp",
+   "position": 12,
+   "caption": "Information screen explaining mindfulness features and exercises."
+  },
+  {
+   "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppwvv64y6ekbsyz7kv-lg-fb52dafc.webp",
+   "position": 13,
+   "caption": "Subscription paywall screen explaining free trial timeline and pricing options."
+  },
+  {
+   "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppbw637k9w0fxkryxz-lg-f04108bf.webp",
+   "position": 14,
+   "caption": "Subscription screen showing a purchase successful confirmation dialog."
+  },
+  {
+   "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppnc0y2nq4tjyp0sp0-lg-b717ee92.webp",
+   "position": 15,
+   "caption": "Post-trial confirmation screen requesting notification permission."
+  },
+  {
+   "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppzh0qde77y0nq4mgt-lg-397ef2ad.webp",
+   "position": 16,
+   "caption": "Introduction screen for a mindfulness style quiz."
+  },
+  {
+   "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppqqhkc1chzwk9zydf-lg-88e14552.webp",
+   "position": 17,
+   "caption": "Quiz question screen about previous mindfulness experience with a progress bar."
+  },
+  {
+   "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp16s4j2dcc7jqsc8z-lg-a6905cea.webp",
+   "position": 18,
+   "caption": "Mindfulness experience survey question with single-select radio options and a continue button."
+  },
+  {
+   "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppefehpg8wpt6dace2-lg-f631078f.webp",
+   "position": 19,
+   "caption": "Full-screen blue loading screen displaying text while selecting a personalized course."
+  },
+  {
+   "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppc8d83nw0x9deatm9-lg-7bc9eb9d.webp",
+   "position": 20,
+   "caption": "Mindfulness personality profile result screen showing 'The Calm Explorer' badge and description."
+  }
+ ]
+}

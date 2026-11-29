@@ -1,0 +1,115 @@
+{
+ "id": "01M6E577ZKQJHZT1ZG4EWVF0R5",
+ "slug": "aboard-web",
+ "name": "Aboard",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "dashboard",
+  "calendar",
+  "home"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/aboard-web",
+ "screens": [
+  {
+   "file": "media/apps/01M6E577ZKQJHZT1ZG4EWVF0R5/pp1w6ngy7t8bsmztrw-lg-31ad4097.webp",
+   "position": 1,
+   "caption": "Landing page with headline, call to action buttons, and a preview of the workspace dashboard."
+  },
+  {
+   "file": "media/apps/01M6E577ZKQJHZT1ZG4EWVF0R5/ppr10mxxnc7jf795d6-lg-80ff5462.webp",
+   "position": 2,
+   "caption": "Sign up form next to an illustrated puzzle piece graphic."
+  },
+  {
+   "file": "media/apps/01M6E577ZKQJHZT1ZG4EWVF0R5/pp4rax94xj57wymdf8-lg-d932f625.webp",
+   "position": 3,
+   "caption": "Sign up form filled with blurred personal and company details."
+  },
+  {
+   "file": "media/apps/01M6E577ZKQJHZT1ZG4EWVF0R5/ppcd3g772nt9v6rwby-lg-f6e17c14.webp",
+   "position": 4,
+   "caption": "Email verification screen with empty one-time code entry boxes."
+  },
+  {
+   "file": "media/apps/01M6E577ZKQJHZT1ZG4EWVF0R5/ppk11k8nsvdkb19cq3-lg-426796b5.webp",
+   "position": 5,
+   "caption": "Email verification screen with partial digits entered in the code inputs."
+  },
+  {
+   "file": "media/apps/01M6E577ZKQJHZT1ZG4EWVF0R5/ppbgwt00mawr2kd2de-lg-9bf0ba29.webp",
+   "position": 6,
+   "caption": "Email verification screen displaying an invalid code error message."
+  },
+  {
+   "file": "media/apps/01M6E577ZKQJHZT1ZG4EWVF0R5/ppstak5wy6stwqjft3-lg-17c8b4da.webp",
+   "position": 7,
+   "caption": "HR workspace home dashboard with card widgets and a top notification alert banner."
+  },
+  {
+   "file": "media/apps/01M6E577ZKQJHZT1ZG4EWVF0R5/pp1fw6a2b0cxaxz01z-lg-b4d87d06.webp",
+   "position": 8,
+   "caption": "HR dashboard home overview displaying empty state widgets for tasks, birthdays, and requests."
+  },
+  {
+   "file": "media/apps/01M6E577ZKQJHZT1ZG4EWVF0R5/pphk0x3zgesx5pq6wk-lg-6a2e6583.webp",
+   "position": 9,
+   "caption": "Modal dialog with empty form fields to enter personal profile details for a new employee."
+  },
+  {
+   "file": "media/apps/01M6E577ZKQJHZT1ZG4EWVF0R5/ppnbn90q7q0jdw0pq0-lg-084d8d8d.webp",
+   "position": 10,
+   "caption": "New employee form modal with work and personal email fields filled out."
+  },
+  {
+   "file": "media/apps/01M6E577ZKQJHZT1ZG4EWVF0R5/ppn0vkq1cv0wkfq9ww-lg-6863fc5d.webp",
+   "position": 11,
+   "caption": "New employee form modal with a calendar date picker popover open over the birthday field."
+  },
+  {
+   "file": "media/apps/01M6E577ZKQJHZT1ZG4EWVF0R5/pps193tjkaqfnjyed8-lg-8e44d667.webp",
+   "position": 12,
+   "caption": "New employee form modal with a selected birthday date in the text field."
+  },
+  {
+   "file": "media/apps/01M6E577ZKQJHZT1ZG4EWVF0R5/pp5pwkpdskjn7nm2ys-lg-e779d975.webp",
+   "position": 13,
+   "caption": "New employee modal with personal details and employee ID filled in."
+  },
+  {
+   "file": "media/apps/01M6E577ZKQJHZT1ZG4EWVF0R5/ppavy2nqspvhss542k-lg-5deec15d.webp",
+   "position": 14,
+   "caption": "New employee creation dialog with an open dropdown menu for selecting a public holiday calendar."
+  },
+  {
+   "file": "media/apps/01M6E577ZKQJHZT1ZG4EWVF0R5/ppwbbrppwzkm4ajr97-lg-dcf50298.webp",
+   "position": 15,
+   "caption": "New employee form modal showing Singapore chosen as the public holiday calendar."
+  },
+  {
+   "file": "media/apps/01M6E577ZKQJHZT1ZG4EWVF0R5/ppktxvvjx3v7fscg7v-lg-f4f7b643.webp",
+   "position": 16,
+   "caption": "New employee dialog displaying position details, workdays, and salary setup options."
+  },
+  {
+   "file": "media/apps/01M6E577ZKQJHZT1ZG4EWVF0R5/pp14489sftd4b8hd4q-lg-a62ab223.webp",
+   "position": 17,
+   "caption": "Modal dialog for adding a new employee with workday selection, salary inputs, and position fields."
+  },
+  {
+   "file": "media/apps/01M6E577ZKQJHZT1ZG4EWVF0R5/pps5bj1wpts5hy2zzb-lg-e22c6dd8.webp",
+   "position": 18,
+   "caption": "Employee creation modal with a salary amount entered into the text field."
+  },
+  {
+   "file": "media/apps/01M6E577ZKQJHZT1ZG4EWVF0R5/pp69h3tf7cxta24b9e-lg-c9b60924.webp",
+   "position": 19,
+   "caption": "Employee creation modal with an expanded currency dropdown menu."
+  },
+  {
+   "file": "media/apps/01M6E577ZKQJHZT1ZG4EWVF0R5/ppgtg7zcnc987qk1wq-lg-a0df932a.webp",
+   "position": 20,
+   "caption": "Employee creation modal displaying selected United States Dollar currency."
+  }
+ ]
+}

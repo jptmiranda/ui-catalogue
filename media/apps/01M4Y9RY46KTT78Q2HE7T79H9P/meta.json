@@ -1,0 +1,115 @@
+{
+ "id": "01M4Y9RY46KTT78Q2HE7T79H9P",
+ "slug": "spotify",
+ "name": "Spotify",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "playlists",
+  "audio player",
+  "media editor"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/spotify",
+ "screens": [
+  {
+   "file": "media/apps/01M4Y9RY46KTT78Q2HE7T79H9P/ppq3w7bnn10frgk0q0-lg-37d09e78.webp",
+   "position": 1,
+   "caption": "Splash screen with the green app logo centered on a black background."
+  },
+  {
+   "file": "media/apps/01M4Y9RY46KTT78Q2HE7T79H9P/pp3ex30q24fzhyxsap-lg-4adf1a4e.webp",
+   "position": 2,
+   "caption": "Welcome screen with app branding, a tagline, and sign up or log in buttons."
+  },
+  {
+   "file": "media/apps/01M4Y9RY46KTT78Q2HE7T79H9P/ppqdc5h9wn14wfeamz-lg-0bdf8e39.webp",
+   "position": 3,
+   "caption": "Sign-up options screen offering email, Google, and Apple login methods."
+  },
+  {
+   "file": "media/apps/01M4Y9RY46KTT78Q2HE7T79H9P/pp65ncgedyj4r4awht-lg-c6872070.webp",
+   "position": 4,
+   "caption": "Email input form for account creation with an active keyboard."
+  },
+  {
+   "file": "media/apps/01M4Y9RY46KTT78Q2HE7T79H9P/ppnhxzm82q4972fdhx-lg-c03e14d6.webp",
+   "position": 5,
+   "caption": "Email input form filled in with an email address and an enabled next button."
+  },
+  {
+   "file": "media/apps/01M4Y9RY46KTT78Q2HE7T79H9P/ppp2ba9h6bkzpmvv3d-lg-4ab6d53f.webp",
+   "position": 6,
+   "caption": "Email submission screen displaying a loading indicator inside the input field."
+  },
+  {
+   "file": "media/apps/01M4Y9RY46KTT78Q2HE7T79H9P/pp74h7t4339jqnxbwy-lg-69f81369.webp",
+   "position": 7,
+   "caption": "Password creation field with character requirements and an obscured input toggle."
+  },
+  {
+   "file": "media/apps/01M4Y9RY46KTT78Q2HE7T79H9P/ppr9vdvg61ex0dbezd-lg-d6c7e052.webp",
+   "position": 8,
+   "caption": "Password creation screen with password entered and the next button highlighted."
+  },
+  {
+   "file": "media/apps/01M4Y9RY46KTT78Q2HE7T79H9P/ppgyqaq847790q49n6-lg-eb50f8dc.webp",
+   "position": 9,
+   "caption": "Date of birth entry step with an active date picker wheel."
+  },
+  {
+   "file": "media/apps/01M4Y9RY46KTT78Q2HE7T79H9P/ppfbh53kwbyc3b8e1v-lg-5da9fb38.webp",
+   "position": 10,
+   "caption": "Date of birth form with a populated birth date and date picker open."
+  },
+  {
+   "file": "media/apps/01M4Y9RY46KTT78Q2HE7T79H9P/ppyb845f5kqtymsqg1-lg-63a7c4cd.webp",
+   "position": 11,
+   "caption": "Profile name input form with terms of service agreements."
+  },
+  {
+   "file": "media/apps/01M4Y9RY46KTT78Q2HE7T79H9P/pp5eyvmdmak1epw4w9-lg-c1538160.webp",
+   "position": 12,
+   "caption": "Name entry screen with marketing consent checkbox checked."
+  },
+  {
+   "file": "media/apps/01M4Y9RY46KTT78Q2HE7T79H9P/pp34myk8a2qb1qhpz5-lg-7dc71abf.webp",
+   "position": 13,
+   "caption": "Dark loading screen with three animated dots centered."
+  },
+  {
+   "file": "media/apps/01M4Y9RY46KTT78Q2HE7T79H9P/pp60sym5pmdafx4c8z-lg-ca088605.webp",
+   "position": 14,
+   "caption": "Push notification permission prompt with card illustration and action buttons."
+  },
+  {
+   "file": "media/apps/01M4Y9RY46KTT78Q2HE7T79H9P/ppw5z0ye8n91jv374m-lg-2fd1fe2f.webp",
+   "position": 15,
+   "caption": "Artist selection onboarding screen with a search bar and skeleton avatar placeholders."
+  },
+  {
+   "file": "media/apps/01M4Y9RY46KTT78Q2HE7T79H9P/ppfwfmd7rtagv6qt5x-lg-3f2a324f.webp",
+   "position": 16,
+   "caption": "Grid of artist photo avatars for selecting music preferences."
+  },
+  {
+   "file": "media/apps/01M4Y9RY46KTT78Q2HE7T79H9P/pptvxwax1rb0kb58xr-lg-1c70e6d4.webp",
+   "position": 17,
+   "caption": "Grid of artist circular avatars with a search bar to choose favorite artists."
+  },
+  {
+   "file": "media/apps/01M4Y9RY46KTT78Q2HE7T79H9P/ppnepy4e6ns21fs75e-lg-87f15cb3.webp",
+   "position": 18,
+   "caption": "Grid of chosen artists with checkmarks and floating action buttons to proceed."
+  },
+  {
+   "file": "media/apps/01M4Y9RY46KTT78Q2HE7T79H9P/ppqmgg9zhy4qbheax7-lg-04841b59.webp",
+   "position": 19,
+   "caption": "Grid of podcast covers and category tiles with a search bar and Done button."
+  },
+  {
+   "file": "media/apps/01M4Y9RY46KTT78Q2HE7T79H9P/pphnfhh4bwm9ywqd7r-lg-1ec32376.webp",
+   "position": 20,
+   "caption": "Podcast selection grid showing a selected show with a checkmark badge."
+  }
+ ]
+}

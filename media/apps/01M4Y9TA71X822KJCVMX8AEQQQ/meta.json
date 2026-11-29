@@ -1,0 +1,115 @@
+{
+ "id": "01M4Y9TA71X822KJCVMX8AEQQQ",
+ "slug": "cash-app-q88x",
+ "name": "Cash App",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "account setup",
+  "verification",
+  "product detail"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/cash-app-q88x",
+ "screens": [
+  {
+   "file": "media/apps/01M4Y9TA71X822KJCVMX8AEQQQ/ppjw48ssnjg7f2pn5n-lg-998ea181.webp",
+   "position": 1,
+   "caption": "Login and signup step prompting for a phone number with legal terms and an email option."
+  },
+  {
+   "file": "media/apps/01M4Y9TA71X822KJCVMX8AEQQQ/pp90dpgx746qr5a0bx-lg-f42cf92e.webp",
+   "position": 2,
+   "caption": "Green splash screen with a centered black dollar sign app icon."
+  },
+  {
+   "file": "media/apps/01M4Y9TA71X822KJCVMX8AEQQQ/ppg30f6knpv931pbyv-lg-f9289743.webp",
+   "position": 3,
+   "caption": "Blank black debit card canvas with drawing and stamp editing tools."
+  },
+  {
+   "file": "media/apps/01M4Y9TA71X822KJCVMX8AEQQQ/pp7mnhvdt2bdcjkjhv-lg-b4b81610.webp",
+   "position": 4,
+   "caption": "Welcome screen introducing zero fee money management with graphic elements and a Get started button."
+  },
+  {
+   "file": "media/apps/01M4Y9TA71X822KJCVMX8AEQQQ/ppz45dvbwz2fh668ya-lg-b17db74c.webp",
+   "position": 5,
+   "caption": "Employer name text input screen filled in with company name and a next button."
+  },
+  {
+   "file": "media/apps/01M4Y9TA71X822KJCVMX8AEQQQ/ppxf73gd4w68cftvfj-lg-27cafadc.webp",
+   "position": 6,
+   "caption": "Stock investing introduction with animated ticker tags and a buy button."
+  },
+  {
+   "file": "media/apps/01M4Y9TA71X822KJCVMX8AEQQQ/pph4chhy9gxe8va6xg-lg-5b2c70de.webp",
+   "position": 7,
+   "caption": "Phone number entry form filled in with an active Next button and back navigation."
+  },
+  {
+   "file": "media/apps/01M4Y9TA71X822KJCVMX8AEQQQ/ppfy76xtpzj2me22rc-lg-bea2aec7.webp",
+   "position": 8,
+   "caption": "Selected relationship option showing parent checked with an enabled continue button."
+  },
+  {
+   "file": "media/apps/01M4Y9TA71X822KJCVMX8AEQQQ/ppengh0xr71mk3d73f-lg-f7e8174c.webp",
+   "position": 9,
+   "caption": "Verification code input prompt with resend timer and next action button."
+  },
+  {
+   "file": "media/apps/01M4Y9TA71X822KJCVMX8AEQQQ/ppmdqwnnh7ypzd232j-lg-f396730d.webp",
+   "position": 10,
+   "caption": "Menu for bitcoin options, display currency settings, and news feed cards at the bottom."
+  },
+  {
+   "file": "media/apps/01M4Y9TA71X822KJCVMX8AEQQQ/ppp5xnav5g2em0v39q-lg-0a9edaf6.webp",
+   "position": 11,
+   "caption": "SMS confirmation code entered into a text field with active Next button."
+  },
+  {
+   "file": "media/apps/01M4Y9TA71X822KJCVMX8AEQQQ/ppt3ajha7rjbe1fsgr-lg-0db3f54e.webp",
+   "position": 12,
+   "caption": "Debit card linking form with fields for card number, expiration date, CVV, and ZIP code."
+  },
+  {
+   "file": "media/apps/01M4Y9TA71X822KJCVMX8AEQQQ/ppcz2g3s1jnjg5v2wx-lg-b5203a4d.webp",
+   "position": 13,
+   "caption": "Bottom sheet modal offering options to create a personal, business, or link an existing account."
+  },
+  {
+   "file": "media/apps/01M4Y9TA71X822KJCVMX8AEQQQ/ppg2ss03vgnn6jjs5s-lg-e5b4e95a.webp",
+   "position": 14,
+   "caption": "Completed debit card entry screen with active Link Card button and skip option."
+  },
+  {
+   "file": "media/apps/01M4Y9TA71X822KJCVMX8AEQQQ/ppv868dfz1jte7am3a-lg-919d14a6.webp",
+   "position": 15,
+   "caption": "Form fields for entering legal first and last name with an explanation text and Next button."
+  },
+  {
+   "file": "media/apps/01M4Y9TA71X822KJCVMX8AEQQQ/ppqh25b60wgrymczv0-lg-3b749176.webp",
+   "position": 16,
+   "caption": "Completed first and last name input fields with Next button active."
+  },
+  {
+   "file": "media/apps/01M4Y9TA71X822KJCVMX8AEQQQ/ppanp3bn74ewcj5kht-lg-ce43fae3.webp",
+   "position": 17,
+   "caption": "Date of birth entry field filled with numerical date format and a Next button below."
+  },
+  {
+   "file": "media/apps/01M4Y9TA71X822KJCVMX8AEQQQ/ppj1v7we22rmvysdbc-lg-cb2593a9.webp",
+   "position": 18,
+   "caption": "Text input field for choosing a Cashtag username with preview URL and a Next button."
+  },
+  {
+   "file": "media/apps/01M4Y9TA71X822KJCVMX8AEQQQ/ppb7zpvah8cs2dcshh-lg-16cd9b0a.webp",
+   "position": 19,
+   "caption": "Account security options explanation with list of triggers and action buttons at the bottom."
+  },
+  {
+   "file": "media/apps/01M4Y9TA71X822KJCVMX8AEQQQ/ppgybhv6dy86mxc75r-lg-fec50828.webp",
+   "position": 20,
+   "caption": "Empty four-digit PIN entry dots with prompt to create a security PIN."
+  }
+ ]
+}

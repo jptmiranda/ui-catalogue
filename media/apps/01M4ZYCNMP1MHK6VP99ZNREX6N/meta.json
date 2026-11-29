@@ -1,0 +1,115 @@
+{
+ "id": "01M4ZYCNMP1MHK6VP99ZNREX6N",
+ "slug": "masterclass-frhc",
+ "name": "MasterClass",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "video player",
+  "home",
+  "comments"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/masterclass-frhc",
+ "screens": [
+  {
+   "file": "media/apps/01M4ZYCNMP1MHK6VP99ZNREX6N/ppvwxk68ybvyfz1yvm-lg-156f05ec.webp",
+   "position": 1,
+   "caption": "Splash screen with the red brand logo centered on a black background."
+  },
+  {
+   "file": "media/apps/01M4ZYCNMP1MHK6VP99ZNREX6N/pp9mcd9b185wc90pqv-lg-0acc1305.webp",
+   "position": 2,
+   "caption": "Welcome carousel slide displaying photos of instructors with action buttons at the bottom."
+  },
+  {
+   "file": "media/apps/01M4ZYCNMP1MHK6VP99ZNREX6N/ppk6ammkqn87je5hpc-lg-41fd790e.webp",
+   "position": 3,
+   "caption": "Second onboarding slide introducing class topics alongside instructor video stills."
+  },
+  {
+   "file": "media/apps/01M4ZYCNMP1MHK6VP99ZNREX6N/pph0ckjczbnx3sj73e-lg-05cdebe7.webp",
+   "position": 4,
+   "caption": "Account registration options presenting social login buttons and standard sign-up."
+  },
+  {
+   "file": "media/apps/01M4ZYCNMP1MHK6VP99ZNREX6N/ppefw6mwyvwzcmkz4p-lg-36edb49a.webp",
+   "position": 5,
+   "caption": "Email and password creation form with an active software keyboard."
+  },
+  {
+   "file": "media/apps/01M4ZYCNMP1MHK6VP99ZNREX6N/pp89w2hss1veaak3gx-lg-2172c8c8.webp",
+   "position": 6,
+   "caption": "Completed account registration form with filled email ready to submit."
+  },
+  {
+   "file": "media/apps/01M4ZYCNMP1MHK6VP99ZNREX6N/pp9j43mseb9ahgcg7p-lg-1c5bed53.webp",
+   "position": 7,
+   "caption": "Sign-up loading state displaying a centered spinner indicator."
+  },
+  {
+   "file": "media/apps/01M4ZYCNMP1MHK6VP99ZNREX6N/ppfks2ngb33mbpdqbe-lg-bf656601.webp",
+   "position": 8,
+   "caption": "Notification opt-in prompt outlining update benefits in a dark card overlay."
+  },
+  {
+   "file": "media/apps/01M4ZYCNMP1MHK6VP99ZNREX6N/ppkash11hjh362eydm-lg-990145e9.webp",
+   "position": 9,
+   "caption": "System permission alert requesting notification access over an onboarding screen."
+  },
+  {
+   "file": "media/apps/01M4ZYCNMP1MHK6VP99ZNREX6N/ppa4np5drf728ag4k2-lg-780743e1.webp",
+   "position": 10,
+   "caption": "Home screen showing featured classes and an upsell banner to join All-Access."
+  },
+  {
+   "file": "media/apps/01M4ZYCNMP1MHK6VP99ZNREX6N/ppsyx1tdtcc858b2km-lg-6cf6bb71.webp",
+   "position": 11,
+   "caption": "Subscription paywall displaying plan options and included membership features."
+  },
+  {
+   "file": "media/apps/01M4ZYCNMP1MHK6VP99ZNREX6N/ppadt1c11sbac13cnc-lg-5843d03b.webp",
+   "position": 12,
+   "caption": "Subscription plan selection list with pricing details and renewal reminder info."
+  },
+  {
+   "file": "media/apps/01M4ZYCNMP1MHK6VP99ZNREX6N/ppzcakwsf1eakje13p-lg-928b268e.webp",
+   "position": 13,
+   "caption": "Subscription plans screen with the Standard plan selected and active confirm button."
+  },
+  {
+   "file": "media/apps/01M4ZYCNMP1MHK6VP99ZNREX6N/ppswxgqqgejgdk1gfk-lg-8fbb8a7b.webp",
+   "position": 14,
+   "caption": "Purchase confirmation dialog overlay confirming successful transaction."
+  },
+  {
+   "file": "media/apps/01M4ZYCNMP1MHK6VP99ZNREX6N/ppq30ffn4qw3c9xxzz-lg-3cb951d3.webp",
+   "position": 15,
+   "caption": "Home feed displaying category filters and carousel of recommended courses."
+  },
+  {
+   "file": "media/apps/01M4ZYCNMP1MHK6VP99ZNREX6N/ppnrcck0br7gj73c9c-lg-7993b06e.webp",
+   "position": 16,
+   "caption": "Featured course carousel with category chips and action buttons."
+  },
+  {
+   "file": "media/apps/01M4ZYCNMP1MHK6VP99ZNREX6N/ppqwww3a1we7m17jxz-lg-1441cb56.webp",
+   "position": 17,
+   "caption": "Course feed with video cards under topic sections."
+  },
+  {
+   "file": "media/apps/01M4ZYCNMP1MHK6VP99ZNREX6N/ppeepg6entvej59cre-lg-eccc8466.webp",
+   "position": 18,
+   "caption": "Continue watching section alongside curated course categories."
+  },
+  {
+   "file": "media/apps/01M4ZYCNMP1MHK6VP99ZNREX6N/ppnd5qmxsgnd0hjwa9-lg-e59f3319.webp",
+   "position": 19,
+   "caption": "Browse feed highlighting original series and themed collections."
+  },
+  {
+   "file": "media/apps/01M4ZYCNMP1MHK6VP99ZNREX6N/ppyqj172x235yvw91e-lg-b35ff2ba.webp",
+   "position": 20,
+   "caption": "Home feed bottom section with a library discovery banner."
+  }
+ ]
+}

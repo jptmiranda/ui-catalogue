@@ -1,0 +1,115 @@
+{
+ "id": "01M6AZ8KPKQR2CRE4DSJY81GYN",
+ "slug": "deel-web",
+ "name": "Deel",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "dashboard",
+  "home",
+  "charts"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/deel-web",
+ "screens": [
+  {
+   "file": "media/apps/01M6AZ8KPKQR2CRE4DSJY81GYN/pp8ee4wzv8dkyggn09-lg-9ab2ef63.webp",
+   "position": 1,
+   "caption": "Marketing landing page with a payroll headline, demo buttons, a product video preview and customer logos."
+  },
+  {
+   "file": "media/apps/01M6AZ8KPKQR2CRE4DSJY81GYN/ppt88r58erkddqmqc2-lg-5f752cc1.webp",
+   "position": 2,
+   "caption": "Login card with Google sign-in and all login options beside a playful desk illustration."
+  },
+  {
+   "file": "media/apps/01M6AZ8KPKQR2CRE4DSJY81GYN/ppmkk7tkthebk2ngag-lg-e3b9831c.webp",
+   "position": 3,
+   "caption": "Organization account signup form with Google sign-up option and an empty email field."
+  },
+  {
+   "file": "media/apps/01M6AZ8KPKQR2CRE4DSJY81GYN/pp2bfcvac5pcybca7w-lg-f59ba9f8.webp",
+   "position": 4,
+   "caption": "Organization account signup with an email entered and the continue button enabled."
+  },
+  {
+   "file": "media/apps/01M6AZ8KPKQR2CRE4DSJY81GYN/pps0hbh756sfv7c4g8-lg-80409dc9.webp",
+   "position": 5,
+   "caption": "Use case picker with three illustrated cards: hire people globally, work as a contractor, create a profile."
+  },
+  {
+   "file": "media/apps/01M6AZ8KPKQR2CRE4DSJY81GYN/ppnpyz1z7k46b6g1em-lg-94980109.webp",
+   "position": 6,
+   "caption": "Signup form with empty password and legal name fields, preferred name checkbox and disabled create button."
+  },
+  {
+   "file": "media/apps/01M6AZ8KPKQR2CRE4DSJY81GYN/ppqypx5vta6mmbdp0j-lg-5a509a82.webp",
+   "position": 7,
+   "caption": "Completed signup form with masked password, first and last name, and an active create account button."
+  },
+  {
+   "file": "media/apps/01M6AZ8KPKQR2CRE4DSJY81GYN/pp9567chrmnjdw3qht-lg-6dc7b7f1.webp",
+   "position": 8,
+   "caption": "Signup form with the password revealed as plain text, filled names and a create account button."
+  },
+  {
+   "file": "media/apps/01M6AZ8KPKQR2CRE4DSJY81GYN/pps7mxprhbs51x6924-lg-6e1d5545.webp",
+   "position": 9,
+   "caption": "Email confirmation prompt with an envelope illustration, a resend countdown and a junk-folder tip."
+  },
+  {
+   "file": "media/apps/01M6AZ8KPKQR2CRE4DSJY81GYN/ppnf2t9ahs7nryf0vs-lg-1d86293a.webp",
+   "position": 10,
+   "caption": "Service selection list grouped into HR and Payroll cards, each product with a checkbox and a short description."
+  },
+  {
+   "file": "media/apps/01M6AZ8KPKQR2CRE4DSJY81GYN/ppj7apwr6qkxwwpts5-lg-1c07ac54.webp",
+   "position": 11,
+   "caption": "Welcome home page with an onboarding task checklist and help links to AI, help center and knowledge hub."
+  },
+  {
+   "file": "media/apps/01M6AZ8KPKQR2CRE4DSJY81GYN/ppvq2f6my9w96ngccq-lg-321b5569.webp",
+   "position": 12,
+   "caption": "Dashboard with a dimmed overlay and a tooltip highlighting contractor submissions to review."
+  },
+  {
+   "file": "media/apps/01M6AZ8KPKQR2CRE4DSJY81GYN/pphjm0rqmdxajspfxw-lg-de1c8481.webp",
+   "position": 13,
+   "caption": "Home dashboard with a payments tracker, due invoice alert, to-do review list and onboarding progress bar."
+  },
+  {
+   "file": "media/apps/01M6AZ8KPKQR2CRE4DSJY81GYN/ppd1t4htsdp43vgcry-lg-5c38549a.webp",
+   "position": 14,
+   "caption": "Dark profile completion form with citizenship, date of birth, phone number and referral source fields."
+  },
+  {
+   "file": "media/apps/01M6AZ8KPKQR2CRE4DSJY81GYN/ppy79ahxg4a3gth42s-lg-6f378304.webp",
+   "position": 15,
+   "caption": "Partially filled profile form with an invalid phone number error highlighted in red."
+  },
+  {
+   "file": "media/apps/01M6AZ8KPKQR2CRE4DSJY81GYN/pp1ets13m46t796dky-lg-e1db95c8.webp",
+   "position": 16,
+   "caption": "Dial code dropdown open with country flags and calling codes over a profile form."
+  },
+  {
+   "file": "media/apps/01M6AZ8KPKQR2CRE4DSJY81GYN/pp6cdahwt0g57bcek2-lg-0e012e39.webp",
+   "position": 17,
+   "caption": "Completed profile form with citizenship, birth date, phone and referral source filled in."
+  },
+  {
+   "file": "media/apps/01M6AZ8KPKQR2CRE4DSJY81GYN/ppnrmza8zyw3v3gwbd-lg-39eb2947.webp",
+   "position": 18,
+   "caption": "Company size question with pill-shaped choices for headcount ranges and an illustration."
+  },
+  {
+   "file": "media/apps/01M6AZ8KPKQR2CRE4DSJY81GYN/ppgttr61tvtgbqcg31-lg-22a6727a.webp",
+   "position": 19,
+   "caption": "Company size question with the 0-50 range chip selected and the Continue button enabled."
+  },
+  {
+   "file": "media/apps/01M6AZ8KPKQR2CRE4DSJY81GYN/ppqyf3ks0kxbhnt6f2-lg-356ccee8.webp",
+   "position": 20,
+   "caption": "Dashboard view with an open AI assistant side panel listing previous chat threads."
+  }
+ ]
+}

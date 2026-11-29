@@ -1,0 +1,115 @@
+{
+ "id": "01M6E51BMPB9KB1PWKZ690QPNH",
+ "slug": "paypal-web",
+ "name": "PayPal",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "billing",
+  "dashboard",
+  "account setup"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/paypal-web",
+ "screens": [
+  {
+   "file": "media/apps/01M6E51BMPB9KB1PWKZ690QPNH/pp145928xc1v66gj9s-lg-3ae00ba5.webp",
+   "position": 1,
+   "caption": "Landing page promoting the mobile app with feature highlights, QR code, and sign-up buttons."
+  },
+  {
+   "file": "media/apps/01M6E51BMPB9KB1PWKZ690QPNH/pphzdje5gwy23mevyp-lg-b09c652b.webp",
+   "position": 2,
+   "caption": "Account type selection screen offering Personal and Business options with feature checklists."
+  },
+  {
+   "file": "media/apps/01M6E51BMPB9KB1PWKZ690QPNH/pp8cpxqcg3y6x1g8tg-lg-9fc28aa8.webp",
+   "position": 3,
+   "caption": "Email address input field for starting the registration process."
+  },
+  {
+   "file": "media/apps/01M6E51BMPB9KB1PWKZ690QPNH/ppwp8c4wb6bas305hd-lg-1a38a049.webp",
+   "position": 4,
+   "caption": "Email input step with an email address entered into the active field."
+  },
+  {
+   "file": "media/apps/01M6E51BMPB9KB1PWKZ690QPNH/pprhq2d2hnstnm7h5q-lg-7294ed50.webp",
+   "position": 5,
+   "caption": "Phone number input screen with a country prefix and SMS authorization disclaimer."
+  },
+  {
+   "file": "media/apps/01M6E51BMPB9KB1PWKZ690QPNH/pp34xdqamtte02ded2-lg-20b3996c.webp",
+   "position": 6,
+   "caption": "Phone number entry step populated with digits before proceeding to verification."
+  },
+  {
+   "file": "media/apps/01M6E51BMPB9KB1PWKZ690QPNH/pph8k8gfgr39ph5kt2-lg-ed2b133a.webp",
+   "position": 7,
+   "caption": "Six-digit verification code input boxes with resend and phone call code options."
+  },
+  {
+   "file": "media/apps/01M6E51BMPB9KB1PWKZ690QPNH/ppdm02vqsgt1vpx3h2-lg-4ff13d5e.webp",
+   "position": 8,
+   "caption": "Verification code input screen with five digits entered into the confirmation boxes."
+  },
+  {
+   "file": "media/apps/01M6E51BMPB9KB1PWKZ690QPNH/ppz5g5n4368m0532e1-lg-1569eae5.webp",
+   "position": 9,
+   "caption": "Password creation input with formatting rules and a next button."
+  },
+  {
+   "file": "media/apps/01M6E51BMPB9KB1PWKZ690QPNH/ppe6jjy8rbkcfrtg64-lg-74d36d34.webp",
+   "position": 10,
+   "caption": "Password entry form displaying a validation error message."
+  },
+  {
+   "file": "media/apps/01M6E51BMPB9KB1PWKZ690QPNH/pps952a18zk8g6vx3d-lg-0c2312e5.webp",
+   "position": 11,
+   "caption": "Password creation step with fulfilled requirement checkmarks."
+  },
+  {
+   "file": "media/apps/01M6E51BMPB9KB1PWKZ690QPNH/ppsz7mgngx3ttgxt9k-lg-028e5eec.webp",
+   "position": 12,
+   "caption": "Password entry field with unmasked text and fulfilled requirement marks."
+  },
+  {
+   "file": "media/apps/01M6E51BMPB9KB1PWKZ690QPNH/ppc1g7q2xj37jhr9pa-lg-301ca873.webp",
+   "position": 13,
+   "caption": "Personal info form with fields for legal name and residential address."
+  },
+  {
+   "file": "media/apps/01M6E51BMPB9KB1PWKZ690QPNH/ppsw4hx1aj5fv0x1f6-lg-975e4a93.webp",
+   "position": 14,
+   "caption": "Address input showing an autocomplete dropdown list of address suggestions."
+  },
+  {
+   "file": "media/apps/01M6E51BMPB9KB1PWKZ690QPNH/ppzc3hqj5bs1qm65zn-lg-af8eeaa1.webp",
+   "position": 15,
+   "caption": "Personal info form with selected street address and apartment number field focused."
+  },
+  {
+   "file": "media/apps/01M6E51BMPB9KB1PWKZ690QPNH/pp6p5hhdz2tyyb0vpf-lg-055acf11.webp",
+   "position": 16,
+   "caption": "Account creation completion screen presenting options to send money, get paid, or shop online."
+  },
+  {
+   "file": "media/apps/01M6E51BMPB9KB1PWKZ690QPNH/pp0bysdccfc99xvth1-lg-333877b1.webp",
+   "position": 17,
+   "caption": "Debit or credit card entry form with fields for card details and billing address."
+  },
+  {
+   "file": "media/apps/01M6E51BMPB9KB1PWKZ690QPNH/ppg1r5mtpk0xb3r9am-lg-35e14f61.webp",
+   "position": 18,
+   "caption": "Card details form with Visa selected as the card type."
+  },
+  {
+   "file": "media/apps/01M6E51BMPB9KB1PWKZ690QPNH/pp3p61w9459sjnvbxk-lg-6f35e25b.webp",
+   "position": 19,
+   "caption": "Username creation screen with an error message and suggested alternatives."
+  },
+  {
+   "file": "media/apps/01M6E51BMPB9KB1PWKZ690QPNH/ppbmgyyctdxa50537s-lg-f88d1f0a.webp",
+   "position": 20,
+   "caption": "Username creation field showing a validation hint and a loading indicator."
+  }
+ ]
+}

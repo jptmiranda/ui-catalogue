@@ -1,0 +1,115 @@
+{
+ "id": "01M4Y9P9PV80DBZC3AD0NXP7M5",
+ "slug": "coinbase-fhj5",
+ "name": "Coinbase",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "verification",
+  "dashboard",
+  "account setup"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/coinbase-fhj5",
+ "screens": [
+  {
+   "file": "media/apps/01M4Y9P9PV80DBZC3AD0NXP7M5/ppg8m2jh9p60cmw68g-lg-24dd2af6.webp",
+   "position": 1,
+   "caption": "Blue splash screen with a white centered logo mark and wordmark at the bottom."
+  },
+  {
+   "file": "media/apps/01M4Y9P9PV80DBZC3AD0NXP7M5/ppaj6qhqq1y13zm6pz-lg-4aeeb493.webp",
+   "position": 2,
+   "caption": "Welcome screen showcasing crypto features, action shortcuts, and sign up options."
+  },
+  {
+   "file": "media/apps/01M4Y9P9PV80DBZC3AD0NXP7M5/ppasnb9bxzr24wygrc-lg-8160495d.webp",
+   "position": 3,
+   "caption": "List of tradable cryptocurrencies and market prices with a floating sign up bar."
+  },
+  {
+   "file": "media/apps/01M4Y9P9PV80DBZC3AD0NXP7M5/pp0cehythxkz5rxx0y-lg-20170d67.webp",
+   "position": 4,
+   "caption": "Minimal loading screen with three animated blue dots."
+  },
+  {
+   "file": "media/apps/01M4Y9P9PV80DBZC3AD0NXP7M5/pp5s6gq11p1gwrrnp3-lg-002efcd1.webp",
+   "position": 5,
+   "caption": "Account registration screen asking for an email address."
+  },
+  {
+   "file": "media/apps/01M4Y9P9PV80DBZC3AD0NXP7M5/pp529a9fc5yjhgcds1-lg-58be849d.webp",
+   "position": 6,
+   "caption": "Create account form with an active keyboard entering an email address."
+  },
+  {
+   "file": "media/apps/01M4Y9P9PV80DBZC3AD0NXP7M5/pppp6phzpvrsgk2pct-lg-367cb58e.webp",
+   "position": 7,
+   "caption": "Account creation form displaying a loading spinner on the continue button with legal terms."
+  },
+  {
+   "file": "media/apps/01M4Y9P9PV80DBZC3AD0NXP7M5/pp649ybd3zr918kbxv-lg-328ccfae.webp",
+   "position": 8,
+   "caption": "Email verification screen with six code entry boxes and a numeric keypad."
+  },
+  {
+   "file": "media/apps/01M4Y9P9PV80DBZC3AD0NXP7M5/ppgc0b2yx9w1nb4p3t-lg-553896d6.webp",
+   "position": 9,
+   "caption": "Six-digit verification code input screen showing an incorrect code error message."
+  },
+  {
+   "file": "media/apps/01M4Y9P9PV80DBZC3AD0NXP7M5/ppwsrdtbq42ea4nzkz-lg-65c1fe99.webp",
+   "position": 10,
+   "caption": "Verification code entry with active numeric keypad and autofill option."
+  },
+  {
+   "file": "media/apps/01M4Y9P9PV80DBZC3AD0NXP7M5/pp0sgembj10d4088ac-lg-c618d4ba.webp",
+   "position": 11,
+   "caption": "Create a password form showing password requirement checklist."
+  },
+  {
+   "file": "media/apps/01M4Y9P9PV80DBZC3AD0NXP7M5/pprax135jvpzk76jw4-lg-69478dda.webp",
+   "position": 12,
+   "caption": "Password creation screen with entered masked password meeting all criteria."
+  },
+  {
+   "file": "media/apps/01M4Y9P9PV80DBZC3AD0NXP7M5/ppe8ztdt5w5s7ny8jv-lg-62b3d082.webp",
+   "position": 13,
+   "caption": "First and last name input fields for setting up user profile."
+  },
+  {
+   "file": "media/apps/01M4Y9P9PV80DBZC3AD0NXP7M5/ppypfbymmk5vgpbfae-lg-99ac9082.webp",
+   "position": 14,
+   "caption": "Name entry screen with the virtual keyboard open."
+  },
+  {
+   "file": "media/apps/01M4Y9P9PV80DBZC3AD0NXP7M5/pph2nc2sbhejkxsdng-lg-6a494e41.webp",
+   "position": 15,
+   "caption": "Phone number entry form with country code selector."
+  },
+  {
+   "file": "media/apps/01M4Y9P9PV80DBZC3AD0NXP7M5/ppv76b94zd9ngh4sgv-lg-fd6aa8bb.webp",
+   "position": 16,
+   "caption": "Phone number input with an active numeric keypad."
+  },
+  {
+   "file": "media/apps/01M4Y9P9PV80DBZC3AD0NXP7M5/pphdeh8zadabbr0r89-lg-0c471f9d.webp",
+   "position": 17,
+   "caption": "Six-digit SMS verification code entry step with resend countdown timer."
+  },
+  {
+   "file": "media/apps/01M4Y9P9PV80DBZC3AD0NXP7M5/ppramtt5c1k28z2r6d-lg-62db7f73.webp",
+   "position": 18,
+   "caption": "Account setup checklist with pending terms agreement checkbox and inactive submit button."
+  },
+  {
+   "file": "media/apps/01M4Y9P9PV80DBZC3AD0NXP7M5/pp12j6yb0txbsy14vz-lg-35337ef3.webp",
+   "position": 19,
+   "caption": "Account setup checklist with checked agreement terms and active submit button."
+  },
+  {
+   "file": "media/apps/01M4Y9P9PV80DBZC3AD0NXP7M5/ppv8bgpbbf9c6m4s0q-lg-264fe94d.webp",
+   "position": 20,
+   "caption": "Identity verification prompt with Singpass branding and explanation of regulations."
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "id": "01M5Z6GM9NGETW443718PXDCB6",
+ "slug": "myfitnesspal",
+ "name": "MyFitnessPal",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "dashboard",
+  "account setup",
+  "progress"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/myfitnesspal",
+ "screens": [
+  {
+   "file": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppkmkekyp4zcg7ehjt-lg-8007d452.webp",
+   "position": 1,
+   "caption": "App splash screen with a white logo centered on a solid blue background."
+  },
+  {
+   "file": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppwg6ksm3scs25seve-lg-9aff62ce.webp",
+   "position": 2,
+   "caption": "Welcome screen featuring an onboarding carousel with workout imagery and sign-up options."
+  },
+  {
+   "file": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppd306d6sc93pjtt39-lg-50d33aca.webp",
+   "position": 3,
+   "caption": "Welcome screen carousel slide highlighting mindful eating with nutrition stats overlay."
+  },
+  {
+   "file": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppe7dsck5c9sasvdm9-lg-485c73fe.webp",
+   "position": 4,
+   "caption": "Sign-up options screen offering email, Google, and Apple login methods."
+  },
+  {
+   "file": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppvkes7xxy54wk9d4e-lg-31af1e46.webp",
+   "position": 5,
+   "caption": "Account setup prompt asking for first name with an open keyboard."
+  },
+  {
+   "file": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppeesshzky4zss5m9f-lg-b816a4f0.webp",
+   "position": 6,
+   "caption": "First name input step with entered name and Next button at the bottom."
+  },
+  {
+   "file": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppphyn86qhj1480e12-lg-7e7b5268.webp",
+   "position": 7,
+   "caption": "Goals selection list displaying multiple fitness options with checkboxes."
+  },
+  {
+   "file": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppr6v7vre2ysqaw3tb-lg-1fecf9f3.webp",
+   "position": 8,
+   "caption": "Goals questionnaire with Gain Weight selected among health goals."
+  },
+  {
+   "file": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppn1jxk9p7jt7hb1cr-lg-8a53ef6e.webp",
+   "position": 9,
+   "caption": "Motivational interstitial about food tracking with a progress indicator and Next button."
+  },
+  {
+   "file": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppmvfjj21bw3gqhqpm-lg-2d8884f5.webp",
+   "position": 10,
+   "caption": "Healthy habits selection screen with unselected pill tag chips and a progress bar."
+  },
+  {
+   "file": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pprddanqt957kwadff-lg-eeb404a1.webp",
+   "position": 11,
+   "caption": "Healthy habits selection screen with multiple highlighted chips and a Next button."
+  },
+  {
+   "file": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pprfgdtg9dwv21vk75-lg-a2df786c.webp",
+   "position": 12,
+   "caption": "Motivational interstitial featuring a graphic illustration about building small habits."
+  },
+  {
+   "file": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppkrwz5ncqd2b30w0g-lg-4d2feb28.webp",
+   "position": 13,
+   "caption": "Questionnaire asking about meal planning frequency with radio button options."
+  },
+  {
+   "file": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppsp1xw9p55qn94y4x-lg-c3d85041.webp",
+   "position": 14,
+   "caption": "Activity level questionnaire with detailed radio button options and descriptions."
+  },
+  {
+   "file": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppvs35shcq94jfg61d-lg-deabf826.webp",
+   "position": 15,
+   "caption": "Demographic form with biological sex selectors, age field, and location inputs."
+  },
+  {
+   "file": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp8dygzxg67k8s7z7q-lg-0ac5bc61.webp",
+   "position": 16,
+   "caption": "Completed demographics form with sex, age, country, and postal code filled in."
+  },
+  {
+   "file": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppm8pcbh83d2a1cb8m-lg-3e20060f.webp",
+   "position": 17,
+   "caption": "Form to enter height, current weight, and goal weight in imperial units."
+  },
+  {
+   "file": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pphb3yw96c72x6m8ew-lg-c1d7fdff.webp",
+   "position": 18,
+   "caption": "Form to enter height, current weight, and goal weight in metric units."
+  },
+  {
+   "file": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppc8gjyaa4k4k5v0e6-lg-71c38d33.webp",
+   "position": 19,
+   "caption": "Completed form with height, current weight, and target weight entered in metric units."
+  },
+  {
+   "file": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pped461t7wp303m1pm-lg-136d8744.webp",
+   "position": 20,
+   "caption": "Weekly weight gain goal selection with radio buttons."
+  }
+ ]
+}

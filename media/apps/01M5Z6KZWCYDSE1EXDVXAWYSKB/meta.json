@@ -1,0 +1,115 @@
+{
+ "id": "01M5Z6KZWCYDSE1EXDVXAWYSKB",
+ "slug": "phantom-vqfi",
+ "name": "Phantom",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "product detail",
+  "account setup",
+  "charts"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/phantom-vqfi",
+ "screens": [
+  {
+   "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppb6609s4e0pxd7p37-lg-98894c93.webp",
+   "position": 1,
+   "caption": "Purple splash screen featuring a white ghost mascot logo in the center."
+  },
+  {
+   "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp0c35s1cagttwy9fh-lg-6a71e4c7.webp",
+   "position": 2,
+   "caption": "Welcome screen with trading illustrations and options to sign in with Apple, Google, or import a wallet."
+  },
+  {
+   "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pph6b4gegryrye8y6y-lg-475d5c4e.webp",
+   "position": 3,
+   "caption": "In-app browser displaying Google account sign-in with an empty password input field."
+  },
+  {
+   "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp3gzyv4ac80enqay8-lg-5e42eaed.webp",
+   "position": 4,
+   "caption": "In-app browser showing Google sign-in with entered password dots and a Next button."
+  },
+  {
+   "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp2y5bwmaqnjkf0sra-lg-4d5fe3d4.webp",
+   "position": 5,
+   "caption": "OAuth permission screen requesting access to email address to sign into the app."
+  },
+  {
+   "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp2rahjwngnxrvkqxf-lg-df1893e4.webp",
+   "position": 6,
+   "caption": "Google authorization page with Cancel and Continue buttons to complete third-party login."
+  },
+  {
+   "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pptk23rwvczb47vxcz-lg-abbe0270.webp",
+   "position": 7,
+   "caption": "Loading screen with a small mascot face in an in-app browser redirecting to the app domain."
+  },
+  {
+   "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppxzn9cgytw88g5b8z-lg-5cb53fc5.webp",
+   "position": 8,
+   "caption": "Username setup screen with a text field, suggested username, and an open software keyboard."
+  },
+  {
+   "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pphch4kk73qr7sfed8-lg-d72d54cd.webp",
+   "position": 9,
+   "caption": "Username selection screen with a text input field, availability indicator, and keyboard."
+  },
+  {
+   "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppnmem8k75ar5gvthf-lg-4402fa4c.webp",
+   "position": 10,
+   "caption": "Notification permission prompt with a golden bell illustration and an Enable Notifications button."
+  },
+  {
+   "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppa5n59mqgm1h4f88d-lg-bfc9e698.webp",
+   "position": 11,
+   "caption": "Interest selection screen displaying a list of options for using the app."
+  },
+  {
+   "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppejzvra3a8rbk1e1b-lg-24b02557.webp",
+   "position": 12,
+   "caption": "Interest selection screen with multiple items highlighted and a Continue button."
+  },
+  {
+   "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp94zqbrd7nf5sr0ae-lg-cba4abd4.webp",
+   "position": 13,
+   "caption": "Success message stating 'You're good to go!' with a Continue button."
+  },
+  {
+   "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppwyn617s6nmwznfsh-lg-ac6d15b5.webp",
+   "position": 14,
+   "caption": "Home screen with wallet illustration, Add Funds button, and trending token list."
+  },
+  {
+   "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp7gx6netbjz7w0wye-lg-906cbd78.webp",
+   "position": 15,
+   "caption": "Wallet import options to connect via recovery phrase, private key, or ledger hardware wallet."
+  },
+  {
+   "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp22dajz035e3zag3g-lg-fbec2e5c.webp",
+   "position": 16,
+   "caption": "Empty text field for entering or pasting a multi-word recovery phrase to restore a wallet."
+  },
+  {
+   "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp6c1b8ft6my728h4w-lg-bb1da8a0.webp",
+   "position": 17,
+   "caption": "Text area populated with recovery phrase words and an active import button at the bottom."
+  },
+  {
+   "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp3kg896h8s4aypmhj-lg-3ebe95c5.webp",
+   "position": 18,
+   "caption": "Loading state displaying a status message while scanning for accounts with on-chain activity."
+  },
+  {
+   "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppcnzm2etz681c1m4a-lg-8cebb57d.webp",
+   "position": 19,
+   "caption": "Success notification confirming that an active crypto account was found during import."
+  },
+  {
+   "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp2m25nq9k0dv74ge4-lg-baa26495.webp",
+   "position": 20,
+   "caption": "Welcome confirmation screen with ghost mascot art and a get started button."
+  }
+ ]
+}

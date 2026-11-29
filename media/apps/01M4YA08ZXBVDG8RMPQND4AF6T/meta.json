@@ -1,0 +1,115 @@
+{
+ "id": "01M4YA08ZXBVDG8RMPQND4AF6T",
+ "slug": "opal",
+ "name": "Opal",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "dashboard",
+  "account setup",
+  "progress"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/opal",
+ "screens": [
+  {
+   "file": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pps96dty2rvdcap0t4-lg-ea4f3410.webp",
+   "position": 1,
+   "caption": "Minimalist splash screen featuring an organic white ring icon on a solid black background."
+  },
+  {
+   "file": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pprg9yf0nsh2dw9jxq-lg-ff0bb209.webp",
+   "position": 2,
+   "caption": "Splash screen with centered white brand text on a black backdrop."
+  },
+  {
+   "file": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppbeg3q2p10dmkb19a-lg-93bd7905.webp",
+   "position": 3,
+   "caption": "Intro screen displaying a 3D stone and introductory quote prompting to tap to continue."
+  },
+  {
+   "file": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp4zywx5nm5wcy0f0f-lg-d9b5a7be.webp",
+   "position": 4,
+   "caption": "Intro screen showing an opal beginning to break free from rough rock with a prompt to continue."
+  },
+  {
+   "file": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppp2vd9143xhk36gvr-lg-8c367a4e.webp",
+   "position": 5,
+   "caption": "Intro screen displaying a revealed iridescent opal gemstone and storytelling text."
+  },
+  {
+   "file": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppemcm8w7dgxvx2rmq-lg-5bc23188.webp",
+   "position": 6,
+   "caption": "Name entry screen asking what's your name with an active on-screen keyboard."
+  },
+  {
+   "file": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp4d9ka7yc3p9f7d6h-lg-fef47213.webp",
+   "position": 7,
+   "caption": "Name entry screen with the name entered into the text field and an illuminated continue button."
+  },
+  {
+   "file": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp2349v3a7c6dyt816-lg-cca1c653.webp",
+   "position": 8,
+   "caption": "Welcome question asking if the user is new or returning, with two selection buttons."
+  },
+  {
+   "file": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppwk2j5bpkfwxnmwx0-lg-a3a0a8ae.webp",
+   "position": 9,
+   "caption": "Sign-up options sheet with buttons to continue with Apple, phone, or email."
+  },
+  {
+   "file": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppycc58dxwckypdrgz-lg-23cdbafd.webp",
+   "position": 10,
+   "caption": "Sign-up form with input fields for email and password."
+  },
+  {
+   "file": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp01qv3pj3ga1ajq6w-lg-70478b31.webp",
+   "position": 11,
+   "caption": "Sign-up form with email entered and password hidden."
+  },
+  {
+   "file": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp3msympg3dtrbenc6-lg-af7b7a08.webp",
+   "position": 12,
+   "caption": "Sign-up screen with a loading spinner inside the continue button."
+  },
+  {
+   "file": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppt7gj5p01nwxypndh-lg-d091c772.webp",
+   "position": 13,
+   "caption": "Questionnaire screen asking what matters most, with goal selection buttons."
+  },
+  {
+   "file": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppfqrrkj4qxr38w3va-lg-0d7eb5ad.webp",
+   "position": 14,
+   "caption": "Age entry question with two digit placeholders, a continue button, and an on-screen numeric keypad."
+  },
+  {
+   "file": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppnctgpgmq3ht1e806-lg-22378957.webp",
+   "position": 15,
+   "caption": "Age entry screen with numbers filled in and an active glowing continue button above the numeric keypad."
+  },
+  {
+   "file": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppeha5g89zv793y9ay-lg-c800f261.webp",
+   "position": 16,
+   "caption": "Question asking for profession or role with a list of selectable pill-shaped option buttons."
+  },
+  {
+   "file": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp81vc1b5cndxwfsfh-lg-24b97292.webp",
+   "position": 17,
+   "caption": "Scrolled list of profession choices including retired, other, and prefer not to say."
+  },
+  {
+   "file": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp9ayh5prhnhfn3bc5-lg-b0beefa8.webp",
+   "position": 18,
+   "caption": "Question asking for average daily screen time with selectable hour-range options."
+  },
+  {
+   "file": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppv2sep9ta5spayvs1-lg-e443631a.webp",
+   "position": 19,
+   "caption": "Loading screen showing selected screen time response with a progress bar and status message."
+  },
+  {
+   "file": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppcbk5sfbyk3hb4xef-lg-b2701d4b.webp",
+   "position": 20,
+   "caption": "Personalized assessment summary screen explaining habit changes with a call-to-action button."
+  }
+ ]
+}

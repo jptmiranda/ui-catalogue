@@ -1,0 +1,115 @@
+{
+ "id": "01M4J55Z9KAJTTWRMM214BMRS4",
+ "slug": "duolingo",
+ "name": "Duolingo",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "quiz",
+  "progress",
+  "account setup"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/duolingo",
+ "screens": [
+  {
+   "file": "media/apps/01M4J55Z9KAJTTWRMM214BMRS4/ppwvyb5q7t2arh409j-lg-bd3739a5.webp",
+   "position": 1,
+   "caption": "Landing page with mascot illustration, tagline, Get Started and login buttons, and a language flag bar."
+  },
+  {
+   "file": "media/apps/01M4J55Z9KAJTTWRMM214BMRS4/ppjm36eckmntb4j4cy-lg-9812f6bd.webp",
+   "position": 2,
+   "caption": "Grid of language cards with country flags and learner counts for choosing a language to learn."
+  },
+  {
+   "file": "media/apps/01M4J55Z9KAJTTWRMM214BMRS4/ppxzyvj4hyx7ceygbz-lg-6d79acc9.webp",
+   "position": 3,
+   "caption": "Blank page titled \"I want to learn...\" with three loading dots in the center."
+  },
+  {
+   "file": "media/apps/01M4J55Z9KAJTTWRMM214BMRS4/ppcydef5kpzp6293y5-lg-c33d6cd2.webp",
+   "position": 4,
+   "caption": "Owl mascot greeting with a speech bubble saying \"Hi there! I'm Duo!\" and a Continue button."
+  },
+  {
+   "file": "media/apps/01M4J55Z9KAJTTWRMM214BMRS4/pp6pwwrw8had7pm5d1-lg-a8272be6.webp",
+   "position": 5,
+   "caption": "Question asking why the user is learning Korean with icon option buttons and a progress bar."
+  },
+  {
+   "file": "media/apps/01M4J55Z9KAJTTWRMM214BMRS4/pp3w9nptf69wk0r9xd-lg-1ab4addd.webp",
+   "position": 6,
+   "caption": "Learning reason question with \"Just for fun\" selected and the mascot replying in a speech bubble."
+  },
+  {
+   "file": "media/apps/01M4J55Z9KAJTTWRMM214BMRS4/pp56p5ny6ya18hhqg7-lg-ae962867.webp",
+   "position": 7,
+   "caption": "Proficiency question listing five Korean skill levels with signal bar icons and a progress bar."
+  },
+  {
+   "file": "media/apps/01M4J55Z9KAJTTWRMM214BMRS4/pp8w9t7vhxq56cwg40-lg-326e70c1.webp",
+   "position": 8,
+   "caption": "Proficiency question with \"I know some common words\" selected and an encouraging mascot reply."
+  },
+  {
+   "file": "media/apps/01M4J55Z9KAJTTWRMM214BMRS4/ppnfbd74we6jh5fp91-lg-81a8401a.webp",
+   "position": 9,
+   "caption": "Owl mascot speech bubble above three learning benefits with icons and a progress bar at the top."
+  },
+  {
+   "file": "media/apps/01M4J55Z9KAJTTWRMM214BMRS4/pp98rcxa95jrwjgtv2-lg-eaff8537.webp",
+   "position": 10,
+   "caption": "Daily learning goal question with four time options from 5 to 20 minutes per day and a disabled button."
+  },
+  {
+   "file": "media/apps/01M4J55Z9KAJTTWRMM214BMRS4/ppdsvh02fzxfmj4y0p-lg-962fa482.webp",
+   "position": 11,
+   "caption": "Daily goal options with 5 min Casual selected and mascot saying it equals 25 words in the first week."
+  },
+  {
+   "file": "media/apps/01M4J55Z9KAJTTWRMM214BMRS4/pptq86gtw3xb3kb3je-lg-6ef936cd.webp",
+   "position": 12,
+   "caption": "Browser notification permission prompt with Block and Allow buttons below a mascot reminder message."
+  },
+  {
+   "file": "media/apps/01M4J55Z9KAJTTWRMM214BMRS4/ppz5k2hcr1aqr00g3g-lg-3f829953.webp",
+   "position": 13,
+   "caption": "Starting point choice between Start from scratch and Find my level cards with a mascot prompt."
+  },
+  {
+   "file": "media/apps/01M4J55Z9KAJTTWRMM214BMRS4/pp38b6x6y4y71gaynx-lg-89849f3d.webp",
+   "position": 14,
+   "caption": "Placement choice between starting from scratch or finding your level, with a mascot speech bubble."
+  },
+  {
+   "file": "media/apps/01M4J55Z9KAJTTWRMM214BMRS4/pp7grvx9589c8nm6md-lg-b032de12.webp",
+   "position": 15,
+   "caption": "Mascot owl with a speech bubble recommending the learner start with Section 2."
+  },
+  {
+   "file": "media/apps/01M4J55Z9KAJTTWRMM214BMRS4/ppjxgawgqjsrd93s8t-lg-1ac91e3d.webp",
+   "position": 16,
+   "caption": "Loading page with a dancing owl mascot and a mission statement below."
+  },
+  {
+   "file": "media/apps/01M4J55Z9KAJTTWRMM214BMRS4/ppwd3660k46kvrnn4r-lg-85640ee9.webp",
+   "position": 17,
+   "caption": "Translation exercise with word bank tiles and a tooltip about hovering words for meanings."
+  },
+  {
+   "file": "media/apps/01M4J55Z9KAJTTWRMM214BMRS4/ppccwz4k9v4exmtyya-lg-da8f5f18.webp",
+   "position": 18,
+   "caption": "Translation exercise with two words placed in the answer line from a word bank and an active check button."
+  },
+  {
+   "file": "media/apps/01M4J55Z9KAJTTWRMM214BMRS4/ppzdtvqhjy8st14r2c-lg-6dcb770b.webp",
+   "position": 19,
+   "caption": "Wrong-answer feedback banner in red showing the correct Korean solution and a continue button."
+  },
+  {
+   "file": "media/apps/01M4J55Z9KAJTTWRMM214BMRS4/ppkfmjydh7vbeft6cr-lg-ca3dc913.webp",
+   "position": 20,
+   "caption": "Multiple-choice question asking for the correct Korean word for exit, with three numbered options."
+  }
+ ]
+}

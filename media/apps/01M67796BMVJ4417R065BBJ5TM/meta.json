@@ -1,0 +1,115 @@
+{
+ "id": "01M67796BMVJ4417R065BBJ5TM",
+ "slug": "fable-dapg",
+ "name": "Fable",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "progress",
+  "account setup",
+  "home"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/fable-dapg",
+ "screens": [
+  {
+   "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppvv26e5z9yw7gjrcz-lg-f44c5353.webp",
+   "position": 1,
+   "caption": "App launch screen featuring the centered logo on a dark green background."
+  },
+  {
+   "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppaxfrpsn7ky7h3wp4-lg-1e70bc1c.webp",
+   "position": 2,
+   "caption": "Account registration screen with input fields for display name, email, password, and social login options."
+  },
+  {
+   "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppqqr5vd16exnse5t4-lg-8af42e13.webp",
+   "position": 3,
+   "caption": "Account registration screen with filled credentials and social login options."
+  },
+  {
+   "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp7rds6t3r1vw9yxdv-lg-3fd19514.webp",
+   "position": 4,
+   "caption": "Registration form with filled inputs, checked terms agreement, and social signup options."
+  },
+  {
+   "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppvvardfc7zz4hjwj0-lg-9648e729.webp",
+   "position": 5,
+   "caption": "Notification permission prompt and save password sheet displayed over a dim background."
+  },
+  {
+   "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp3sw8nkz7xw1vshpk-lg-aac10aaf.webp",
+   "position": 6,
+   "caption": "Birth date entry screen featuring a scrollable date picker wheel."
+  },
+  {
+   "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppzebj0wj6afve6p0w-lg-e2d11971.webp",
+   "position": 7,
+   "caption": "Birth date selection screen with the date set to February 7, 1997 and an active continue button."
+  },
+  {
+   "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp9yep4jrhv2h5rh80-lg-724a6e12.webp",
+   "position": 8,
+   "caption": "Confirmation dialog asking to verify the selected birth date with Yes and No buttons."
+  },
+  {
+   "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppym78jc01x47dw3hd-lg-d037d487.webp",
+   "position": 9,
+   "caption": "Interest selection with illustrated cards for books, TV shows, or both."
+  },
+  {
+   "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp6tf9d83n63yqfev3-lg-7d3eb0d8.webp",
+   "position": 10,
+   "caption": "Onboarding step to choose initial focus with three illustrated options."
+  },
+  {
+   "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppx5kgn113sd06h2ds-lg-c28cfc62.webp",
+   "position": 11,
+   "caption": "Reader profile preview screen highlighting reading statistics and streaks."
+  },
+  {
+   "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppqqct6cx71pd3v5a9-lg-07454ab7.webp",
+   "position": 12,
+   "caption": "Reading goal setup with an empty input field to enter the number of books."
+  },
+  {
+   "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp3sbhczht8fp9qq9p-lg-18d17f3f.webp",
+   "position": 13,
+   "caption": "Reading goal screen showing ten books entered into the input field."
+  },
+  {
+   "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp8r6epr81jnktds6t-lg-4312980f.webp",
+   "position": 14,
+   "caption": "Dark confirmation screen displaying a loading spinner and goal set message."
+  },
+  {
+   "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp5wjc29kvf85c5jp2-lg-5fb37f80.webp",
+   "position": 15,
+   "caption": "Data transfer screen with options to import reading history from Goodreads or Kindle."
+  },
+  {
+   "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppq1crahb4sy6x6a19-lg-4205e2c5.webp",
+   "position": 16,
+   "caption": "Book genre preference screen featuring fiction and nonfiction tags."
+  },
+  {
+   "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp443a22z38ge0h7av-lg-335f435a.webp",
+   "position": 17,
+   "caption": "Genre selection grid with selectable category chips for fiction and nonfiction reading preferences."
+  },
+  {
+   "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppcbxgkz2g8zdnrq9p-lg-c782fafe.webp",
+   "position": 18,
+   "caption": "Favorite books prompt with a search input field for titles or authors."
+  },
+  {
+   "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp874t3yydp2bhcm09-lg-9cbe5eb9.webp",
+   "position": 19,
+   "caption": "Search overlay displaying a grid of popular book covers with a search input and skip button."
+  },
+  {
+   "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp24zkc3kmp3ths21z-lg-5749b196.webp",
+   "position": 20,
+   "caption": "Search results list displaying book titles and author names matching an author query."
+  }
+ ]
+}

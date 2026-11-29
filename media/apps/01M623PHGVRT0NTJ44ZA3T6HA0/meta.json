@@ -1,0 +1,115 @@
+{
+ "id": "01M623PHGVRT0NTJ44ZA3T6HA0",
+ "slug": "tripadvisor-uc7g",
+ "name": "Tripadvisor",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "checkout",
+  "product detail",
+  "comments"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/tripadvisor-uc7g",
+ "screens": [
+  {
+   "file": "media/apps/01M623PHGVRT0NTJ44ZA3T6HA0/ppjck5yat7xy9r3042-lg-c2cc6a01.webp",
+   "position": 1,
+   "caption": "Bright green splash with a centered black owl logo."
+  },
+  {
+   "file": "media/apps/01M623PHGVRT0NTJ44ZA3T6HA0/ppfpazhzaf2ppxpwf2-lg-04e5583e.webp",
+   "position": 2,
+   "caption": "Welcome page over a dinosaur attraction photo with create account, Apple and Google sign-in buttons."
+  },
+  {
+   "file": "media/apps/01M623PHGVRT0NTJ44ZA3T6HA0/pp2jnt2ea29d9bhwp8-lg-067916a7.webp",
+   "position": 3,
+   "caption": "Empty sign-up form with email and password fields, password rules and a marketing opt-in checkbox."
+  },
+  {
+   "file": "media/apps/01M623PHGVRT0NTJ44ZA3T6HA0/pprmx98z7t24q6dxs9-lg-cd815e2a.webp",
+   "position": 4,
+   "caption": "Filled sign-up form with password rules checked off in green and a Let's go button."
+  },
+  {
+   "file": "media/apps/01M623PHGVRT0NTJ44ZA3T6HA0/ppdkcypkgykj0vy5rb-lg-82d4e7db.webp",
+   "position": 5,
+   "caption": "Profile completion form asking for name and an optional hometown with a Finish button."
+  },
+  {
+   "file": "media/apps/01M623PHGVRT0NTJ44ZA3T6HA0/pp0sv2zasydnv16mgv-lg-8516d3a2.webp",
+   "position": 6,
+   "caption": "Profile completion form with the name filled in and an empty optional city field."
+  },
+  {
+   "file": "media/apps/01M623PHGVRT0NTJ44ZA3T6HA0/ppv2f5wwvenj5297tz-lg-fc18e84b.webp",
+   "position": 7,
+   "caption": "Hometown search with suggested US cities listed above the keyboard."
+  },
+  {
+   "file": "media/apps/01M623PHGVRT0NTJ44ZA3T6HA0/ppd8dsc7ncxdff4ar7-lg-ccd3a1cd.webp",
+   "position": 8,
+   "caption": "Hometown search typed as Menlo, showing matching cities across countries."
+  },
+  {
+   "file": "media/apps/01M623PHGVRT0NTJ44ZA3T6HA0/pp9n3rzw20k1cjqh0x-lg-3417b5cb.webp",
+   "position": 9,
+   "caption": "Profile completion form with a name field, an optional hometown field and a Finish button."
+  },
+  {
+   "file": "media/apps/01M623PHGVRT0NTJ44ZA3T6HA0/pp381hn624ndb68pqk-lg-c50a4385.webp",
+   "position": 10,
+   "caption": "Member benefits list with Trip Cash perks and a $15 offer for verifying a phone number."
+  },
+  {
+   "file": "media/apps/01M623PHGVRT0NTJ44ZA3T6HA0/ppatvaay6v9wjgwgvj-lg-4c8ef392.webp",
+   "position": 11,
+   "caption": "Phone number verification step with a +1 country code field and a disabled Next button."
+  },
+  {
+   "file": "media/apps/01M623PHGVRT0NTJ44ZA3T6HA0/pp13sbtdex6g00zpkn-lg-29daf5bb.webp",
+   "position": 12,
+   "caption": "Phone number verification with a filled number, an active Next button and a numeric keypad."
+  },
+  {
+   "file": "media/apps/01M623PHGVRT0NTJ44ZA3T6HA0/pp45pq8qxqdexewk5v-lg-ea052a0c.webp",
+   "position": 13,
+   "caption": "Verification code entry with an empty code field, a resend link and a disabled Submit button."
+  },
+  {
+   "file": "media/apps/01M623PHGVRT0NTJ44ZA3T6HA0/ppcszjxmfmvq2xsbfh-lg-cbffc593.webp",
+   "position": 14,
+   "caption": "Verification code entered in a field above an active Submit code button and a numeric keypad."
+  },
+  {
+   "file": "media/apps/01M623PHGVRT0NTJ44ZA3T6HA0/ppn974j1y3ykxw06ny-lg-45d60518.webp",
+   "position": 15,
+   "caption": "Blank loading view with a centered owl logo above a bottom tab bar."
+  },
+  {
+   "file": "media/apps/01M623PHGVRT0NTJ44ZA3T6HA0/ppm76wxfnzrnt50pga-lg-6c4b2060.webp",
+   "position": 16,
+   "caption": "Explore home with a destination search bar, a rewards card, a hotel deal banner and travel deal cards."
+  },
+  {
+   "file": "media/apps/01M623PHGVRT0NTJ44ZA3T6HA0/pptx7ncwcdj5sts331-lg-4f2f6840.webp",
+   "position": 17,
+   "caption": "Travel home with a destination search bar, rewards card with trip cash, nearby prompt and recently viewed tours."
+  },
+  {
+   "file": "media/apps/01M623PHGVRT0NTJ44ZA3T6HA0/ppr9jswk96b26zsggb-lg-452af3ca.webp",
+   "position": 18,
+   "caption": "Travel deals carousel with discount tags on destination photos, a see all offers button and nearby prompt."
+  },
+  {
+   "file": "media/apps/01M623PHGVRT0NTJ44ZA3T6HA0/ppk4av0sx43yzkjt9v-lg-f67236f3.webp",
+   "position": 19,
+   "caption": "Recommended destinations carousel with large photo cards and a promotional banner below."
+  },
+  {
+   "file": "media/apps/01M623PHGVRT0NTJ44ZA3T6HA0/ppzckb063zwk4z54jt-lg-8fc7ebee.webp",
+   "position": 20,
+   "caption": "Limited time promo banner offering $25 off a future experience booking with a click to activate button."
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "id": "01M7WNM46TWY1ZJZVZJ502F4QT",
+ "slug": "apple-web",
+ "name": "Apple",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "checkout",
+  "product detail",
+  "event detail"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/apple-web",
+ "screens": [
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppbg8zmc77w03m5c2c-lg-f1932502.webp",
+   "position": 1,
+   "caption": "Homepage hero section highlighting Apple Intelligence and a MacBook Pro announcement."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pp3k5yev6nfv2msyhh-lg-d3595459.webp",
+   "position": 2,
+   "caption": "Expanded store navigation menu showing product categories and quick links."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppn71s5hhhf77caens-lg-00ffb07d.webp",
+   "position": 3,
+   "caption": "Apple Store landing page showing product category icons and the latest hardware releases."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppby7bsep42dqephfw-lg-4c89175b.webp",
+   "position": 4,
+   "caption": "The latest products showcase featuring MacBook Pro, iMac, and Mac mini pre-orders."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppy6dsnjf343k9zydz-lg-9437b150.webp",
+   "position": 5,
+   "caption": "Customer support and service options with cards for Apple Specialist and Today at Apple sessions."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppwpec5zagr0yk4naf-lg-d5e94045.webp",
+   "position": 6,
+   "caption": "Store benefits and financing perks followed by a showcase of featured accessories."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppn7552f0fwhc34v87-lg-92e8ebb2.webp",
+   "position": 7,
+   "caption": "Special savings and carrier promotions section with links to order status and shopping help."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppp9gwwfjzwqbmf97q-lg-745662fd.webp",
+   "position": 8,
+   "caption": "Store terms and conditions disclaimer text followed by the multi-column site footer."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppp3d3zd9mhbg30995-lg-43221a7d.webp",
+   "position": 9,
+   "caption": "Store locator landing page featuring a search bar and a carousel of retail store cards."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pph7bje4spgxabxbfj-lg-4a5169c2.webp",
+   "position": 10,
+   "caption": "Store feature section promoting in-store experiences, demo bookings, and pickup services."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pp2j5rmjwzf6ben6qr-lg-1459868a.webp",
+   "position": 11,
+   "caption": "Promotional cards showcasing in-store sessions, kids camp, and retail exclusive offers."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppfqyr7zw0zb80fdag-lg-c1deaaf2.webp",
+   "position": 12,
+   "caption": "Store search input displaying a dropdown menu with location suggestions."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pp1fr1chrgkk1ep6bm-lg-b75d9e58.webp",
+   "position": 13,
+   "caption": "Store search results displaying nearby Apple retail store cards and hours."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppnd9nztr2mw6yz0h7-lg-805a12bb.webp",
+   "position": 14,
+   "caption": "Map view showing the geographic area around Oakland for store searches."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pphp2nacs242ajj9x5-lg-f6cdadaa.webp",
+   "position": 15,
+   "caption": "Interactive map view with a store location popover marker for Apple Bay Street."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pp03yhkq0bq272ycs1-lg-1ea81a89.webp",
+   "position": 16,
+   "caption": "Retail store page showing available services, opening status, and store facade."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pp129081vzthd7arb8-lg-d8f0a33d.webp",
+   "position": 17,
+   "caption": "Store detail section with address, daily operating hours, and creative sessions."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pp3jsr0j5jqksnzbmd-lg-a966fb72.webp",
+   "position": 18,
+   "caption": "Modal dialog displaying in-store and online services offered at a retail store location."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppse9zbg0nkm8xjp93-lg-6c6668c8.webp",
+   "position": 19,
+   "caption": "Scrolled view of the store services dialog detailing shopping, support, and online options."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pps6rmcyryf6hs48ay-lg-8a2e1f3b.webp",
+   "position": 20,
+   "caption": "Store services modal scrolled down to show online assistance and purchasing options."
+  }
+ ]
+}

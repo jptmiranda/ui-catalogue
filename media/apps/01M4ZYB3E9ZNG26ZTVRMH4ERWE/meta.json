@@ -1,0 +1,115 @@
+{
+ "id": "01M4ZYB3E9ZNG26ZTVRMH4ERWE",
+ "slug": "tiimo",
+ "name": "Tiimo",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "calendar",
+  "home",
+  "chat bot"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/tiimo",
+ "screens": [
+  {
+   "file": "media/apps/01M4ZYB3E9ZNG26ZTVRMH4ERWE/ppq0d3an4grab0pbed-lg-7526ae72.webp",
+   "position": 1,
+   "caption": "Splash screen with app logo and Apple Design Award 2024 Finalist badge."
+  },
+  {
+   "file": "media/apps/01M4ZYB3E9ZNG26ZTVRMH4ERWE/pp97rvmp9r00dcwzvz-lg-280e2801.webp",
+   "position": 2,
+   "caption": "Welcome screen showing app preview mockup with sign in buttons."
+  },
+  {
+   "file": "media/apps/01M4ZYB3E9ZNG26ZTVRMH4ERWE/ppmcds61s8qehed4tf-lg-e03f0cec.webp",
+   "position": 3,
+   "caption": "Sign up form asking for name, email, and password with active virtual keyboard."
+  },
+  {
+   "file": "media/apps/01M4ZYB3E9ZNG26ZTVRMH4ERWE/ppn0e6r95c9281a51z-lg-e2d4ef8d.webp",
+   "position": 4,
+   "caption": "Filled sign up form with continue button enabled."
+  },
+  {
+   "file": "media/apps/01M4ZYB3E9ZNG26ZTVRMH4ERWE/pptrvdf5898svxbp7g-lg-95530b6a.webp",
+   "position": 5,
+   "caption": "Sign up screen displaying a loading indicator on the submit button."
+  },
+  {
+   "file": "media/apps/01M4ZYB3E9ZNG26ZTVRMH4ERWE/pp4npd3k65cj70verk-lg-0428d876.webp",
+   "position": 6,
+   "caption": "Opt-in screen asking for marketing updates permission with two radio options."
+  },
+  {
+   "file": "media/apps/01M4ZYB3E9ZNG26ZTVRMH4ERWE/pp7z04g38wyxstc2ad-lg-6bb2c76e.webp",
+   "position": 7,
+   "caption": "Marketing opt-in screen with affirmative option selected."
+  },
+  {
+   "file": "media/apps/01M4ZYB3E9ZNG26ZTVRMH4ERWE/ppn6yva214bmghxctm-lg-5b69c7e9.webp",
+   "position": 8,
+   "caption": "Onboarding survey asking about biggest needs with single-select choice buttons."
+  },
+  {
+   "file": "media/apps/01M4ZYB3E9ZNG26ZTVRMH4ERWE/ppa9ft9pfwwnmbys1w-lg-6fc381b6.webp",
+   "position": 9,
+   "caption": "Onboarding survey question about user's primary daily needs with single-select options."
+  },
+  {
+   "file": "media/apps/01M4ZYB3E9ZNG26ZTVRMH4ERWE/ppg0xq9b6mpesdpf4a-lg-0bcf54c9.webp",
+   "position": 10,
+   "caption": "Questionnaire screen asking about neurodivergence status with option pills."
+  },
+  {
+   "file": "media/apps/01M4ZYB3E9ZNG26ZTVRMH4ERWE/ppb5t2w8ppgby6z1zf-lg-db8ef9a2.webp",
+   "position": 11,
+   "caption": "Questionnaire step with a selected answer and an enabled continue button."
+  },
+  {
+   "file": "media/apps/01M4ZYB3E9ZNG26ZTVRMH4ERWE/pp4w594hqv1pefwn8a-lg-f52da191.webp",
+   "position": 12,
+   "caption": "Social proof and award screen featuring a community illustration and user count."
+  },
+  {
+   "file": "media/apps/01M4ZYB3E9ZNG26ZTVRMH4ERWE/ppmrprg239j4z9grcf-lg-37b75ebe.webp",
+   "position": 13,
+   "caption": "Paywall offering monthly and annual subscription options with trial details."
+  },
+  {
+   "file": "media/apps/01M4ZYB3E9ZNG26ZTVRMH4ERWE/ppwvnr8hgxt9gkyfjf-lg-3109bbf4.webp",
+   "position": 14,
+   "caption": "Permission prompt screen encouraging users to enable notifications with a preview mockup."
+  },
+  {
+   "file": "media/apps/01M4ZYB3E9ZNG26ZTVRMH4ERWE/pp9pvn78c3sepgdezs-lg-85a7dd18.webp",
+   "position": 15,
+   "caption": "Onboarding step promoting calendar import with an app preview on a phone mockup."
+  },
+  {
+   "file": "media/apps/01M4ZYB3E9ZNG26ZTVRMH4ERWE/pprc1a073rnhd1bg8q-lg-2a2e63bf.webp",
+   "position": 16,
+   "caption": "Empty calendar selection screen prompting to choose calendars to import."
+  },
+  {
+   "file": "media/apps/01M4ZYB3E9ZNG26ZTVRMH4ERWE/pptsyf5rvk4tf2nvk4-lg-f949cc77.webp",
+   "position": 17,
+   "caption": "Subscription paywall with monthly and annual plans, awards showcase, and a free trial button."
+  },
+  {
+   "file": "media/apps/01M4ZYB3E9ZNG26ZTVRMH4ERWE/ppfh0s4pdeqqjg06q3-lg-96e06237.webp",
+   "position": 18,
+   "caption": "Subscription paywall screen showing a loading indicator on the primary confirmation button."
+  },
+  {
+   "file": "media/apps/01M4ZYB3E9ZNG26ZTVRMH4ERWE/pp11x4hpsw170s3k3v-lg-0a8a4bd8.webp",
+   "position": 19,
+   "caption": "Notification permission prompt featuring an illustration of lock screen banner alerts."
+  },
+  {
+   "file": "media/apps/01M4ZYB3E9ZNG26ZTVRMH4ERWE/ppesbgm0zg08gxhpz8-lg-26d10d3d.webp",
+   "position": 20,
+   "caption": "Intermission transition screen introducing daily routines with an illustration of hands holding a map."
+  }
+ ]
+}

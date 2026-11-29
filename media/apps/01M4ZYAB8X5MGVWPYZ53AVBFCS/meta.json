@@ -1,0 +1,115 @@
+{
+ "id": "01M4ZYAB8X5MGVWPYZ53AVBFCS",
+ "slug": "sweetgreen",
+ "name": "sweetgreen",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "product detail",
+  "order detail",
+  "signup"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/sweetgreen",
+ "screens": [
+  {
+   "file": "media/apps/01M4ZYAB8X5MGVWPYZ53AVBFCS/ppvyn23etbarn1kndb-lg-a68e283d.webp",
+   "position": 1,
+   "caption": "Green splash screen displaying the brand wordmark in lime green."
+  },
+  {
+   "file": "media/apps/01M4ZYAB8X5MGVWPYZ53AVBFCS/pprktasw4wtpfxgatx-lg-14f5252d.webp",
+   "position": 2,
+   "caption": "Home screen showing a bowl of food with options to find stores and log in."
+  },
+  {
+   "file": "media/apps/01M4ZYAB8X5MGVWPYZ53AVBFCS/pptd6q01y2yzcsntyg-lg-137f0c41.webp",
+   "position": 3,
+   "caption": "Sign in or sign up bottom sheet with an empty email address field."
+  },
+  {
+   "file": "media/apps/01M4ZYAB8X5MGVWPYZ53AVBFCS/ppzps0y3xs3z8kzy0t-lg-23edeab0.webp",
+   "position": 4,
+   "caption": "Bottom sheet modal showing an entered email address and a Continue button."
+  },
+  {
+   "file": "media/apps/01M4ZYAB8X5MGVWPYZ53AVBFCS/pp9amfxa42bxevnrsr-lg-12c66ada.webp",
+   "position": 5,
+   "caption": "Email verification screen prompting for a one-time passcode."
+  },
+  {
+   "file": "media/apps/01M4ZYAB8X5MGVWPYZ53AVBFCS/ppcv7m1wgjcxr6mhkv-lg-ab5df405.webp",
+   "position": 6,
+   "caption": "Verification screen with a six-digit passcode entered into the field."
+  },
+  {
+   "file": "media/apps/01M4ZYAB8X5MGVWPYZ53AVBFCS/pp69y9341g92b8dh41-lg-df4d17d0.webp",
+   "position": 7,
+   "caption": "Account registration form requesting name, phone number, zip code, and birthday."
+  },
+  {
+   "file": "media/apps/01M4ZYAB8X5MGVWPYZ53AVBFCS/pp6tcz0bve2rchz165-lg-0b2a6bd0.webp",
+   "position": 8,
+   "caption": "Account creation form filled out with name, phone number, and postal code."
+  },
+  {
+   "file": "media/apps/01M4ZYAB8X5MGVWPYZ53AVBFCS/pp83k7f2k8rrxbjp0z-lg-59e13dd3.webp",
+   "position": 9,
+   "caption": "Birthday selector popup over account creation form with phone number, zip code, and email fields."
+  },
+  {
+   "file": "media/apps/01M4ZYAB8X5MGVWPYZ53AVBFCS/pp29xnyfsv1fx0kct1-lg-c61f4184.webp",
+   "position": 10,
+   "caption": "Wheel date picker in bottom sheet for selecting month and day over registration form."
+  },
+  {
+   "file": "media/apps/01M4ZYAB8X5MGVWPYZ53AVBFCS/ppkkd34e84g2rrnn24-lg-145dc5f4.webp",
+   "position": 11,
+   "caption": "Account registration form showing validation error message requiring terms agreement checkbox."
+  },
+  {
+   "file": "media/apps/01M4ZYAB8X5MGVWPYZ53AVBFCS/ppk89st4werzvzh031-lg-97adb89b.webp",
+   "position": 12,
+   "caption": "Completed account sign-up form with checked terms agreement and active create account button."
+  },
+  {
+   "file": "media/apps/01M4ZYAB8X5MGVWPYZ53AVBFCS/pp5kzt2m0f9nq1ccdz-lg-005c92d5.webp",
+   "position": 13,
+   "caption": "Sign-up form showing loading state indicator inside the submit button."
+  },
+  {
+   "file": "media/apps/01M4ZYAB8X5MGVWPYZ53AVBFCS/ppj0sjggk6jpt8vqsb-lg-2b123365.webp",
+   "position": 14,
+   "caption": "Full-screen photo of agricultural fields with animated floating brand badges."
+  },
+  {
+   "file": "media/apps/01M4ZYAB8X5MGVWPYZ53AVBFCS/pp81265bx7dpvvbb4j-lg-35091561.webp",
+   "position": 15,
+   "caption": "Intro screen presenting the rewards program featuring a mobile device mockup on a farm background."
+  },
+  {
+   "file": "media/apps/01M4ZYAB8X5MGVWPYZ53AVBFCS/ppf3spf07mts252jxj-lg-5180e2c2.webp",
+   "position": 16,
+   "caption": "Rewards tutorial screen explaining point redemption with images of food and drink items."
+  },
+  {
+   "file": "media/apps/01M4ZYAB8X5MGVWPYZ53AVBFCS/ppmdn8e5ykyz1148gm-lg-4b306b37.webp",
+   "position": 17,
+   "caption": "Onboarding screen displaying available reward tiers and items."
+  },
+  {
+   "file": "media/apps/01M4ZYAB8X5MGVWPYZ53AVBFCS/ppaq2nd5sn0n9c8kc4-lg-0232a71d.webp",
+   "position": 18,
+   "caption": "Educational onboarding page introducing app rewards and navigation."
+  },
+  {
+   "file": "media/apps/01M4ZYAB8X5MGVWPYZ53AVBFCS/pp1k0txx0hapw9hfvt-lg-1844b163.webp",
+   "position": 19,
+   "caption": "Home screen showing a featured menu item photo with order and scan options."
+  },
+  {
+   "file": "media/apps/01M4ZYAB8X5MGVWPYZ53AVBFCS/ppt9qrez6ph5xzat0g-lg-b5cf84f9.webp",
+   "position": 20,
+   "caption": "Home screen featuring a menu item promotion with active order status banner."
+  }
+ ]
+}

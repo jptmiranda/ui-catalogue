@@ -1,0 +1,115 @@
+{
+ "id": "01M4ZY6GQYZRG2A910RQX81WE0",
+ "slug": "chatgpt",
+ "name": "ChatGPT",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "chat bot",
+  "chat detail",
+  "verification"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/chatgpt",
+ "screens": [
+  {
+   "file": "media/apps/01M4ZY6GQYZRG2A910RQX81WE0/ppb8rv6xhzm98fy0vx-lg-bef27ae0.webp",
+   "position": 1,
+   "caption": "Minimal white launch screen with a centered gray logo icon."
+  },
+  {
+   "file": "media/apps/01M4ZY6GQYZRG2A910RQX81WE0/pp47qw932xaf2m1r8s-lg-c25ef189.webp",
+   "position": 2,
+   "caption": "Welcome informational screen with disclaimers and safety guidance before starting."
+  },
+  {
+   "file": "media/apps/01M4ZY6GQYZRG2A910RQX81WE0/pp1trvyzh3w0v28mbt-lg-74f79d72.webp",
+   "position": 3,
+   "caption": "Chat homepage with suggestion prompt cards, input bar, and a sign-up button."
+  },
+  {
+   "file": "media/apps/01M4ZY6GQYZRG2A910RQX81WE0/pp0gac5xt6pvksr15k-lg-af57bbf8.webp",
+   "position": 4,
+   "caption": "Bottom sheet modal offering third-party social login and standard authentication options."
+  },
+  {
+   "file": "media/apps/01M4ZY6GQYZRG2A910RQX81WE0/pp6bj2tb6k1zm4eg7t-lg-ef3a1257.webp",
+   "position": 5,
+   "caption": "Bottom sheet view with email entry field and social auth alternatives."
+  },
+  {
+   "file": "media/apps/01M4ZY6GQYZRG2A910RQX81WE0/ppb8qhyk6kpt06hebr-lg-cc61586d.webp",
+   "position": 6,
+   "caption": "Bottom sheet with email address filled into the input field and active continue button."
+  },
+  {
+   "file": "media/apps/01M4ZY6GQYZRG2A910RQX81WE0/pp3mb216tc6r6hr8r3-lg-8a7b5daf.webp",
+   "position": 7,
+   "caption": "Account creation form showing disabled continue button while password is required."
+  },
+  {
+   "file": "media/apps/01M4ZY6GQYZRG2A910RQX81WE0/ppsnf76fv1hmt8rj4q-lg-0ecdb9a6.webp",
+   "position": 8,
+   "caption": "Password creation step with fulfilled requirement indicator and enabled continue button."
+  },
+  {
+   "file": "media/apps/01M4ZY6GQYZRG2A910RQX81WE0/ppxg36a5zs2k95hqn7-lg-33acf587.webp",
+   "position": 9,
+   "caption": "Verification code entry prompt sheet with empty code field."
+  },
+  {
+   "file": "media/apps/01M4ZY6GQYZRG2A910RQX81WE0/ppvw5k888fg575p80p-lg-93e9d102.webp",
+   "position": 10,
+   "caption": "Verification code entry sheet filled with numbers."
+  },
+  {
+   "file": "media/apps/01M4ZY6GQYZRG2A910RQX81WE0/pp3e07pd2c0rtfv7z2-lg-5dfc848b.webp",
+   "position": 11,
+   "caption": "User profile setup sheet with full name and age input fields."
+  },
+  {
+   "file": "media/apps/01M4ZY6GQYZRG2A910RQX81WE0/ppys0y343mtnkx1n45-lg-f1eb4e86.webp",
+   "position": 12,
+   "caption": "User profile setup sheet with filled name and age fields."
+  },
+  {
+   "file": "media/apps/01M4ZY6GQYZRG2A910RQX81WE0/pp56y4h829709nq84e-lg-094627a8.webp",
+   "position": 13,
+   "caption": "Push notifications permission request screen featuring a notification preview card."
+  },
+  {
+   "file": "media/apps/01M4ZY6GQYZRG2A910RQX81WE0/pp7hwcxp9dcd7mccc6-lg-04796f36.webp",
+   "position": 14,
+   "caption": "Purpose selection questionnaire screen with unselected radio options."
+  },
+  {
+   "file": "media/apps/01M4ZY6GQYZRG2A910RQX81WE0/ppdfbg8vj4bwa7y7w5-lg-d0bff7b0.webp",
+   "position": 15,
+   "caption": "Purpose selection screen with Personal tasks selected."
+  },
+  {
+   "file": "media/apps/01M4ZY6GQYZRG2A910RQX81WE0/ppzcjyw7kevwh8xmy1-lg-778a7c34.webp",
+   "position": 16,
+   "caption": "Minimal transition greeting screen welcoming user before guided tour."
+  },
+  {
+   "file": "media/apps/01M4ZY6GQYZRG2A910RQX81WE0/ppr98v8w2dkfhmbh39-lg-39d59192.webp",
+   "position": 17,
+   "caption": "Onboarding tour sheet over a simulated conversation, introducing text-based asking capabilities."
+  },
+  {
+   "file": "media/apps/01M4ZY6GQYZRG2A910RQX81WE0/pp33r6c2e314819qg1-lg-8156e0b3.webp",
+   "position": 18,
+   "caption": "Tour sheet introducing image generation over an example of transforming a photo into a cartoon."
+  },
+  {
+   "file": "media/apps/01M4ZY6GQYZRG2A910RQX81WE0/ppkx1hcdevbhpvr0ya-lg-a2b46ef7.webp",
+   "position": 19,
+   "caption": "Walkthrough tooltip explaining image editing features over a generated cartoon picture."
+  },
+  {
+   "file": "media/apps/01M4ZY6GQYZRG2A910RQX81WE0/ppv1qv8dmhvg7xcv2s-lg-2bff07d9.webp",
+   "position": 20,
+   "caption": "Walkthrough overlay showcasing document upload and PDF analysis capabilities."
+  }
+ ]
+}

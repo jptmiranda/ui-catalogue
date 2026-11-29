@@ -1,0 +1,115 @@
+{
+ "id": "01M7WBPJWSA2M0657WW4JC43FE",
+ "slug": "cursor-web",
+ "name": "Cursor",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "chat bot",
+  "dashboard",
+  "charts"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/cursor-web",
+ "screens": [
+  {
+   "file": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp88rbzp0nx7v49v5h-lg-50a7b966.webp",
+   "position": 1,
+   "caption": "Product landing page with headline, download button, navigation header, and editor preview."
+  },
+  {
+   "file": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppm3n0mrsxph8v7he6-lg-75e39146.webp",
+   "position": 2,
+   "caption": "Sign-in screen featuring social login options and an email address text field."
+  },
+  {
+   "file": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pprmb65s2vxz647yvv-lg-3d45929d.webp",
+   "position": 3,
+   "caption": "Account creation screen with social login buttons and input fields for name and email."
+  },
+  {
+   "file": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppgvyfjbqchkwsd9at-lg-0ce21ec5.webp",
+   "position": 4,
+   "caption": "Sign-up form filled with user first name, last name, and email address."
+  },
+  {
+   "file": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pph7yp3mjcfp36thtv-lg-c04a38bd.webp",
+   "position": 5,
+   "caption": "Password creation step with an empty password field and an email code alternative button."
+  },
+  {
+   "file": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppstn33t2yzrqh9phc-lg-2a071834.webp",
+   "position": 6,
+   "caption": "Password setup step showing masked characters in the password text field."
+  },
+  {
+   "file": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppk1tzxd6dr42zpacz-lg-f835826b.webp",
+   "position": 7,
+   "caption": "Email verification screen featuring six empty boxes for entering a one-time code."
+  },
+  {
+   "file": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp8e4y1fsm9ecysawk-lg-ce46a669.webp",
+   "position": 8,
+   "caption": "Email verification screen displaying a six-digit verification code entered in boxes."
+  },
+  {
+   "file": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp990d03scdrzd3v2p-lg-e740f3ce.webp",
+   "position": 9,
+   "caption": "Prompt to start a Pro plan subscription with options to continue or skip."
+  },
+  {
+   "file": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp4ewbg3rd9nzb0zcn-lg-8d8ef2f5.webp",
+   "position": 10,
+   "caption": "Data sharing onboarding step with a toggle switch to improve AI models."
+  },
+  {
+   "file": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppvjeytcfc6kyxxvtj-lg-59afbb0c.webp",
+   "position": 11,
+   "caption": "Review settings screen with options to connect third-party developer integrations."
+  },
+  {
+   "file": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp5hnehb0d906r4zt5-lg-75eb63ce.webp",
+   "position": 12,
+   "caption": "Onboarding completion screen with a button to download the desktop application."
+  },
+  {
+   "file": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pps7r6nem1m84jv5hv-lg-dd62d24f.webp",
+   "position": 13,
+   "caption": "Account overview dashboard showing subscription plans, an edit activity chart, and integrations."
+  },
+  {
+   "file": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppe3hfqnxfkrjeg0nf-lg-b1af0c06.webp",
+   "position": 14,
+   "caption": "Overview dashboard displaying active Pro plan details, streak metrics, and an AI edit heatmap."
+  },
+  {
+   "file": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp3b645rtywtc12qd5-lg-fb1dea1f.webp",
+   "position": 15,
+   "caption": "Overview dashboard with an active tooltip displaying edit count on the activity heatmap."
+  },
+  {
+   "file": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppmxgkjnf2vzzthma6-lg-5859840a.webp",
+   "position": 16,
+   "caption": "Scrolled dashboard view displaying connected integrations and a prompt to invite team members."
+  },
+  {
+   "file": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp4n117hdeze1ej14v-lg-d9a830bb.webp",
+   "position": 17,
+   "caption": "Account dashboard displaying upgrade options, activity graph, and third-party integrations."
+  },
+  {
+   "file": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppk7t9mh6c93qwpamq-lg-4f6555e3.webp",
+   "position": 18,
+   "caption": "Account overview displaying active Pro tier, on-demand usage toggle, and contribution heatmap."
+  },
+  {
+   "file": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp3h5d5pa0a0hwda10-lg-6e3b0e66.webp",
+   "position": 19,
+   "caption": "Modal dialog comparing subscription plans with monthly and annual billing options."
+  },
+  {
+   "file": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppbfr5feq1k719g5ph-lg-4cdff21f.webp",
+   "position": 20,
+   "caption": "Dashboard showing spend limit presets to enable on-demand usage."
+  }
+ ]
+}

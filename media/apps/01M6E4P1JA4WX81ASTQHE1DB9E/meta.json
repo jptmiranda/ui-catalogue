@@ -1,0 +1,115 @@
+{
+ "id": "01M6E4P1JA4WX81ASTQHE1DB9E",
+ "slug": "sana-web",
+ "name": "Sana",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "chat bot",
+  "note detail",
+  "login"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/sana-web",
+ "screens": [
+  {
+   "file": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppcaf86gmh5ap1q21b-lg-5c56d7ef.webp",
+   "position": 1,
+   "caption": "Marketing landing page with a serif headline and two product cards showing device mockups."
+  },
+  {
+   "file": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppgfxd7ky6g2abjdx8-lg-6f006c81.webp",
+   "position": 2,
+   "caption": "Sign-in or sign-up form with a Google button, a work email field and a dark product mockup."
+  },
+  {
+   "file": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp5b1xt4f3z56yp9ds-lg-a49cb5a0.webp",
+   "position": 3,
+   "caption": "Email sign-up form with a notice recommending a work email and a Continue anyway button."
+  },
+  {
+   "file": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp9h8dd4cw7qjpybnc-lg-3b962db3.webp",
+   "position": 4,
+   "caption": "Sign-up form with a filled email field and an active Continue button beside a laptop mockup."
+  },
+  {
+   "file": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppzk6akdyw99wk2q7b-lg-a58fc003.webp",
+   "position": 5,
+   "caption": "Empty six-digit verification code input with Resend code, Back and a disabled Continue button."
+  },
+  {
+   "file": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp8z80j344y549aag4-lg-666edf09.webp",
+   "position": 6,
+   "caption": "Six-digit verification code filled in with an enabled Continue button and a Back option."
+  },
+  {
+   "file": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppe94agbzbnrxtn7e8-lg-c687dbc4.webp",
+   "position": 7,
+   "caption": "Workspace choice page offering to create a new workspace or log out to try another email."
+  },
+  {
+   "file": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp77j1dc4eae2t2vbq-lg-93b00ccd.webp",
+   "position": 8,
+   "caption": "Workspace setup page with a Creating status and spinner next to the new workspace option."
+  },
+  {
+   "file": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppvfzqh4v6mxxby1m2-lg-21a21b13.webp",
+   "position": 9,
+   "caption": "Upgrade modal comparing Team and Enterprise plans with an annual billing toggle and feature checklists."
+  },
+  {
+   "file": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppc099mjxec3zmhfax-lg-f3417147.webp",
+   "position": 10,
+   "caption": "Analytics consent dialog asking to log questions anonymously, with Don't share and Share analytics buttons."
+  },
+  {
+   "file": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp7h230tjv8rakqd92-lg-22c71b2d.webp",
+   "position": 11,
+   "caption": "AI assistant home with a prompt field, create and sources options, and suggested prompts for connected apps."
+  },
+  {
+   "file": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppxt5ha8g7mmbvyafd-lg-2a861d33.webp",
+   "position": 12,
+   "caption": "Prompt field filled with a request to draft a follow-up email and action items, above suggested prompts."
+  },
+  {
+   "file": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppt1t5gv1eycekje4a-lg-06d6b9b9.webp",
+   "position": 13,
+   "caption": "AI chat reply drafting a follow-up email with source citation chips under the user's prompt."
+  },
+  {
+   "file": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp4rhy47hchj1eawyw-lg-fc63415a.webp",
+   "position": 14,
+   "caption": "AI chat reply with an action items table of tasks, owners and deadlines, plus feedback and copy icons."
+  },
+  {
+   "file": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp6wf6ev0vc1ddmse0-lg-cf1b6346.webp",
+   "position": 15,
+   "caption": "AI chat answer with an action items table and a sources side panel listing a meeting minutes PDF."
+  },
+  {
+   "file": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp95dp5ehbk0q1027j-lg-c518345a.webp",
+   "position": 16,
+   "caption": "Split view with an AI chat reply on the left and a meeting minutes PDF preview on the right."
+  },
+  {
+   "file": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppk8s6fw2cp04zjs3s-lg-47239ea5.webp",
+   "position": 17,
+   "caption": "Zoomed-in meeting minutes PDF beside an AI chat drafting a follow-up email from the user's prompt."
+  },
+  {
+   "file": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppprpkp05dybk981ks-lg-8d8ba67c.webp",
+   "position": 18,
+   "caption": "PDF preview beside an AI chat, with a toast confirming the meeting minutes file was downloaded."
+  },
+  {
+   "file": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pph2fgdfwf8xerd0gm-lg-61e8424d.webp",
+   "position": 19,
+   "caption": "AI chat answer with an action items table and a Copied tooltip under the response's action icons."
+  },
+  {
+   "file": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppk7c8qn6rq1nqr924-lg-f08e3e3d.webp",
+   "position": 20,
+   "caption": "Feedback dialog over an AI chat with an empty comment box, issue checkboxes and a Submit button."
+  }
+ ]
+}

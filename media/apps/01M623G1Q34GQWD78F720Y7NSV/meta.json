@@ -1,0 +1,115 @@
+{
+ "id": "01M623G1Q34GQWD78F720Y7NSV",
+ "slug": "coinbase-wallet",
+ "name": "Coinbase Wallet",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "home",
+  "account setup",
+  "login"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/coinbase-wallet",
+ "screens": [
+  {
+   "file": "media/apps/01M623G1Q34GQWD78F720Y7NSV/ppn537r7v719q187hr-lg-12fad594.webp",
+   "position": 1,
+   "caption": "Wordmark logo centered in white on a plain black background during app launch."
+  },
+  {
+   "file": "media/apps/01M623G1Q34GQWD78F720Y7NSV/pps78b797dbyptq8we-lg-ea93f960.webp",
+   "position": 2,
+   "caption": "Welcome page with a colorful 3D wallet and token icons, terms notice, and create or import wallet buttons."
+  },
+  {
+   "file": "media/apps/01M623G1Q34GQWD78F720Y7NSV/ppwqhbnfk0pm9b6m59-lg-a8e7a21c.webp",
+   "position": 3,
+   "caption": "Spinner above \"Creating your wallet\" text on a black background."
+  },
+  {
+   "file": "media/apps/01M623G1Q34GQWD78F720Y7NSV/ppweycfbn81evxdqxk-lg-1a9edfb6.webp",
+   "position": 4,
+   "caption": "System dialog asking to allow Face ID to protect wallet data, with Don't Allow and Allow options."
+  },
+  {
+   "file": "media/apps/01M623G1Q34GQWD78F720Y7NSV/ppnwgds9bxa259j2k7-lg-94fb093d.webp",
+   "position": 5,
+   "caption": "Empty wallet home with $0.00 balance, Buy, Swap and Cash out buttons, asset tabs and an add crypto prompt."
+  },
+  {
+   "file": "media/apps/01M623G1Q34GQWD78F720Y7NSV/ppe6xz39amjajn70w0-lg-f8dc6c4f.webp",
+   "position": 6,
+   "caption": "Sign-in method choice between passkey and a 12-word recovery phrase, shown as two outlined option cards."
+  },
+  {
+   "file": "media/apps/01M623G1Q34GQWD78F720Y7NSV/ppxa09r5yet31k80ff-lg-b0807d35.webp",
+   "position": 7,
+   "caption": "Import wallet step with a progress bar and options for iCloud backup or manual recovery phrase entry."
+  },
+  {
+   "file": "media/apps/01M623G1Q34GQWD78F720Y7NSV/ppq5e2mn9ed4x2rd5c-lg-396bf8b8.webp",
+   "position": 8,
+   "caption": "Bottom sheet warning about recovery phrase scams with an Acknowledge button over a dimmed sign-in form."
+  },
+  {
+   "file": "media/apps/01M623G1Q34GQWD78F720Y7NSV/ppwwym966gyxz09b2n-lg-e70cbd23.webp",
+   "position": 9,
+   "caption": "Recovery phrase entry form with an empty field, terms checkbox, disabled Continue button and keyboard."
+  },
+  {
+   "file": "media/apps/01M623G1Q34GQWD78F720Y7NSV/ppwhs0hcqs9vf41x0h-lg-71242d68.webp",
+   "position": 10,
+   "caption": "Recovery phrase entry with the terms checkbox ticked and an active gradient Continue button above the keyboard."
+  },
+  {
+   "file": "media/apps/01M623G1Q34GQWD78F720Y7NSV/pp7d36par13zskd2hr-lg-5f6f8b14.webp",
+   "position": 11,
+   "caption": "Recovery phrase sign-in form with a spinner inside the Continue button while the wallet is imported."
+  },
+  {
+   "file": "media/apps/01M623G1Q34GQWD78F720Y7NSV/pp593wyc318rhy3svy-lg-fbc76726.webp",
+   "position": 12,
+   "caption": "Prompt to claim a free username with a colorful wallet illustration and claim or later buttons."
+  },
+  {
+   "file": "media/apps/01M623G1Q34GQWD78F720Y7NSV/ppykjqt2n6p9aetgyn-lg-6f0b34b2.webp",
+   "position": 13,
+   "caption": "Wallet balance with buy, swap and cash out buttons, crypto tabs and a Bitcoin holding row."
+  },
+  {
+   "file": "media/apps/01M623G1Q34GQWD78F720Y7NSV/pp17qt3k1csncqyd4s-lg-a64c3990.webp",
+   "position": 14,
+   "caption": "Crypto wallet home with zero balance, rewards promo banner, watchlist prompt and trending swaps cards."
+  },
+  {
+   "file": "media/apps/01M623G1Q34GQWD78F720Y7NSV/pp7rdv4385qp6zmfny-lg-138c688b.webp",
+   "position": 15,
+   "caption": "Wallet home showing a $10.76 balance, earn rewards banner and trending SATO token swap card."
+  },
+  {
+   "file": "media/apps/01M623G1Q34GQWD78F720Y7NSV/pp3btcn8a9094mavas-lg-3257cd66.webp",
+   "position": 16,
+   "caption": "Wallet home with a rotating announcement banner about BTC onchain above watchlist and trending swaps."
+  },
+  {
+   "file": "media/apps/01M623G1Q34GQWD78F720Y7NSV/pp8zpzkanzv9qdx4kx-lg-09208197.webp",
+   "position": 17,
+   "caption": "Wallet home with a stablecoin announcement banner, watchlist prompt and trending swap token card."
+  },
+  {
+   "file": "media/apps/01M623G1Q34GQWD78F720Y7NSV/pp0c1659sk8ggjq6q7-lg-8926d75f.webp",
+   "position": 18,
+   "caption": "Scrolled wallet home with watchlist prompt, trending swaps carousel and a sponsored earn card below."
+  },
+  {
+   "file": "media/apps/01M623G1Q34GQWD78F720Y7NSV/ppspj3kqk4zcy7pwx4-lg-e36530cf.webp",
+   "position": 19,
+   "caption": "Trending swaps carousel swiped to the CLANKER token card with swap count and buy/sell bar."
+  },
+  {
+   "file": "media/apps/01M623G1Q34GQWD78F720Y7NSV/ppy9dcv3j3f3r80qfg-lg-a8dc2113.webp",
+   "position": 20,
+   "caption": "Wallet home showing a sponsored earn yield card with Deposit Now and Dismiss buttons."
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "id": "01M4ZY5BXHZZQQD52GHB0M1RMD",
+ "slug": "brilliant-8qam",
+ "name": "Brilliant",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "quiz",
+  "progress",
+  "account setup"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/brilliant-8qam",
+ "screens": [
+  {
+   "file": "media/apps/01M4ZY5BXHZZQQD52GHB0M1RMD/pprbje3eajxt8rcnm7-lg-8617ca27.webp",
+   "position": 1,
+   "caption": "Minimal white splash screen displaying the brand logo."
+  },
+  {
+   "file": "media/apps/01M4ZY5BXHZZQQD52GHB0M1RMD/ppy3ky5n28x1e3sap9-lg-0f7829b6.webp",
+   "position": 2,
+   "caption": "Welcome screen introducing interactive problem solving with a get started button."
+  },
+  {
+   "file": "media/apps/01M4ZY5BXHZZQQD52GHB0M1RMD/pp8yhdq7t2jdchsezq-lg-32f75285.webp",
+   "position": 3,
+   "caption": "Onboarding screen introducing personalized learning path creation with an animated character."
+  },
+  {
+   "file": "media/apps/01M4ZY5BXHZZQQD52GHB0M1RMD/pp6fbgfdgjsw37rywd-lg-7f0e065c.webp",
+   "position": 4,
+   "caption": "Goal selection screen presenting a list of learning objectives."
+  },
+  {
+   "file": "media/apps/01M4ZY5BXHZZQQD52GHB0M1RMD/pp87y1nq4rrzaac54m-lg-e64fb7a3.webp",
+   "position": 5,
+   "caption": "Goal selection screen with an active selection and responsive chat feedback."
+  },
+  {
+   "file": "media/apps/01M4ZY5BXHZZQQD52GHB0M1RMD/ppb64kxzm574gxk7fa-lg-15955f74.webp",
+   "position": 6,
+   "caption": "Motivational reassurance screen displaying student illustrations and community context."
+  },
+  {
+   "file": "media/apps/01M4ZY5BXHZZQQD52GHB0M1RMD/ppyt2snv23rhgwm34g-lg-d947dc93.webp",
+   "position": 7,
+   "caption": "Programming comfort level selection screen with a 2x2 grid of skill choices."
+  },
+  {
+   "file": "media/apps/01M4ZY5BXHZZQQD52GHB0M1RMD/pp13zbfydaew11prcy-lg-fb91208a.webp",
+   "position": 8,
+   "caption": "Skill level screen with intermediate selected and interactive speech bubble feedback."
+  },
+  {
+   "file": "media/apps/01M4ZY5BXHZZQQD52GHB0M1RMD/pp6vha1je754kr97ja-lg-9013b982.webp",
+   "position": 9,
+   "caption": "Educational benefit value proposition screen with a dumbbell character illustration and a progress bar."
+  },
+  {
+   "file": "media/apps/01M4ZY5BXHZZQQD52GHB0M1RMD/ppy0zd0yq8pta5apas-lg-b57ae151.webp",
+   "position": 10,
+   "caption": "Learning schedule selection with multiple daily routine options and a speech bubble prompt."
+  },
+  {
+   "file": "media/apps/01M4ZY5BXHZZQQD52GHB0M1RMD/pp8mkx6zg6z95ahnr2-lg-b07422a1.webp",
+   "position": 11,
+   "caption": "Daily learning time selection showing Nightly ritual chosen with mascot feedback."
+  },
+  {
+   "file": "media/apps/01M4ZY5BXHZZQQD52GHB0M1RMD/pp9nhpgn840wdzw006-lg-17f2f74b.webp",
+   "position": 12,
+   "caption": "System permission dialog requesting notification access to maintain daily learning habits."
+  },
+  {
+   "file": "media/apps/01M4ZY5BXHZZQQD52GHB0M1RMD/ppghfq9w09w002fxbx-lg-f47f3754.webp",
+   "position": 13,
+   "caption": "Social proof screen displaying five-star rating and user review quote during onboarding."
+  },
+  {
+   "file": "media/apps/01M4ZY5BXHZZQQD52GHB0M1RMD/ppsjppkfe1q59cx4xj-lg-dd3087e6.webp",
+   "position": 14,
+   "caption": "Sign up screen with social login options for Apple and Google or continue with email."
+  },
+  {
+   "file": "media/apps/01M4ZY5BXHZZQQD52GHB0M1RMD/ppqjnh5wxhckjzrefg-lg-da422096.webp",
+   "position": 15,
+   "caption": "Sign-up form with input fields for email, password, name, and age."
+  },
+  {
+   "file": "media/apps/01M4ZY5BXHZZQQD52GHB0M1RMD/pp2pm7gsqngwph2gg9-lg-f880892e.webp",
+   "position": 16,
+   "caption": "Completed sign-up form with filled email, name, and age details."
+  },
+  {
+   "file": "media/apps/01M4ZY5BXHZZQQD52GHB0M1RMD/pph4zr0mf2mm3nd57g-lg-cd830019.webp",
+   "position": 17,
+   "caption": "Paywall comparing Free and Premium plan features with a free trial button."
+  },
+  {
+   "file": "media/apps/01M4ZY5BXHZZQQD52GHB0M1RMD/ppqyt4wvf1t1877r88-lg-1f23f55b.webp",
+   "position": 18,
+   "caption": "Timeline explanation of how the 7-day free trial works with a call-to-action button."
+  },
+  {
+   "file": "media/apps/01M4ZY5BXHZZQQD52GHB0M1RMD/ppy39khjaddw2sfy8f-lg-bee2c06e.webp",
+   "position": 19,
+   "caption": "Subscription paywall displaying an annual plan card with a free trial offer."
+  },
+  {
+   "file": "media/apps/01M4ZY5BXHZZQQD52GHB0M1RMD/pp7v65f2bn5e08r3sr-lg-349d3077.webp",
+   "position": 20,
+   "caption": "Completing purchase loading overlay over the subscription paywall."
+  }
+ ]
+}

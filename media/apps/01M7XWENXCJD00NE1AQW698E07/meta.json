@@ -1,0 +1,115 @@
+{
+ "id": "01M7XWENXCJD00NE1AQW698E07",
+ "slug": "chatgpt-web",
+ "name": "ChatGPT",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "chat bot",
+  "home",
+  "chat detail"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/chatgpt-web",
+ "screens": [
+  {
+   "file": "media/apps/01M7XWENXCJD00NE1AQW698E07/pprswpp566fktkksgp-lg-f615210b.webp",
+   "position": 1,
+   "caption": "Landing page introducing the AI assistant with sample prompts and a call-to-action button."
+  },
+  {
+   "file": "media/apps/01M7XWENXCJD00NE1AQW698E07/ppkyxbs5yvqjcepvc8-lg-ac7ee36f.webp",
+   "position": 2,
+   "caption": "Sign-up or login form with third-party social buttons and an empty email input field."
+  },
+  {
+   "file": "media/apps/01M7XWENXCJD00NE1AQW698E07/ppfv0n843pkyk1vxj9-lg-0f00479a.webp",
+   "position": 3,
+   "caption": "Authentication screen with an email address entered into the input field."
+  },
+  {
+   "file": "media/apps/01M7XWENXCJD00NE1AQW698E07/pp4gk6s43w053fkpe0-lg-90d69ba0.webp",
+   "position": 4,
+   "caption": "Password creation step displaying character requirements and an empty password field."
+  },
+  {
+   "file": "media/apps/01M7XWENXCJD00NE1AQW698E07/ppfd3e1bzhbjec1xp4-lg-271f2110.webp",
+   "position": 5,
+   "caption": "Password creation screen with masked characters entered and a fulfilled requirement checklist item."
+  },
+  {
+   "file": "media/apps/01M7XWENXCJD00NE1AQW698E07/ppnp57ny7ya16s6bgq-lg-7d365111.webp",
+   "position": 6,
+   "caption": "Password creation screen with unmasked plain text visible in the password field."
+  },
+  {
+   "file": "media/apps/01M7XWENXCJD00NE1AQW698E07/pp68hnhjkjzqs6tppn-lg-269d70dc.webp",
+   "position": 7,
+   "caption": "Email verification step showing an input field for entering a one-time code."
+  },
+  {
+   "file": "media/apps/01M7XWENXCJD00NE1AQW698E07/ppch102mjt5046g2vc-lg-8d6b39c0.webp",
+   "position": 8,
+   "caption": "Email verification screen with a six-digit security code entered in the input field."
+  },
+  {
+   "file": "media/apps/01M7XWENXCJD00NE1AQW698E07/pp5hv0zmwbnt0czqnx-lg-6a2b63da.webp",
+   "position": 9,
+   "caption": "Age confirmation form with empty full name and birthday dropdown fields."
+  },
+  {
+   "file": "media/apps/01M7XWENXCJD00NE1AQW698E07/ppf39mrxg94spxncf9-lg-934f8083.webp",
+   "position": 10,
+   "caption": "Age confirmation screen with entered full name and birthday dropdowns."
+  },
+  {
+   "file": "media/apps/01M7XWENXCJD00NE1AQW698E07/pppx2f9gb8ggt3gsaj-lg-5277dfcb.webp",
+   "position": 11,
+   "caption": "Day dropdown menu open on the age confirmation form."
+  },
+  {
+   "file": "media/apps/01M7XWENXCJD00NE1AQW698E07/ppjwttqdfhjcn238r8-lg-f9598af4.webp",
+   "position": 12,
+   "caption": "Age confirmation form with name and updated birthday day."
+  },
+  {
+   "file": "media/apps/01M7XWENXCJD00NE1AQW698E07/pp3x8dc9g0dpbkr5g7-lg-6da624ea.webp",
+   "position": 13,
+   "caption": "Completed age confirmation form displaying full name and birthday."
+  },
+  {
+   "file": "media/apps/01M7XWENXCJD00NE1AQW698E07/pp336c3ex66km3ff18-lg-5eabc930.webp",
+   "position": 14,
+   "caption": "Survey options asking what brings the user to the app."
+  },
+  {
+   "file": "media/apps/01M7XWENXCJD00NE1AQW698E07/ppsppg3zn9csvgtmcm-lg-6286f74b.webp",
+   "position": 15,
+   "caption": "Survey screen with the personal tasks option selected."
+  },
+  {
+   "file": "media/apps/01M7XWENXCJD00NE1AQW698E07/pprv0vn7b5se9bt0q8-lg-f6cd4a7c.webp",
+   "position": 16,
+   "caption": "Selection screen with topic chips asking what the user wants to do."
+  },
+  {
+   "file": "media/apps/01M7XWENXCJD00NE1AQW698E07/pp7fm4xm22jxzx1v4g-lg-4e453210.webp",
+   "position": 17,
+   "caption": "Topic selection grid with categorized interest chips and a Continue button."
+  },
+  {
+   "file": "media/apps/01M7XWENXCJD00NE1AQW698E07/pp2rd3a3yr87jgp1tj-lg-9eef5f69.webp",
+   "position": 18,
+   "caption": "Topic selection screen with subcategories revealed under data analysis."
+  },
+  {
+   "file": "media/apps/01M7XWENXCJD00NE1AQW698E07/ppcsrqjv9zyv7g4psg-lg-04d874c0.webp",
+   "position": 19,
+   "caption": "Centered intro transition text introducing the product tour."
+  },
+  {
+   "file": "media/apps/01M7XWENXCJD00NE1AQW698E07/ppgfmfcww31yejf0r0-lg-60cfa354.webp",
+   "position": 20,
+   "caption": "Guided tour step highlighting question asking with a sample recipe conversation card."
+  }
+ ]
+}

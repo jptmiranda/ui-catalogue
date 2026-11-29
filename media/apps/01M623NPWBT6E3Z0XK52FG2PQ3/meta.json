@@ -1,0 +1,115 @@
+{
+ "id": "01M623NPWBT6E3Z0XK52FG2PQ3",
+ "slug": "whoop",
+ "name": "WHOOP",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "progress",
+  "charts",
+  "dashboard"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/whoop",
+ "screens": [
+  {
+   "file": "media/apps/01M623NPWBT6E3Z0XK52FG2PQ3/pptjxct1mdgmbrdans-lg-91b76da4.webp",
+   "position": 1,
+   "caption": "Black splash with a white circular W logo in the center."
+  },
+  {
+   "file": "media/apps/01M623NPWBT6E3Z0XK52FG2PQ3/pp8hzwe7082hvdvg6g-lg-aaa34d2a.webp",
+   "position": 2,
+   "caption": "Scrolled hormonal insights settings with cycle overlay toggle, privacy card and previous pregnancies row."
+  },
+  {
+   "file": "media/apps/01M623NPWBT6E3Z0XK52FG2PQ3/pp39xsh27as6md82tt-lg-b07cb004.webp",
+   "position": 3,
+   "caption": "Monthly steps trend with a daily bar chart, average line and menstrual cycle phase overlay."
+  },
+  {
+   "file": "media/apps/01M623NPWBT6E3Z0XK52FG2PQ3/ppn2k0xpr9vm6z5deg-lg-c988056e.webp",
+   "position": 4,
+   "caption": "Welcome page with a wrist wearable photo, logo and buttons for having or not having the device."
+  },
+  {
+   "file": "media/apps/01M623NPWBT6E3Z0XK52FG2PQ3/pp2fqwgmj5zeq4bamz-lg-aef153cc.webp",
+   "position": 5,
+   "caption": "Explanation of an on-track health age with a blue particle orb and a gradient scale marked in the middle."
+  },
+  {
+   "file": "media/apps/01M623NPWBT6E3Z0XK52FG2PQ3/ppadn3f0y5b0tez417-lg-d1756d09.webp",
+   "position": 6,
+   "caption": "Email entry step with a 3D envelope image, empty email field and disabled next button."
+  },
+  {
+   "file": "media/apps/01M623NPWBT6E3Z0XK52FG2PQ3/pp86n34008t962mv83-lg-1e57e767.webp",
+   "position": 7,
+   "caption": "Email entry step with a filled email field and an active blue round next button."
+  },
+  {
+   "file": "media/apps/01M623NPWBT6E3Z0XK52FG2PQ3/pp000973kxr02f6sx5-lg-0654e4d6.webp",
+   "position": 8,
+   "caption": "Password entry with a 3D coin image, forgot password link and a loading ring on the next button."
+  },
+  {
+   "file": "media/apps/01M623NPWBT6E3Z0XK52FG2PQ3/ppgwbye2kmwhbwze99-lg-a620bb57.webp",
+   "position": 9,
+   "caption": "Password entry with the next button turned into a spinning logo loader while signing in."
+  },
+  {
+   "file": "media/apps/01M623NPWBT6E3Z0XK52FG2PQ3/ppfp9zqyn4n6kr3wvn-lg-e0be0eb1.webp",
+   "position": 10,
+   "caption": "Membership intro with free trial offer, refer friends row, article cards and pair device buttons."
+  },
+  {
+   "file": "media/apps/01M623NPWBT6E3Z0XK52FG2PQ3/ppnmm4ks10jcnzg5r9-lg-5c7546b5.webp",
+   "position": 11,
+   "caption": "Name entry form with first name, last name and username fields under a high-five image."
+  },
+  {
+   "file": "media/apps/01M623NPWBT6E3Z0XK52FG2PQ3/ppac4cqkzb2qv0b1n4-lg-bf67d95f.webp",
+   "position": 12,
+   "caption": "Unbox step showing the band and charger renders with a round arrow button to get started."
+  },
+  {
+   "file": "media/apps/01M623NPWBT6E3Z0XK52FG2PQ3/ppnhbwaen5yfev5kmv-lg-f9ef6431.webp",
+   "position": 13,
+   "caption": "Instructions for putting on the band with a product render, help link and a next button with progress ring."
+  },
+  {
+   "file": "media/apps/01M623NPWBT6E3Z0XK52FG2PQ3/ppe5mwcsdhfre3c9rm-lg-4e2e76d7.webp",
+   "position": 14,
+   "caption": "Close-up of the sensor with a highlighted blue light explaining pairing mode and a start pairing button."
+  },
+  {
+   "file": "media/apps/01M623NPWBT6E3Z0XK52FG2PQ3/ppyy16ag1d8cxxyfcf-lg-288ed5ed.webp",
+   "position": 15,
+   "caption": "Device selection with a band render, a detected device serial number row, and help buttons."
+  },
+  {
+   "file": "media/apps/01M623NPWBT6E3Z0XK52FG2PQ3/ppmr8r029z9bhta0za-lg-c3169278.webp",
+   "position": 16,
+   "caption": "Pairing mode prompt to slide on the charger to wake the sensor, with an info banner and retry button."
+  },
+  {
+   "file": "media/apps/01M623NPWBT6E3Z0XK52FG2PQ3/pp2sds4f9gzan40cpp-lg-5581f187.webp",
+   "position": 17,
+   "caption": "Connecting state with a dotted line linking a phone and the band while pairing with the device."
+  },
+  {
+   "file": "media/apps/01M623NPWBT6E3Z0XK52FG2PQ3/pphep6a80qsyq464vn-lg-3227eade.webp",
+   "position": 18,
+   "caption": "Pairing success with a green check linking phone and band, a connected message and a continue button."
+  },
+  {
+   "file": "media/apps/01M623NPWBT6E3Z0XK52FG2PQ3/pp8gb8vkdxcqdadt2x-lg-f0ad1bfc.webp",
+   "position": 19,
+   "caption": "Dark loading screen with a circular spinner around the brand logo."
+  },
+  {
+   "file": "media/apps/01M623NPWBT6E3Z0XK52FG2PQ3/pp4evjr7w9c2w7yk8b-lg-9f342617.webp",
+   "position": 20,
+   "caption": "Pairing mode instructions for a used wearable band, with a product render and bulleted steps on a dark page."
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "id": "01M5Z4787Z8HQZ8JNQWQY406V7",
+ "slug": "luma-tus3",
+ "name": "Luma",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "event detail",
+  "chat detail",
+  "checkout"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/luma-tus3",
+ "screens": [
+  {
+   "file": "media/apps/01M5Z4787Z8HQZ8JNQWQY406V7/pp4fzbrezknadhrzb5-lg-245b212d.webp",
+   "position": 1,
+   "caption": "App splash screen displaying a glowing multicolored spark icon centered on a white background."
+  },
+  {
+   "file": "media/apps/01M5Z4787Z8HQZ8JNQWQY406V7/pp19bw8zv7sv2d8jw0-lg-d33591e6.webp",
+   "position": 2,
+   "caption": "Welcome screen showcasing floating event cards, app tagline, and a downward arrow button."
+  },
+  {
+   "file": "media/apps/01M5Z4787Z8HQZ8JNQWQY406V7/ppnqt4jeqz9cyseec1-lg-03f5e26e.webp",
+   "position": 3,
+   "caption": "Sign-up sheet presenting options to continue with phone, email, Apple, or Google accounts."
+  },
+  {
+   "file": "media/apps/01M5Z4787Z8HQZ8JNQWQY406V7/pptx5g6jnb73a8428z-lg-984963b9.webp",
+   "position": 4,
+   "caption": "Email entry form with an empty text input field and onscreen keyboard."
+  },
+  {
+   "file": "media/apps/01M5Z4787Z8HQZ8JNQWQY406V7/pp0pq37sdqjjr5awt6-lg-e3c6d792.webp",
+   "position": 5,
+   "caption": "Email entry form with populated email address and an enabled Next button."
+  },
+  {
+   "file": "media/apps/01M5Z4787Z8HQZ8JNQWQY406V7/pp9r1vpfen45x4hamh-lg-2fcbb09f.webp",
+   "position": 6,
+   "caption": "Email input modal displaying a loading activity spinner on the Next button."
+  },
+  {
+   "file": "media/apps/01M5Z4787Z8HQZ8JNQWQY406V7/ppf1cfaq7qjp80yq67-lg-f3f6bb4f.webp",
+   "position": 7,
+   "caption": "Verification code screen with empty digit dashes, instructions, and an onscreen numeric keypad."
+  },
+  {
+   "file": "media/apps/01M5Z4787Z8HQZ8JNQWQY406V7/pphdx34nsxr7934022-lg-a9cfef84.webp",
+   "position": 8,
+   "caption": "Verification code screen with entered digits in progress and an onscreen numeric keypad."
+  },
+  {
+   "file": "media/apps/01M5Z4787Z8HQZ8JNQWQY406V7/ppa36wc7mk2nepp6v3-lg-765360c3.webp",
+   "position": 9,
+   "caption": "Email verification code entry with an error banner toast at the top."
+  },
+  {
+   "file": "media/apps/01M5Z4787Z8HQZ8JNQWQY406V7/pp5bdg72p4e5873778-lg-4d2c38ee.webp",
+   "position": 10,
+   "caption": "Phone number entry step with keyboard autofill suggestion."
+  },
+  {
+   "file": "media/apps/01M5Z4787Z8HQZ8JNQWQY406V7/ppnsgx1k2vehcpcq6p-lg-d6d46f04.webp",
+   "position": 11,
+   "caption": "Phone number entry screen with filled input field and numeric keypad."
+  },
+  {
+   "file": "media/apps/01M5Z4787Z8HQZ8JNQWQY406V7/pps8bs18e7a505cy7w-lg-53742430.webp",
+   "position": 12,
+   "caption": "SMS verification code input screen with dashed code slots and numeric keypad."
+  },
+  {
+   "file": "media/apps/01M5Z4787Z8HQZ8JNQWQY406V7/ppgb7eqr2wpqadaj1e-lg-07ba9377.webp",
+   "position": 13,
+   "caption": "SMS verification code screen with digits entered into the input field."
+  },
+  {
+   "file": "media/apps/01M5Z4787Z8HQZ8JNQWQY406V7/ppez795733b0xh2n2m-lg-1f0c6096.webp",
+   "position": 14,
+   "caption": "Passkey setup promotion explaining password-free sign in benefits."
+  },
+  {
+   "file": "media/apps/01M5Z4787Z8HQZ8JNQWQY406V7/ppsjqx1bbg58xdtyy1-lg-7b9dbb63.webp",
+   "position": 15,
+   "caption": "Profile setup screen with avatar placeholder, name, and bio input fields."
+  },
+  {
+   "file": "media/apps/01M5Z4787Z8HQZ8JNQWQY406V7/ppk6c2qd8fn3yrje6h-lg-ec2a14d2.webp",
+   "position": 16,
+   "caption": "Profile setup form with a menu displaying options to take a photo or choose from library."
+  },
+  {
+   "file": "media/apps/01M5Z4787Z8HQZ8JNQWQY406V7/pp4srt8bq88b0sxmke-lg-3e602a55.webp",
+   "position": 17,
+   "caption": "Photo crop tool with framing guides and rotation controls against a dark background."
+  },
+  {
+   "file": "media/apps/01M5Z4787Z8HQZ8JNQWQY406V7/pp3sbbrtxj5zmwv6mn-lg-ce211203.webp",
+   "position": 18,
+   "caption": "Profile setup screen with a loading spinner over the avatar and blank input fields."
+  },
+  {
+   "file": "media/apps/01M5Z4787Z8HQZ8JNQWQY406V7/pps8g0w8dmxbbcxv5m-lg-a8d81fa7.webp",
+   "position": 19,
+   "caption": "Profile setup screen displaying an uploaded avatar image above name and bio fields."
+  },
+  {
+   "file": "media/apps/01M5Z4787Z8HQZ8JNQWQY406V7/pp1zt71498zhg0gt00-lg-4ce5276a.webp",
+   "position": 20,
+   "caption": "Completed profile setup form with filled name and bio fields and an active check button."
+  }
+ ]
+}

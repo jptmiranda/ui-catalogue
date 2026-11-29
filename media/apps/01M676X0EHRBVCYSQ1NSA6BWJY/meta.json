@@ -1,0 +1,115 @@
+{
+ "id": "01M676X0EHRBVCYSQ1NSA6BWJY",
+ "slug": "alan",
+ "name": "Alan",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "progress",
+  "chat bot",
+  "product detail"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/alan",
+ "screens": [
+  {
+   "file": "media/apps/01M676X0EHRBVCYSQ1NSA6BWJY/pp44r8grw8qt2tk0cz-lg-05a1e24c.webp",
+   "position": 1,
+   "caption": "Bear face logo centered on a plain cream background during app launch."
+  },
+  {
+   "file": "media/apps/01M676X0EHRBVCYSQ1NSA6BWJY/pp1mdjfypad8v9p4ax-lg-15f564a5.webp",
+   "position": 2,
+   "caption": "Waving fluffy 3D bear mascot above a health greeting, with Log in and Subscribe buttons."
+  },
+  {
+   "file": "media/apps/01M676X0EHRBVCYSQ1NSA6BWJY/ppb45pawr7bvfncbkr-lg-808d4c76.webp",
+   "position": 3,
+   "caption": "Login form with insurance country picker, email and password fields, and a forgot password link."
+  },
+  {
+   "file": "media/apps/01M676X0EHRBVCYSQ1NSA6BWJY/ppydmq9k3kntzme0we-lg-f8a44d73.webp",
+   "position": 4,
+   "caption": "Login form showing a red \"Your email is invalid\" error message above the log in button."
+  },
+  {
+   "file": "media/apps/01M676X0EHRBVCYSQ1NSA6BWJY/ppwmp2kq23pt47d6vq-lg-4b021284.webp",
+   "position": 5,
+   "caption": "Login form with email entered and an active log in button ready to submit."
+  },
+  {
+   "file": "media/apps/01M676X0EHRBVCYSQ1NSA6BWJY/ppwmcgwz0xyxzbbdme-lg-52f633cd.webp",
+   "position": 6,
+   "caption": "Login form with the log in button showing animated dots while credentials are checked."
+  },
+  {
+   "file": "media/apps/01M676X0EHRBVCYSQ1NSA6BWJY/ppd0tax9f2pz6n5547-lg-cd41c766.webp",
+   "position": 7,
+   "caption": "Blank white page with three small purple loading dots in the center."
+  },
+  {
+   "file": "media/apps/01M676X0EHRBVCYSQ1NSA6BWJY/pp5bkha1xq88ekmd0c-lg-6249e772.webp",
+   "position": 8,
+   "caption": "Notification permission prompt with sample reimbursement and doctor message alerts and an enable button."
+  },
+  {
+   "file": "media/apps/01M676X0EHRBVCYSQ1NSA6BWJY/ppahgxm85cv60n6je1-lg-3b830339.webp",
+   "position": 9,
+   "caption": "Home dashboard with a sleeping 3D bear mascot, berries count, challenge cards and a mascot greeting bubble."
+  },
+  {
+   "file": "media/apps/01M676X0EHRBVCYSQ1NSA6BWJY/ppwyxp8ch21pts7zne-lg-8c8b4f2e.webp",
+   "position": 10,
+   "caption": "Health home with a sleeping 3D bear, zero berries today and cards for step tracking, a quiz and a walk."
+  },
+  {
+   "file": "media/apps/01M676X0EHRBVCYSQ1NSA6BWJY/pprbcg60e6z7bg443c-lg-570790b3.webp",
+   "position": 11,
+   "caption": "Waving 3D bear mascot above a sheet asking whether your employer chose the insurer, with two answer buttons."
+  },
+  {
+   "file": "media/apps/01M676X0EHRBVCYSQ1NSA6BWJY/ppf3tzfj7fmcb6j8ma-lg-7cf4d5f7.webp",
+   "position": 12,
+   "caption": "Numbered three-step instructions for finding an employer email invitation, with a view emails button."
+  },
+  {
+   "file": "media/apps/01M676X0EHRBVCYSQ1NSA6BWJY/ppfrjv9zrcw43bjj6d-lg-666f1c58.webp",
+   "position": 13,
+   "caption": "Empty support chat for account access questions with a tooltip prompting the user to describe their request."
+  },
+  {
+   "file": "media/apps/01M676X0EHRBVCYSQ1NSA6BWJY/pps95wjtxzjnscarsc-lg-1e337db2.webp",
+   "position": 14,
+   "caption": "Support chat with a typed message about trouble signing in and a send arrow beside the input."
+  },
+  {
+   "file": "media/apps/01M676X0EHRBVCYSQ1NSA6BWJY/ppqpj7tseqqpv61m7m-lg-f9f6c658.webp",
+   "position": 15,
+   "caption": "New support request conversation showing the user's first sent message bubble with a timestamp."
+  },
+  {
+   "file": "media/apps/01M676X0EHRBVCYSQ1NSA6BWJY/pp2r932t5fvck75tth-lg-c885050f.webp",
+   "position": 16,
+   "caption": "AI assistant replies to a sign-in help request, introducing itself, with a typing indicator below."
+  },
+  {
+   "file": "media/apps/01M676X0EHRBVCYSQ1NSA6BWJY/ppyvrchnbba4v1e1x0-lg-9808b3da.webp",
+   "position": 17,
+   "caption": "AI assistant chat asking the user to clarify their account access problem, with a message field below."
+  },
+  {
+   "file": "media/apps/01M676X0EHRBVCYSQ1NSA6BWJY/ppgssa90vk4ckq7hmx-lg-f7821259.webp",
+   "position": 18,
+   "caption": "AI chat answer on resetting a password with a Forgotten password link card and thumbs feedback icons."
+  },
+  {
+   "file": "media/apps/01M676X0EHRBVCYSQ1NSA6BWJY/ppzt323jys10cvgm8g-lg-b4f102fd.webp",
+   "position": 19,
+   "caption": "AI chat password reset answer with the thumbs-up feedback icon selected under the response."
+  },
+  {
+   "file": "media/apps/01M676X0EHRBVCYSQ1NSA6BWJY/ppx221tahfpc5ch19p-lg-b6194c7b.webp",
+   "position": 20,
+   "caption": "Login form dimmed behind a bottom sheet listing country options with flags and a checkmark on France."
+  }
+ ]
+}

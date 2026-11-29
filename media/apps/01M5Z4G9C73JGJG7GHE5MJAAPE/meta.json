@@ -1,0 +1,115 @@
+{
+ "id": "01M5Z4G9C73JGJG7GHE5MJAAPE",
+ "slug": "withings-health-mate",
+ "name": "Withings Health Mate",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "dashboard",
+  "account setup",
+  "progress"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/withings-health-mate",
+ "screens": [
+  {
+   "file": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp9b2662902ehxw41m-lg-b46701f7.webp",
+   "position": 1,
+   "caption": "Welcome screen showcasing smart health devices with a get started button and page indicator."
+  },
+  {
+   "file": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp72wzcwepj6qz4pq0-lg-6b308a01.webp",
+   "position": 2,
+   "caption": "Feature overview highlighting guided health missions and daily coaching with sample app views."
+  },
+  {
+   "file": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppzjh724etf525rc5b-lg-7e35a07c.webp",
+   "position": 3,
+   "caption": "Information screen highlighting data control and sharing capabilities with a get started button."
+  },
+  {
+   "file": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp4466ta0pt58d78e5-lg-b684b7c0.webp",
+   "position": 4,
+   "caption": "Bottom sheet displaying email input and social sign-in options for Apple and Google."
+  },
+  {
+   "file": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppq6m18b5dk21c8ve8-lg-5da6dac4.webp",
+   "position": 5,
+   "caption": "Email entry field displayed in a bottom sheet with the mobile keyboard active."
+  },
+  {
+   "file": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp99cgd9p9qe9qw95q-lg-6af08f4c.webp",
+   "position": 6,
+   "caption": "Email verification screen with an input field for a temporary identification code."
+  },
+  {
+   "file": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppe7eb9ctcansvh8x2-lg-37511595.webp",
+   "position": 7,
+   "caption": "Identification code entry screen with numeric keypad open and code entered."
+  },
+  {
+   "file": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppy98xr0awae0vt4xj-lg-fb8be225.webp",
+   "position": 8,
+   "caption": "Privacy policy and terms consent screen featuring agreement checkboxes and a shield illustration."
+  },
+  {
+   "file": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp383wjvjf6e074ct0-lg-0283ef52.webp",
+   "position": 9,
+   "caption": "Privacy policy consent screen with a heart shield illustration and an agreement checkbox."
+  },
+  {
+   "file": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppbws8cxq3ka93x12m-lg-11498c6d.webp",
+   "position": 10,
+   "caption": "Terms of use and communication consent checklist with unchecked agreement boxes."
+  },
+  {
+   "file": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp7et5atshs4rm3a96-lg-4c42feb3.webp",
+   "position": 11,
+   "caption": "Consent checklist with terms of use and marketing checkboxes ticked, enabling the Next button."
+  },
+  {
+   "file": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppw0rrgdprxc6k96tx-lg-24df1e95.webp",
+   "position": 12,
+   "caption": "Name entry form during profile setup with empty first and last name text fields."
+  },
+  {
+   "file": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppk9rmznz8wvrcatfv-lg-a1835d34.webp",
+   "position": 13,
+   "caption": "Name entry form during profile setup with first and last name filled in."
+  },
+  {
+   "file": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppm77be8jweqbhwa29-lg-58720b75.webp",
+   "position": 14,
+   "caption": "Profile detail form requesting date of birth, sex, height, and weight."
+  },
+  {
+   "file": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppg0xdp166f4sy8vqw-lg-197acd2a.webp",
+   "position": 15,
+   "caption": "Date of birth selection using a bottom sheet scroll wheel date picker."
+  },
+  {
+   "file": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp3q5wf07gxcwsbcrv-lg-57c79043.webp",
+   "position": 16,
+   "caption": "Profile details form showing a selected date of birth alongside remaining fields."
+  },
+  {
+   "file": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp8b1860n5xmrsqwy8-lg-785681a4.webp",
+   "position": 17,
+   "caption": "Profile setup form with an opened bottom sheet to select assigned sex."
+  },
+  {
+   "file": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppcsa81kzabejtdn49-lg-7514675a.webp",
+   "position": 18,
+   "caption": "Bottom sheet selector with male option selected via radio button."
+  },
+  {
+   "file": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pprtg669pmgnhs4rn7-lg-2bd143d3.webp",
+   "position": 19,
+   "caption": "Personal details form showing date of birth, sex, and blank height and weight inputs."
+  },
+  {
+   "file": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppfwgr648v3zzpwmxc-lg-46216900.webp",
+   "position": 20,
+   "caption": "Completed physical details form showing birth date, sex, height, and weight."
+  }
+ ]
+}

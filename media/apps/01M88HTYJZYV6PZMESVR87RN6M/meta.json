@@ -1,0 +1,115 @@
+{
+ "id": "01M88HTYJZYV6PZMESVR87RN6M",
+ "slug": "youtube-music",
+ "name": "YouTube Music",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "playlists",
+  "audio player",
+  "home"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/youtube-music",
+ "screens": [
+  {
+   "file": "media/apps/01M88HTYJZYV6PZMESVR87RN6M/ppexw772b01m41qv6t-lg-d40640cc.webp",
+   "position": 1,
+   "caption": "Red circular logo centered on a dark background."
+  },
+  {
+   "file": "media/apps/01M88HTYJZYV6PZMESVR87RN6M/ppmt4vmqgtbg31yxv5-lg-4b27f621.webp",
+   "position": 2,
+   "caption": "Progress bar loading indicator centered on a black screen."
+  },
+  {
+   "file": "media/apps/01M88HTYJZYV6PZMESVR87RN6M/pp3ey8dwg675nztwt8-lg-fc0f88ec.webp",
+   "position": 3,
+   "caption": "Welcome screen showcasing album artwork cards with a login prompt."
+  },
+  {
+   "file": "media/apps/01M88HTYJZYV6PZMESVR87RN6M/ppg4hd038yehh2asm8-lg-f0e63b8b.webp",
+   "position": 4,
+   "caption": "List of available user accounts to switch or sign in with."
+  },
+  {
+   "file": "media/apps/01M88HTYJZYV6PZMESVR87RN6M/pp54pwavd6mw49x3md-lg-c3597e39.webp",
+   "position": 5,
+   "caption": "Subscription paywall screen displaying individual plan details."
+  },
+  {
+   "file": "media/apps/01M88HTYJZYV6PZMESVR87RN6M/ppw2ne26hvpgcphzbh-lg-dedca267.webp",
+   "position": 6,
+   "caption": "Home screen showing music recommendations with a tooltip pointing to the search tab."
+  },
+  {
+   "file": "media/apps/01M88HTYJZYV6PZMESVR87RN6M/ppx987cvfny3ptqtjf-lg-35d70738.webp",
+   "position": 7,
+   "caption": "Music home screen with song recommendations, mood filters, and audio player bar."
+  },
+  {
+   "file": "media/apps/01M88HTYJZYV6PZMESVR87RN6M/pp9pzmakd6wzwrbd16-lg-13bb21af.webp",
+   "position": 8,
+   "caption": "Subscription paywall screen promoting Music Premium with pricing details and an upgrade button."
+  },
+  {
+   "file": "media/apps/01M88HTYJZYV6PZMESVR87RN6M/ppmcnds6vsfw7pjgrk-lg-ba7ea47b.webp",
+   "position": 9,
+   "caption": "Feature highlights list outlining benefits of upgrading to a music subscription."
+  },
+  {
+   "file": "media/apps/01M88HTYJZYV6PZMESVR87RN6M/ppgxfbm34gpqsx9g4s-lg-04da38d4.webp",
+   "position": 10,
+   "caption": "Membership plan options displaying Individual and Family subscription tier cards."
+  },
+  {
+   "file": "media/apps/01M88HTYJZYV6PZMESVR87RN6M/pp68savrn74qbyr2qk-lg-04dc68a9.webp",
+   "position": 11,
+   "caption": "Information section showcasing free features available without a subscription."
+  },
+  {
+   "file": "media/apps/01M88HTYJZYV6PZMESVR87RN6M/ppv7mgm62pxf3x9n4r-lg-4b1ad212.webp",
+   "position": 12,
+   "caption": "Feature overview illustrating the listening customization and radio tuning interface."
+  },
+  {
+   "file": "media/apps/01M88HTYJZYV6PZMESVR87RN6M/ppb1ydt74yyphyj0vd-lg-a7b2d025.webp",
+   "position": 13,
+   "caption": "Transition section leading to subscription help and frequently asked questions."
+  },
+  {
+   "file": "media/apps/01M88HTYJZYV6PZMESVR87RN6M/ppbspe23jsk305pwf1-lg-dfb0d53d.webp",
+   "position": 14,
+   "caption": "List of collapsed frequently asked questions regarding subscription plans and cancellation."
+  },
+  {
+   "file": "media/apps/01M88HTYJZYV6PZMESVR87RN6M/pp59m17x2wdxhxfj9y-lg-39114455.webp",
+   "position": 15,
+   "caption": "Frequently asked questions list with an expanded answer explaining background playback."
+  },
+  {
+   "file": "media/apps/01M88HTYJZYV6PZMESVR87RN6M/ppy4h91ds8mtcm7h7v-lg-d407e44f.webp",
+   "position": 16,
+   "caption": "FAQ list with an expanded answer explaining background playback features."
+  },
+  {
+   "file": "media/apps/01M88HTYJZYV6PZMESVR87RN6M/ppmh6642kn5m9gfskr-lg-811f0852.webp",
+   "position": 17,
+   "caption": "Success dialog confirming in-app purchase over the premium membership paywall."
+  },
+  {
+   "file": "media/apps/01M88HTYJZYV6PZMESVR87RN6M/ppafgxk1hhz1vtctxh-lg-3abf15db.webp",
+   "position": 18,
+   "caption": "Welcome screen confirming activated premium membership with a get-started button."
+  },
+  {
+   "file": "media/apps/01M88HTYJZYV6PZMESVR87RN6M/pppb5w8bp3a75fajgh-lg-80c7fd5c.webp",
+   "position": 19,
+   "caption": "Home feed with filter chips, recommended song list, and a watch history prompt."
+  },
+  {
+   "file": "media/apps/01M88HTYJZYV6PZMESVR87RN6M/pp98x0xtmsrh0wznax-lg-d9107fbc.webp",
+   "position": 20,
+   "caption": "Music home feed displaying podcast episode recommendations, category chips, and mood prompts."
+  }
+ ]
+}

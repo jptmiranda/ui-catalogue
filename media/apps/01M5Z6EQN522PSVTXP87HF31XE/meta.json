@@ -1,0 +1,115 @@
+{
+ "id": "01M5Z6EQN522PSVTXP87HF31XE",
+ "slug": "arc-search-iv2j",
+ "name": "Arc Search",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "browser",
+  "article detail",
+  "widgets"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/arc-search-iv2j",
+ "screens": [
+  {
+   "file": "media/apps/01M5Z6EQN522PSVTXP87HF31XE/ppxshr6b2x569czkyn-lg-48c0f5f2.webp",
+   "position": 1,
+   "caption": "App splash screen displaying the colorful Arc logo over a purple gradient background."
+  },
+  {
+   "file": "media/apps/01M5Z6EQN522PSVTXP87HF31XE/ppbj6bhea04m8r2vb3-lg-a4304032.webp",
+   "position": 2,
+   "caption": "Welcome screen highlighting speed with a Next button on a vibrant gradient background."
+  },
+  {
+   "file": "media/apps/01M5Z6EQN522PSVTXP87HF31XE/ppjcwdxqcwh8ybzds3-lg-be1f139e.webp",
+   "position": 3,
+   "caption": "Feature overview listing browser capabilities in translucent cards with a Next button."
+  },
+  {
+   "file": "media/apps/01M5Z6EQN522PSVTXP87HF31XE/ppe80j3xspekft51pb-lg-07c5350e.webp",
+   "position": 4,
+   "caption": "Guided walkthrough introducing Browse for Me functionality with an interactive phone demo."
+  },
+  {
+   "file": "media/apps/01M5Z6EQN522PSVTXP87HF31XE/ppb0wwp542143d0ztm-lg-3adfe52e.webp",
+   "position": 5,
+   "caption": "Tutorial screen demonstrating an AI search summary result with a Next button."
+  },
+  {
+   "file": "media/apps/01M5Z6EQN522PSVTXP87HF31XE/pp6xvk5w6jbtdvwys3-lg-83f179b9.webp",
+   "position": 6,
+   "caption": "Tutorial explaining the pinch-to-summarize gesture on a webpage preview with a Skip button."
+  },
+  {
+   "file": "media/apps/01M5Z6EQN522PSVTXP87HF31XE/pp6d5zkbhdyps0p7vc-lg-0d33657b.webp",
+   "position": 7,
+   "caption": "Loading state during the webpage summary tutorial with a Next button below."
+  },
+  {
+   "file": "media/apps/01M5Z6EQN522PSVTXP87HF31XE/ppwv2k9mf2kpwqxfjy-lg-ef662f60.webp",
+   "position": 8,
+   "caption": "Tutorial step displaying AI bulleted summary points for an article with a Next button."
+  },
+  {
+   "file": "media/apps/01M5Z6EQN522PSVTXP87HF31XE/ppfcyvq8rdeydtcv2c-lg-fde47018.webp",
+   "position": 9,
+   "caption": "App icon selection with a grid of custom app icons and radio buttons."
+  },
+  {
+   "file": "media/apps/01M5Z6EQN522PSVTXP87HF31XE/ppj3ajan5cmagfvyvj-lg-435e3c78.webp",
+   "position": 10,
+   "caption": "Ad blocking feature intro displaying a cluttered article with ads and a disabled toggle switch."
+  },
+  {
+   "file": "media/apps/01M5Z6EQN522PSVTXP87HF31XE/ppfdptkt2g33vehkb0-lg-7778a24f.webp",
+   "position": 11,
+   "caption": "Ad blocking feature preview showing a cleaned-up article with the ad blocker toggle turned on."
+  },
+  {
+   "file": "media/apps/01M5Z6EQN522PSVTXP87HF31XE/ppm7sk630gqhtnd1xv-lg-8417e528.webp",
+   "position": 12,
+   "caption": "Default browser prompt with an app logo, explanatory text, and a Set as Default Browser button."
+  },
+  {
+   "file": "media/apps/01M5Z6EQN522PSVTXP87HF31XE/ppve855dmdk81yek64-lg-39d6b3c3.webp",
+   "position": 13,
+   "caption": "Search interface with an instructional arrow pointing to the Browse for Me button and a keyboard."
+  },
+  {
+   "file": "media/apps/01M5Z6EQN522PSVTXP87HF31XE/ppbtc11rymqj5dcsmd-lg-3aa0f177.webp",
+   "position": 14,
+   "caption": "Search interface with query suggestions, Browse for Me action buttons, and keyboard open."
+  },
+  {
+   "file": "media/apps/01M5Z6EQN522PSVTXP87HF31XE/ppz7vxvr7869k27ac6-lg-54545822.webp",
+   "position": 15,
+   "caption": "Gradient transition screen displaying the search query while generating browse results."
+  },
+  {
+   "file": "media/apps/01M5Z6EQN522PSVTXP87HF31XE/ppqd67r1gnex44zqwz-lg-0c3886f4.webp",
+   "position": 16,
+   "caption": "AI synthesis loading screen displaying a list of web pages currently being read for the query."
+  },
+  {
+   "file": "media/apps/01M5Z6EQN522PSVTXP87HF31XE/ppkp8xncsedqs7rrpx-lg-d5f3092f.webp",
+   "position": 17,
+   "caption": "Synthesized AI browse page featuring movie images, source links carousel, and recommendations."
+  },
+  {
+   "file": "media/apps/01M5Z6EQN522PSVTXP87HF31XE/ppgs5bryc7x21y5jpz-lg-ad7d8591.webp",
+   "position": 18,
+   "caption": "AI search results screen detailing a ranked list of upcoming movies with descriptions and ratings."
+  },
+  {
+   "file": "media/apps/01M5Z6EQN522PSVTXP87HF31XE/ppg08qbb8v5y81n52s-lg-0539e93c.webp",
+   "position": 19,
+   "caption": "Scrolled search summary view highlighting notable actor performances and film summaries."
+  },
+  {
+   "file": "media/apps/01M5Z6EQN522PSVTXP87HF31XE/ppjqydpqancmd0k9mw-lg-3294cbad.webp",
+   "position": 20,
+   "caption": "Search input sheet open over a webpage with an active keyboard and voice search button."
+  }
+ ]
+}

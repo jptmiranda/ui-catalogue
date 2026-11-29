@@ -1,0 +1,115 @@
+{
+ "id": "01M5Z5J3CQN321QYJD7P0RFFG1",
+ "slug": "strava",
+ "name": "Strava",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "map",
+  "progress",
+  "charts"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/strava",
+ "screens": [
+  {
+   "file": "media/apps/01M5Z5J3CQN321QYJD7P0RFFG1/pp6x7wd6mj5k15r2fk-lg-fc69f084.webp",
+   "position": 1,
+   "caption": "App splash screen with a white brand logo centered on a solid orange background."
+  },
+  {
+   "file": "media/apps/01M5Z5J3CQN321QYJD7P0RFFG1/pp6zyz4g1yeeq3cbpz-lg-2645c155.webp",
+   "position": 2,
+   "caption": "Welcome carousel displaying activity tracking features with join and log in buttons."
+  },
+  {
+   "file": "media/apps/01M5Z5J3CQN321QYJD7P0RFFG1/ppbgm6jamyvrgjr87q-lg-2e0e651c.webp",
+   "position": 3,
+   "caption": "Account registration screen featuring social sign-in options and an empty email input field."
+  },
+  {
+   "file": "media/apps/01M5Z5J3CQN321QYJD7P0RFFG1/ppt20je6awm6qmbev5-lg-6a42b5bc.webp",
+   "position": 4,
+   "caption": "Account creation form with an entered email address and an enabled sign up button."
+  },
+  {
+   "file": "media/apps/01M5Z5J3CQN321QYJD7P0RFFG1/ppsnyz1nsn6ymf5ztg-lg-840692b2.webp",
+   "position": 5,
+   "caption": "Sign-up form showing a loading spinner animation inside the primary action button."
+  },
+  {
+   "file": "media/apps/01M5Z5J3CQN321QYJD7P0RFFG1/pp8tm2477ehy015g7r-lg-290297cf.webp",
+   "position": 6,
+   "caption": "Verification screen prompting for a six-digit code with an on-screen numeric keypad."
+  },
+  {
+   "file": "media/apps/01M5Z5J3CQN321QYJD7P0RFFG1/pppyqjt84arv4b9nbc-lg-8b2fcb69.webp",
+   "position": 7,
+   "caption": "Verification code screen with all six digits entered and a resend option."
+  },
+  {
+   "file": "media/apps/01M5Z5J3CQN321QYJD7P0RFFG1/ppr0p1egvmr3xjhhx5-lg-a6e23314.webp",
+   "position": 8,
+   "caption": "Profile setup step requesting first and last name with an active software keyboard."
+  },
+  {
+   "file": "media/apps/01M5Z5J3CQN321QYJD7P0RFFG1/ppd09favnsakka9721-lg-cdbec384.webp",
+   "position": 9,
+   "caption": "Name entry step with first name and last name text fields and an on-screen keyboard."
+  },
+  {
+   "file": "media/apps/01M5Z5J3CQN321QYJD7P0RFFG1/ppb06h9rxqvt5k2n35-lg-5b3de918.webp",
+   "position": 10,
+   "caption": "Birthday selection step displaying an empty input field and an inactive continue button."
+  },
+  {
+   "file": "media/apps/01M5Z5J3CQN321QYJD7P0RFFG1/ppcv9kx6mdqg6nnjk3-lg-49ea0501.webp",
+   "position": 11,
+   "caption": "Date of birth picker dialog overlay with scrollable date wheels over the birthday screen."
+  },
+  {
+   "file": "media/apps/01M5Z5J3CQN321QYJD7P0RFFG1/ppzmbwsa09thcrdabf-lg-f097de3e.webp",
+   "position": 12,
+   "caption": "Date of birth picker dialog with 18 February 1995 selected on the wheel picker."
+  },
+  {
+   "file": "media/apps/01M5Z5J3CQN321QYJD7P0RFFG1/ppqx2bh2r9yw83rag1-lg-1df2db7c.webp",
+   "position": 13,
+   "caption": "Birthday entry screen showing the filled date of birth and an active continue button."
+  },
+  {
+   "file": "media/apps/01M5Z5J3CQN321QYJD7P0RFFG1/pphw35arzbzesnqacb-lg-abaf7452.webp",
+   "position": 14,
+   "caption": "Gender selection step with options for man, woman, non-binary, and prefer not to say."
+  },
+  {
+   "file": "media/apps/01M5Z5J3CQN321QYJD7P0RFFG1/ppvetnve6szmq648cn-lg-a117e3ed.webp",
+   "position": 15,
+   "caption": "Gender selection step with woman selected as an option and an active continue button."
+  },
+  {
+   "file": "media/apps/01M5Z5J3CQN321QYJD7P0RFFG1/ppasyryfh3z7gvaddy-lg-246bf965.webp",
+   "position": 16,
+   "caption": "Activity types screen displaying a two-column grid of sports with icons and labels."
+  },
+  {
+   "file": "media/apps/01M5Z5J3CQN321QYJD7P0RFFG1/ppsjbbhej6jg1e8w6p-lg-b15767a0.webp",
+   "position": 17,
+   "caption": "Activity selection grid with sport options like run, ride, walk, and hike with icons and a continue button."
+  },
+  {
+   "file": "media/apps/01M5Z5J3CQN321QYJD7P0RFFG1/ppy3v96v6q2g9fh9a2-lg-93156b1e.webp",
+   "position": 18,
+   "caption": "Community welcome screen featuring three athletes on a coastal cliff with motivational text and a button."
+  },
+  {
+   "file": "media/apps/01M5Z5J3CQN321QYJD7P0RFFG1/ppes71t5ynzakxrwnc-lg-f1878c5e.webp",
+   "position": 19,
+   "caption": "Fitness goal selection questionnaire with multiple options and a continue button."
+  },
+  {
+   "file": "media/apps/01M5Z5J3CQN321QYJD7P0RFFG1/ppz4c5mfb4sxt9hy0j-lg-01949dff.webp",
+   "position": 20,
+   "caption": "Goal selection screen with multiple fitness options selected and expanded."
+  }
+ ]
+}

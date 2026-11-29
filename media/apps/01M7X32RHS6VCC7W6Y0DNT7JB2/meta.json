@@ -1,0 +1,115 @@
+{
+ "id": "01M7X32RHS6VCC7W6Y0DNT7JB2",
+ "slug": "nike-web",
+ "name": "Nike",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "product detail",
+  "checkout",
+  "signup"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/nike-web",
+ "screens": [
+  {
+   "file": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppnzvthpgrpq9gq562-lg-57bcc180.webp",
+   "position": 1,
+   "caption": "Store homepage highlighting featured back-to-basics clothing with navigation links and promotional banners."
+  },
+  {
+   "file": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppfkkscymq0v7m1jjh-lg-f1d38af3.webp",
+   "position": 2,
+   "caption": "Membership introduction page highlighting free shipping, community benefits, and a call-to-action button."
+  },
+  {
+   "file": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppn1crbbkta45kd635-lg-8533e35b.webp",
+   "position": 3,
+   "caption": "Email address input field with country indicator and agreement terms to sign in or create an account."
+  },
+  {
+   "file": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp6fd1d3fxfkqe1hr8-lg-79f486db.webp",
+   "position": 4,
+   "caption": "Email entry field highlighted in red displaying an invalid email address error message."
+  },
+  {
+   "file": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pphr1224bctxj4akwp-lg-6ea6265c.webp",
+   "position": 5,
+   "caption": "Email input form filled with a valid user email address above a black continue button."
+  },
+  {
+   "file": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppv3ewrnmq3k81zs11-lg-34421566.webp",
+   "position": 6,
+   "caption": "Filled email input screen displaying an active loading spinner inside the primary button."
+  },
+  {
+   "file": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppsk7mb3qyzn8teqba-lg-f1096849.webp",
+   "position": 7,
+   "caption": "Account registration form for entering a verification code, name, password, preferences, and birth date."
+  },
+  {
+   "file": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppq2zypyy6tr2da9pv-lg-9bbb4fd6.webp",
+   "position": 8,
+   "caption": "Filled account registration form with code, full name, hidden password, and met password requirements."
+  },
+  {
+   "file": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp50pamtxnw8e3srqm-lg-25b4cc46.webp",
+   "position": 9,
+   "caption": "Membership registration form with verification code, name, password, preferences, and date of birth."
+  },
+  {
+   "file": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp7rveavhw96kcetjh-lg-2fd43916.webp",
+   "position": 10,
+   "caption": "Date of birth field with an open calendar date picker overlay."
+  },
+  {
+   "file": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppeaz0bwg7zz2hzdya-lg-f15fd116.webp",
+   "position": 11,
+   "caption": "Date picker modal showing year and month selection grid."
+  },
+  {
+   "file": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppd9t421086cjegbxa-lg-5eb3a3ff.webp",
+   "position": 12,
+   "caption": "Date picker overlay showing scrollable list of birth years."
+  },
+  {
+   "file": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pphewmh5h2s16gqn3y-lg-316bd502.webp",
+   "position": 13,
+   "caption": "Date picker showing month selector with the year 1995 chosen."
+  },
+  {
+   "file": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp5y8qbrz8grd3dws3-lg-fa634050.webp",
+   "position": 14,
+   "caption": "Date picker displaying February 1995 calendar with days grid."
+  },
+  {
+   "file": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp8jf28mg7s5h492x3-lg-4fad7f09.webp",
+   "position": 15,
+   "caption": "Account creation form populated with personal info, password, and completed date of birth."
+  },
+  {
+   "file": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp0bnvt9k4sxtpgwcb-lg-17c3aa6a.webp",
+   "position": 16,
+   "caption": "Completed member registration form ready for submission."
+  },
+  {
+   "file": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppwc8sas2y2j99cz37-lg-521105c2.webp",
+   "position": 17,
+   "caption": "Account creation form with verification code, name, password, shopping preference, and date of birth."
+  },
+  {
+   "file": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppy8b01f96awcmjzqk-lg-79b5eeea.webp",
+   "position": 18,
+   "caption": "Store homepage showcasing back to school collection banners and featured footwear."
+  },
+  {
+   "file": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppcg5dkepe6jhtdbrq-lg-fa617399.webp",
+   "position": 19,
+   "caption": "Featured footwear cards showcasing trail running and road running shoes with shop buttons."
+  },
+  {
+   "file": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppppayacat0dpdfqvk-lg-7b1b2ee0.webp",
+   "position": 20,
+   "caption": "Product carousel of popular Nike Air Force 1 shoes with navigation arrows and prices."
+  }
+ ]
+}

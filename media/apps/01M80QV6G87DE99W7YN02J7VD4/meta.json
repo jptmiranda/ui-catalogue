@@ -1,0 +1,115 @@
+{
+ "id": "01M80QV6G87DE99W7YN02J7VD4",
+ "slug": "grok-web",
+ "name": "Grok",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "chat bot",
+  "dashboard",
+  "billing"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/grok-web",
+ "screens": [
+  {
+   "file": "media/apps/01M80QV6G87DE99W7YN02J7VD4/ppmmgjqmxjrj512zg2-lg-5d7722ec.webp",
+   "position": 1,
+   "caption": "Centered AI prompt input field with action buttons in the top navigation bar."
+  },
+  {
+   "file": "media/apps/01M80QV6G87DE99W7YN02J7VD4/ppb3g2kkr125w53gxm-lg-568718a0.webp",
+   "position": 2,
+   "caption": "Sign-up options layout with social login buttons and a branded right panel."
+  },
+  {
+   "file": "media/apps/01M80QV6G87DE99W7YN02J7VD4/ppx104maan661bwb01-lg-c54dc0e2.webp",
+   "position": 3,
+   "caption": "Email input form for creating an account with action buttons."
+  },
+  {
+   "file": "media/apps/01M80QV6G87DE99W7YN02J7VD4/ppxfhnb8gqxf0h890e-lg-bc30b3c8.webp",
+   "position": 4,
+   "caption": "Completed email input field ready for account registration submission."
+  },
+  {
+   "file": "media/apps/01M80QV6G87DE99W7YN02J7VD4/ppg7jg7xtc3485dk60-lg-9eefade8.webp",
+   "position": 5,
+   "caption": "Six-box verification code input fields for email verification."
+  },
+  {
+   "file": "media/apps/01M80QV6G87DE99W7YN02J7VD4/pp6eerbyxwdmxhkadq-lg-88c26b2d.webp",
+   "position": 6,
+   "caption": "Partially entered verification code in individual character input boxes."
+  },
+  {
+   "file": "media/apps/01M80QV6G87DE99W7YN02J7VD4/pp11wth3kp2ht13m0j-lg-ba76e011.webp",
+   "position": 7,
+   "caption": "Verification code input screen displaying a loading spinner on the submit button."
+  },
+  {
+   "file": "media/apps/01M80QV6G87DE99W7YN02J7VD4/ppbbaa8jh6nh0zazbd-lg-a63ad806.webp",
+   "position": 8,
+   "caption": "Account completion form with name inputs, password field, and captcha verification."
+  },
+  {
+   "file": "media/apps/01M80QV6G87DE99W7YN02J7VD4/ppv54dv13fdwek4q9c-lg-a92cfde6.webp",
+   "position": 9,
+   "caption": "Sign-up form with input fields for name, password, and a completed verification captcha."
+  },
+  {
+   "file": "media/apps/01M80QV6G87DE99W7YN02J7VD4/pp7fmdkt030jj2n17a-lg-a25d0154.webp",
+   "position": 10,
+   "caption": "Sign-up form displaying a toast alert warning that the entered password is too weak."
+  },
+  {
+   "file": "media/apps/01M80QV6G87DE99W7YN02J7VD4/ppcnew8fs94rf2rtbd-lg-da8ecfb7.webp",
+   "position": 11,
+   "caption": "Sign-up form displaying an inline error message indicating a password is required."
+  },
+  {
+   "file": "media/apps/01M80QV6G87DE99W7YN02J7VD4/pptk9g1a4kg42gaf4q-lg-a0852228.webp",
+   "position": 12,
+   "caption": "Completed account sign-up form with valid details and bot verification checked."
+  },
+  {
+   "file": "media/apps/01M80QV6G87DE99W7YN02J7VD4/ppahsbbrwkag05d6dp-lg-2c139afa.webp",
+   "position": 13,
+   "caption": "Centered redirection message with an animated loading spinner."
+  },
+  {
+   "file": "media/apps/01M80QV6G87DE99W7YN02J7VD4/ppde9e8cjcbj0gtsx0-lg-d8d57664.webp",
+   "position": 14,
+   "caption": "AI assistant home screen with a sidebar menu, central prompt input bar, and upgrade prompt."
+  },
+  {
+   "file": "media/apps/01M80QV6G87DE99W7YN02J7VD4/pps5xpy2s6mkn789sb-lg-46f78153.webp",
+   "position": 15,
+   "caption": "Home AI chat view with a central prompt input bar and a banner to connect an account."
+  },
+  {
+   "file": "media/apps/01M80QV6G87DE99W7YN02J7VD4/ppjvtqev9kj6mre17q-lg-a4231547.webp",
+   "position": 16,
+   "caption": "AI chat prompt bar with an open attachment dropdown menu displaying file upload options."
+  },
+  {
+   "file": "media/apps/01M80QV6G87DE99W7YN02J7VD4/pp171vz7f1101mp2j9-lg-7647a554.webp",
+   "position": 17,
+   "caption": "AI chat input area showing an image upload in progress and an edit image option."
+  },
+  {
+   "file": "media/apps/01M80QV6G87DE99W7YN02J7VD4/ppf02w5sjyt0541yyb-lg-bd8c62e8.webp",
+   "position": 18,
+   "caption": "Chat prompt field with an attached image thumbnail and an active send button."
+  },
+  {
+   "file": "media/apps/01M80QV6G87DE99W7YN02J7VD4/pppb0gc5c5cxvm0c9z-lg-cc283f48.webp",
+   "position": 19,
+   "caption": "AI prompt input containing an attached image and entered text requesting logo feedback."
+  },
+  {
+   "file": "media/apps/01M80QV6G87DE99W7YN02J7VD4/ppjs1e87qqh8k2k90q-lg-4b31da24.webp",
+   "position": 20,
+   "caption": "Chat interface with an open model selection dropdown menu showing Auto, Fast, and Expert modes."
+  }
+ ]
+}

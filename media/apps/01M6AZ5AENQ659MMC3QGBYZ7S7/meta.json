@@ -1,0 +1,115 @@
+{
+ "id": "01M6AZ5AENQ659MMC3QGBYZ7S7",
+ "slug": "plain-web",
+ "name": "Plain",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "dashboard",
+  "chat detail",
+  "canvas"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/plain-web",
+ "screens": [
+  {
+   "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp406hr88nj8c665bn-lg-c759d931.webp",
+   "position": 1,
+   "caption": "Marketing homepage hero with a large green headline, demo and trial buttons, and a product preview below."
+  },
+  {
+   "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppt58p77wsp8fqaskr-lg-d88dbb0d.webp",
+   "position": 2,
+   "caption": "Split-layout free trial signup form asking for a work email and referral source beside a benefits list."
+  },
+  {
+   "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp6gxp4ft3vk5qqxwm-lg-ade62bcb.webp",
+   "position": 3,
+   "caption": "Free trial signup form filled with a blurred email and \"social media\" as the referral source."
+  },
+  {
+   "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pprhngnqecqhsgp8pp-lg-1bd929e7.webp",
+   "position": 4,
+   "caption": "Centered sign up card with a Continue with Google button and a sign in link."
+  },
+  {
+   "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppjxq4p2hh2phf7myf-lg-dd48ee78.webp",
+   "position": 5,
+   "caption": "Empty state saying there are no active workspaces, with a button to create a new workspace."
+  },
+  {
+   "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pph9j7qamrt0j1hw0q-lg-f4ef8879.webp",
+   "position": 6,
+   "caption": "Workspace naming form with empty public name and internal name fields and a save and continue button."
+  },
+  {
+   "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppc3afadqk7g50h64h-lg-53dca02d.webp",
+   "position": 7,
+   "caption": "Workspace naming form filled in with a blurred public name and \"Product Design\" as the internal name."
+  },
+  {
+   "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppp50nt683j0m73404-lg-61f804a1.webp",
+   "position": 8,
+   "caption": "Empty support inbox with a getting started checklist of setup cards and a feature announcement popover."
+  },
+  {
+   "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppe8xdv1xzr2e7335m-lg-2307cd40.webp",
+   "position": 9,
+   "caption": "Support inbox with an empty thread list and a getting-started card to connect a channel, add integrations or read docs."
+  },
+  {
+   "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppw36r71dm25199zy8-lg-ddbb8643.webp",
+   "position": 10,
+   "caption": "Slack authorization page asking to allow access, with a workspace selector and a list of app permissions."
+  },
+  {
+   "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp3hyv1mg84pqjv2tx-lg-9ffb273c.webp",
+   "position": 11,
+   "caption": "Support inbox showing an empty thread list with an inbox zero message."
+  },
+  {
+   "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppn4zsfjyzz5grwdz4-lg-e54f9ba4.webp",
+   "position": 12,
+   "caption": "Empty personal thread queue with an inbox icon, explanation text and a set up your queue button."
+  },
+  {
+   "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pptbnqcym9k8c8pa7n-lg-fc4500e2.webp",
+   "position": 13,
+   "caption": "Task list with My tasks, All tasks and Done tabs, two tracking tasks with checkboxes and assignees."
+  },
+  {
+   "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp39esszgxr945a86y-lg-fa0d464f.webp",
+   "position": 14,
+   "caption": "Unassigned support threads listed by customer with subject, preview message and time received."
+  },
+  {
+   "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp7112az5rh86zvjdp-lg-a6b9dc7d.webp",
+   "position": 15,
+   "caption": "Empty saved views page with a no saved views message and Create view buttons."
+  },
+  {
+   "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp1fzzj9fj55a36wgq-lg-3fd71b8c.webp",
+   "position": 16,
+   "caption": "Empty companies table with ARR and account owner columns, a search field and a Create company button."
+  },
+  {
+   "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppw95h96z9xt0ta9h7-lg-805ef605.webp",
+   "position": 17,
+   "caption": "Support threads grouped under no labels, with priority, time received and a manage labels option."
+  },
+  {
+   "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppmsq1qzqfvbhy92wn-lg-235e6bfd.webp",
+   "position": 18,
+   "caption": "Support inbox listing four customer threads under a Todo filter, with a sidebar of views and channels."
+  },
+  {
+   "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppsenhcwb1xv4p8438-lg-57c09442.webp",
+   "position": 19,
+   "caption": "Support inbox with the All threads menu expanded into status filters like First response and Waiting."
+  },
+  {
+   "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppbwhqt76yn069mkfq-lg-9f030745.webp",
+   "position": 20,
+   "caption": "Three-column support ticket view with thread list, customer email, AI summary and ticket details panel."
+  }
+ ]
+}

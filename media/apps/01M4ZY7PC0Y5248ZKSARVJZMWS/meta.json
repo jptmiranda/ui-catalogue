@@ -1,0 +1,115 @@
+{
+ "id": "01M4ZY7PC0Y5248ZKSARVJZMWS",
+ "slug": "instacart",
+ "name": "Instacart",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "order detail",
+  "checkout",
+  "product detail"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/instacart",
+ "screens": [
+  {
+   "file": "media/apps/01M4ZY7PC0Y5248ZKSARVJZMWS/pp1eeq9eerm4r6ec1a-lg-360d1bd1.webp",
+   "position": 1,
+   "caption": "Splash screen with app logo over green peas in pods."
+  },
+  {
+   "file": "media/apps/01M4ZY7PC0Y5248ZKSARVJZMWS/ppkwsbpxvjxxqh47p7-lg-2156c5a1.webp",
+   "position": 2,
+   "caption": "Welcome screen promoting free delivery with store partner logos and sign up buttons."
+  },
+  {
+   "file": "media/apps/01M4ZY7PC0Y5248ZKSARVJZMWS/pp00k00bhab75cvz04-lg-56920e8e.webp",
+   "position": 3,
+   "caption": "Sign up screen with email input, social login buttons, and a skip option."
+  },
+  {
+   "file": "media/apps/01M4ZY7PC0Y5248ZKSARVJZMWS/pp3hjhzns7vcrgg4st-lg-819eb65d.webp",
+   "position": 4,
+   "caption": "Sign up screen with email text field active and email domain suggestion chips."
+  },
+  {
+   "file": "media/apps/01M4ZY7PC0Y5248ZKSARVJZMWS/pppm15kbdjd2b036z8-lg-fcc210de.webp",
+   "position": 5,
+   "caption": "Sign up screen with completed email address entered in the text field."
+  },
+  {
+   "file": "media/apps/01M4ZY7PC0Y5248ZKSARVJZMWS/ppyspst4fbafjtpaq1-lg-b4a3556e.webp",
+   "position": 6,
+   "caption": "Sign up screen displaying a loading indicator inside the continue button."
+  },
+  {
+   "file": "media/apps/01M4ZY7PC0Y5248ZKSARVJZMWS/ppy5rgm0zfzq4dxd7v-lg-d5653ff5.webp",
+   "position": 7,
+   "caption": "Verification code entry screen with an empty 6-digit input and numeric keypad."
+  },
+  {
+   "file": "media/apps/01M4ZY7PC0Y5248ZKSARVJZMWS/ppx5t91a5wtj2sr2qa-lg-80710161.webp",
+   "position": 8,
+   "caption": "Verification code entry screen with partial digits entered via the numeric keypad."
+  },
+  {
+   "file": "media/apps/01M4ZY7PC0Y5248ZKSARVJZMWS/ppgja833axpab3scaf-lg-3463978d.webp",
+   "position": 9,
+   "caption": "Six-digit verification code input screen with a loading indicator."
+  },
+  {
+   "file": "media/apps/01M4ZY7PC0Y5248ZKSARVJZMWS/ppb17wb98p9j5f6j5e-lg-54d5ffe1.webp",
+   "position": 10,
+   "caption": "Verification code entry showing an error message for mismatched code."
+  },
+  {
+   "file": "media/apps/01M4ZY7PC0Y5248ZKSARVJZMWS/ppf1vk59xhgkah3e63-lg-c99d1cc6.webp",
+   "position": 11,
+   "caption": "Store availability search screen with active search field and on-screen keyboard."
+  },
+  {
+   "file": "media/apps/01M4ZY7PC0Y5248ZKSARVJZMWS/ppa3eb0x8ttv7eh2my-lg-a174cdac.webp",
+   "position": 12,
+   "caption": "Address autocomplete search results displaying matched locations."
+  },
+  {
+   "file": "media/apps/01M4ZY7PC0Y5248ZKSARVJZMWS/ppfe51t8qywm9nyjfw-lg-174d1650.webp",
+   "position": 13,
+   "caption": "Loading skeleton view for store selection list and categories."
+  },
+  {
+   "file": "media/apps/01M4ZY7PC0Y5248ZKSARVJZMWS/pp3v5y1em3yn8g8f7n-lg-607aa98c.webp",
+   "position": 14,
+   "caption": "Store picker showing featured retailer tiles and nearby store list."
+  },
+  {
+   "file": "media/apps/01M4ZY7PC0Y5248ZKSARVJZMWS/ppgn8ygvfjtz73zkrk-lg-0696cf2b.webp",
+   "position": 15,
+   "caption": "Store page with a bottom sheet modal requesting notification permissions."
+  },
+  {
+   "file": "media/apps/01M4ZY7PC0Y5248ZKSARVJZMWS/ppgwr7h1jqgjba85d8-lg-a6fe6240.webp",
+   "position": 16,
+   "caption": "Storefront home feed displaying department icons and best-selling products."
+  },
+  {
+   "file": "media/apps/01M4ZY7PC0Y5248ZKSARVJZMWS/ppf8emjp112jybaex4-lg-d97b9b5f.webp",
+   "position": 17,
+   "caption": "Store browsing home screen with delivery address, search bar, store tiles, and promotional bottom overlay."
+  },
+  {
+   "file": "media/apps/01M4ZY7PC0Y5248ZKSARVJZMWS/ppr15phhhjshdrgpdq-lg-d1301153.webp",
+   "position": 18,
+   "caption": "Home screen featuring a search bar, category shortcuts, store tiles, and promotional discount banner."
+  },
+  {
+   "file": "media/apps/01M4ZY7PC0Y5248ZKSARVJZMWS/pp8n098ycyvj8a3png-lg-3b258b6d.webp",
+   "position": 19,
+   "caption": "Store availability search with a bottom sheet picker to select the country."
+  },
+  {
+   "file": "media/apps/01M4ZY7PC0Y5248ZKSARVJZMWS/ppkrn9jm3pep199jzc-lg-68bb7c1e.webp",
+   "position": 20,
+   "caption": "Address search screen showing the selected country flag and option to use current location."
+  }
+ ]
+}

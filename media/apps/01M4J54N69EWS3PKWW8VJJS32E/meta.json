@@ -1,0 +1,115 @@
+{
+ "id": "01M4J54N69EWS3PKWW8VJJS32E",
+ "slug": "fey-3c6v",
+ "name": "Fey",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "dashboard",
+  "charts",
+  "command palette"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/fey-3c6v",
+ "screens": [
+  {
+   "file": "media/apps/01M4J54N69EWS3PKWW8VJJS32E/ppxc8h49z44qb6xb3h-lg-4626db20.webp",
+   "position": 1,
+   "caption": "Dark landing page with a bold investing headline, a laptop mockup of the dashboard and a trial button."
+  },
+  {
+   "file": "media/apps/01M4J54N69EWS3PKWW8VJJS32E/pp5scdkr129c1hx5j7-lg-125a1f4e.webp",
+   "position": 2,
+   "caption": "3D VIP access pass hanging on a lanyard against a dark background, with a close button."
+  },
+  {
+   "file": "media/apps/01M4J54N69EWS3PKWW8VJJS32E/ppzarkp9gng9kfadgn-lg-0ce6fa1c.webp",
+   "position": 3,
+   "caption": "Welcome sign-up form with an email field, an arrow submit button and a Google sign-up option."
+  },
+  {
+   "file": "media/apps/01M4J54N69EWS3PKWW8VJJS32E/ppy5qf75awx0x39keg-lg-0f438cd0.webp",
+   "position": 4,
+   "caption": "Sign-up form with a filled, blurred email field and a highlighted arrow button ready to submit."
+  },
+  {
+   "file": "media/apps/01M4J54N69EWS3PKWW8VJJS32E/ppm931gsf3nfzpnw5c-lg-fbdee7d9.webp",
+   "position": 5,
+   "caption": "Sign-up form showing a spinner in the email field while the entered email is submitted."
+  },
+  {
+   "file": "media/apps/01M4J54N69EWS3PKWW8VJJS32E/pp80yzrvx1p8jqgdnh-lg-57cc82de.webp",
+   "position": 6,
+   "caption": "Check your inbox message saying a secure login link was sent, with a green check and back link."
+  },
+  {
+   "file": "media/apps/01M4J54N69EWS3PKWW8VJJS32E/pphx44eh1ngvtybzny-lg-18d23d9a.webp",
+   "position": 7,
+   "caption": "Splash with a white brand logo centred on a plain dark background."
+  },
+  {
+   "file": "media/apps/01M4J54N69EWS3PKWW8VJJS32E/ppacta264en8v13hwn-lg-79882f0a.webp",
+   "position": 8,
+   "caption": "Welcome page with a sideways row of user testimonial cards and a set-up-your-account button."
+  },
+  {
+   "file": "media/apps/01M4J54N69EWS3PKWW8VJJS32E/pp2h5qrs8c1nn82jn7-lg-b1a1bb97.webp",
+   "position": 9,
+   "caption": "Dark intro to the command shortcut with a gradient headline and a keyboard showing Command and K highlighted."
+  },
+  {
+   "file": "media/apps/01M4J54N69EWS3PKWW8VJJS32E/ppbcf09b9yvrch4aks-lg-e7aad5bd.webp",
+   "position": 10,
+   "caption": "Command palette open over a dimmed keyboard tutorial, with a Continue with Fey option and a command search field."
+  },
+  {
+   "file": "media/apps/01M4J54N69EWS3PKWW8VJJS32E/ppjmykwrrxezsbv0n7-lg-59b5de8b.webp",
+   "position": 11,
+   "caption": "Shortcut tutorial showing a stock list beside a command menu with single-letter shortcut keys highlighted."
+  },
+  {
+   "file": "media/apps/01M4J54N69EWS3PKWW8VJJS32E/ppbt6sbh5vcxzk7st3-lg-82a60622.webp",
+   "position": 12,
+   "caption": "Stock search palette over a dimmed tutorial listing popular tickers with exchange labels and a search field."
+  },
+  {
+   "file": "media/apps/01M4J54N69EWS3PKWW8VJJS32E/pprt40kx6p74zkdjy3-lg-e44f85b7.webp",
+   "position": 13,
+   "caption": "Tutorial on mouse use with a floating icon dock, a search tooltip and a toast confirming NVDA was added."
+  },
+  {
+   "file": "media/apps/01M4J54N69EWS3PKWW8VJJS32E/pp35121t6585p1d00y-lg-569ec5bd.webp",
+   "position": 14,
+   "caption": "Final tutorial step saying you're ready, with a go-home shortcut hint of G then H."
+  },
+  {
+   "file": "media/apps/01M4J54N69EWS3PKWW8VJJS32E/ppn4t7pf9gv893nfrf-lg-bc355a95.webp",
+   "position": 15,
+   "caption": "Market dashboard with an S&P 500 chart, sector performance list and a feed of daily stock news cards."
+  },
+  {
+   "file": "media/apps/01M4J54N69EWS3PKWW8VJJS32E/pptynpg2mnx5kq3kvw-lg-7c62d26f.webp",
+   "position": 16,
+   "caption": "Plan picker with monthly and yearly price cards, a save badge and a disabled continue button."
+  },
+  {
+   "file": "media/apps/01M4J54N69EWS3PKWW8VJJS32E/pp5sv56wr2prdq7qk1-lg-643d3294.webp",
+   "position": 17,
+   "caption": "Plan picker with the monthly card selected and an active button to continue the trial setup."
+  },
+  {
+   "file": "media/apps/01M4J54N69EWS3PKWW8VJJS32E/ppweecbhq7gz90dvzf-lg-00518d52.webp",
+   "position": 18,
+   "caption": "Empty payment form for a free trial with credit card and Apple Pay options and card fields."
+  },
+  {
+   "file": "media/apps/01M4J54N69EWS3PKWW8VJJS32E/pp9cxa777kqe39gzq0-lg-aa7056f0.webp",
+   "position": 19,
+   "caption": "Filled credit card form with name, number, expiry and CVC, plus a start free trial button."
+  },
+  {
+   "file": "media/apps/01M4J54N69EWS3PKWW8VJJS32E/pptpg36b8wjprtcfqb-lg-ce726282.webp",
+   "position": 20,
+   "caption": "Market dashboard with an S&P 500 chart, sector performance list, daily recap and stock news feed."
+  }
+ ]
+}

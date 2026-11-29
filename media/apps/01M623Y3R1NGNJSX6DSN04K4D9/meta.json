@@ -1,0 +1,115 @@
+{
+ "id": "01M623Y3R1NGNJSX6DSN04K4D9",
+ "slug": "bolt",
+ "name": "Bolt",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "map",
+  "order detail",
+  "login"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/bolt",
+ "screens": [
+  {
+   "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppkdar1v2gj0mem8wp-lg-feec2c98.webp",
+   "position": 1,
+   "caption": "Green splash with a centered white wordmark logo."
+  },
+  {
+   "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppv3tnt7az25axwc2b-lg-e9a76899.webp",
+   "position": 2,
+   "caption": "Phone number entry with country code picker and Apple, Google and Passkey sign-in buttons."
+  },
+  {
+   "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppa4h1rsx2n9b4mssm-lg-95d79db5.webp",
+   "position": 3,
+   "caption": "Empty phone number field with country code picker, Continue button and number pad."
+  },
+  {
+   "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppqz7eesy33nzhre41-lg-47019779.webp",
+   "position": 4,
+   "caption": "Phone number field filled in with a clear button, Continue button and number pad."
+  },
+  {
+   "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppsqnr83mm8wey6xyq-lg-69b7641a.webp",
+   "position": 5,
+   "caption": "SMS code entry with four empty boxes, resend countdown and number pad."
+  },
+  {
+   "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppsrcbh0kkk2sd16tv-lg-61a395d6.webp",
+   "position": 6,
+   "caption": "SMS code entry with three digits filled, resend countdown and number pad."
+  },
+  {
+   "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pp6crr66bs0h2sbqqm-lg-afeaffbf.webp",
+   "position": 7,
+   "caption": "Map with current location and a sheet offering Rides, a Where to search and a safety tip banner."
+  },
+  {
+   "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pppe0n2bchfjyde5e8-lg-b8d6c405.webp",
+   "position": 8,
+   "caption": "Home with a Rides card, Where to search field, map toggle and bottom tab bar."
+  },
+  {
+   "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pp4p9ssev848a6ar6s-lg-139a7168.webp",
+   "position": 9,
+   "caption": "Route entry with pickup address filled and an empty destination search field above the keyboard."
+  },
+  {
+   "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pp9jtna8fscqvez9s6-lg-3f770e17.webp",
+   "position": 10,
+   "caption": "Route builder with home pickup, an added stop and a new destination field, each with remove and drag handles."
+  },
+  {
+   "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pp4k9vwftk1c6wd9t6-lg-bafbe296.webp",
+   "position": 11,
+   "caption": "Destination search with typed query and a list of place suggestions with category icons."
+  },
+  {
+   "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pp306jw8t9pa0b32qr-lg-4e05a573.webp",
+   "position": 12,
+   "caption": "Map with a destination pin, the street name, ride price and a confirm destination button."
+  },
+  {
+   "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pp58t01chtswba84wj-lg-97f2f832.webp",
+   "position": 13,
+   "caption": "Route map above a sheet listing ride types with car images, ETAs, discounted prices and a select button."
+  },
+  {
+   "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppgggdtrc8n4770exv-lg-abe4fac8.webp",
+   "position": 14,
+   "caption": "Ride category list with Recommended, Faster and Cheaper chips, car images, ETAs and discounted fares."
+  },
+  {
+   "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppfczzyt8qp3s6de96-lg-f62e36ec.webp",
+   "position": 15,
+   "caption": "Ride options sorted by the Faster chip, listing vehicles with ETAs, seats and discounted prices."
+  },
+  {
+   "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pp462x8sab2vwb3q1n-lg-6933b234.webp",
+   "position": 16,
+   "caption": "Pickup point on a street map with driver ETA pin, ride type, price and a confirm order button."
+  },
+  {
+   "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pp5vg77zpnyygasq5d-lg-1a06fa9a.webp",
+   "position": 17,
+   "caption": "Map with a green pickup pin showing 2 min and an Economy fare panel with a loading order button."
+  },
+  {
+   "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pp1y2n23jgxnq07pd7-lg-dbd9d7a4.webp",
+   "position": 18,
+   "caption": "City map with pickup pin and a panel saying driver found, waiting for confirmation, with a cancel option."
+  },
+  {
+   "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pp6nr7tbmcq3b2a647-lg-f9e179fa.webp",
+   "position": 19,
+   "caption": "Prompt with a 3D illustration of two people asking if the trip is for someone else, with Yes and No buttons."
+  },
+  {
+   "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppqsqqvrnh6y0rpmba-lg-57907c26.webp",
+   "position": 20,
+   "caption": "Map tracking the car's route to pickup with a panel showing arrival in 1 min, driver, car and plate."
+  }
+ ]
+}

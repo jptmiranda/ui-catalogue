@@ -1,0 +1,115 @@
+{
+ "id": "01M6E4TCWJE1TQF2TW6E70HRHE",
+ "slug": "intercom-web",
+ "name": "Intercom",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "chat detail",
+  "dashboard",
+  "charts"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/intercom-web",
+ "screens": [
+  {
+   "file": "media/apps/01M6E4TCWJE1TQF2TW6E70HRHE/ppwk0vspg2w63fqzk3-lg-cd3f74be.webp",
+   "position": 1,
+   "caption": "Marketing landing page with a bold headline over a night-sky photo and a helpdesk inbox preview."
+  },
+  {
+   "file": "media/apps/01M6E4TCWJE1TQF2TW6E70HRHE/ppkfbyy42nqta50kw5-lg-cd28f499.webp",
+   "position": 2,
+   "caption": "Free trial signup form asking for a work email, with a Continue with Google option."
+  },
+  {
+   "file": "media/apps/01M6E4TCWJE1TQF2TW6E70HRHE/ppkd7f7esvdx03d69z-lg-4d552324.webp",
+   "position": 3,
+   "caption": "Free trial signup form with a work email filled in and the Continue button enabled."
+  },
+  {
+   "file": "media/apps/01M6E4TCWJE1TQF2TW6E70HRHE/pp3ewc6aqzvezgt0vk-lg-ef2a7f70.webp",
+   "position": 4,
+   "caption": "Trial product choice between an AI agent on an existing platform and the full suite, as radio cards."
+  },
+  {
+   "file": "media/apps/01M6E4TCWJE1TQF2TW6E70HRHE/pptn37r43w27gqkwwb-lg-2e4f305f.webp",
+   "position": 5,
+   "caption": "Trial product choice with the suite option selected and expanded to list its benefits."
+  },
+  {
+   "file": "media/apps/01M6E4TCWJE1TQF2TW6E70HRHE/ppwr0rzzpcjbhg9kkh-lg-432af110.webp",
+   "position": 6,
+   "caption": "Single-field step asking for your full name, with a placeholder and a disabled Continue button."
+  },
+  {
+   "file": "media/apps/01M6E4TCWJE1TQF2TW6E70HRHE/ppzj914b30kdn3301x-lg-beee18e7.webp",
+   "position": 7,
+   "caption": "Full name step with a name entered and the Continue button now active."
+  },
+  {
+   "file": "media/apps/01M6E4TCWJE1TQF2TW6E70HRHE/pp6qv0wmge7hsdb37a-lg-19b76d82.webp",
+   "position": 8,
+   "caption": "Password creation step with a 10-character minimum hint and a show/hide password toggle."
+  },
+  {
+   "file": "media/apps/01M6E4TCWJE1TQF2TW6E70HRHE/ppysjvchzx8j8c4p1v-lg-a39f0615.webp",
+   "position": 9,
+   "caption": "Password creation step with a masked password field, show/hide toggle and a Continue button."
+  },
+  {
+   "file": "media/apps/01M6E4TCWJE1TQF2TW6E70HRHE/pp67hqzgfbwwret140-lg-642aaff5.webp",
+   "position": 10,
+   "caption": "Password creation step with the typed password revealed by the eye toggle and a Continue button."
+  },
+  {
+   "file": "media/apps/01M6E4TCWJE1TQF2TW6E70HRHE/pppncp5dsk9rpjdfsx-lg-2640b579.webp",
+   "position": 11,
+   "caption": "Company name entry with an empty field showing placeholder text and a disabled Continue button."
+  },
+  {
+   "file": "media/apps/01M6E4TCWJE1TQF2TW6E70HRHE/pp4mvykqjf55v6rmjf-lg-8283c789.webp",
+   "position": 12,
+   "caption": "Company name entry with a typed name and an enabled Continue button."
+  },
+  {
+   "file": "media/apps/01M6E4TCWJE1TQF2TW6E70HRHE/pp538czj5nrd73z3h1-lg-21e3130d.webp",
+   "position": 13,
+   "caption": "Company size question with six range options in a grid and a disabled Start free trial button."
+  },
+  {
+   "file": "media/apps/01M6E4TCWJE1TQF2TW6E70HRHE/ppv89dscnzjzkc91zh-lg-453ff315.webp",
+   "position": 14,
+   "caption": "Company size question with the 1-15 option selected and an active Start free trial button."
+  },
+  {
+   "file": "media/apps/01M6E4TCWJE1TQF2TW6E70HRHE/pp4h6hg4ee97k1myy0-lg-2cc7c11f.webp",
+   "position": 15,
+   "caption": "Email verification prompt with shortcut buttons to Gmail, Mail, Outlook and Yahoo plus a resend link."
+  },
+  {
+   "file": "media/apps/01M6E4TCWJE1TQF2TW6E70HRHE/ppw5ht1bs7xe6za911-lg-4ec2bec0.webp",
+   "position": 16,
+   "caption": "Welcome dialog for a 14-day free trial with a painted city park illustration over a blurred dashboard."
+  },
+  {
+   "file": "media/apps/01M6E4TCWJE1TQF2TW6E70HRHE/ppx32zqvnvtdk064td-lg-72f5c3b2.webp",
+   "position": 17,
+   "caption": "Onboarding survey dialog asking what matters most to the team, with multi-select goal chips and a step bar."
+  },
+  {
+   "file": "media/apps/01M6E4TCWJE1TQF2TW6E70HRHE/pp0x8zzn8kpt82qcyq-lg-6ddeaf07.webp",
+   "position": 18,
+   "caption": "Team goals survey dialog with two options selected and the Continue button now active."
+  },
+  {
+   "file": "media/apps/01M6E4TCWJE1TQF2TW6E70HRHE/pp5rpj32y00hr629tg-lg-ca3b557f.webp",
+   "position": 19,
+   "caption": "Survey dialog asking whether the team already uses a customer service tool, with Yes and No options."
+  },
+  {
+   "file": "media/apps/01M6E4TCWJE1TQF2TW6E70HRHE/pprjvjvadqp4v0wwh3-lg-dec8ea26.webp",
+   "position": 20,
+   "caption": "Customer service tool question dialog with No selected and Continue enabled."
+  }
+ ]
+}

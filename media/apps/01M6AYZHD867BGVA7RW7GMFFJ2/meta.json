@@ -1,0 +1,115 @@
+{
+ "id": "01M6AYZHD867BGVA7RW7GMFFJ2",
+ "slug": "wise-web",
+ "name": "Wise",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "verification",
+  "account setup",
+  "payment method"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/wise-web",
+ "screens": [
+  {
+   "file": "media/apps/01M6AYZHD867BGVA7RW7GMFFJ2/ppvb3x87p62nwy3hvs-lg-948ec836.webp",
+   "position": 1,
+   "caption": "Landing page with a bold headline, send money button and a 3D globe surrounded by currency coins."
+  },
+  {
+   "file": "media/apps/01M6AYZHD867BGVA7RW7GMFFJ2/pptxh74b0wavpyp3d1-lg-eaa65840.webp",
+   "position": 2,
+   "caption": "Account creation form with an empty email field and Google, Facebook and Apple sign-up options."
+  },
+  {
+   "file": "media/apps/01M6AYZHD867BGVA7RW7GMFFJ2/pp9cvyrdsranbt6vmm-lg-6d3101e8.webp",
+   "position": 3,
+   "caption": "Account creation form with a filled email field and social sign-up buttons below."
+  },
+  {
+   "file": "media/apps/01M6AYZHD867BGVA7RW7GMFFJ2/ppafk6fm2d4nz00kyr-lg-fd64e0df.webp",
+   "position": 4,
+   "caption": "Check your email message with a 3D envelope, notice box and resend email countdown button."
+  },
+  {
+   "file": "media/apps/01M6AYZHD867BGVA7RW7GMFFJ2/ppbd7zvc2jjbpxcgsd-lg-be777d77.webp",
+   "position": 5,
+   "caption": "Email confirmed message on dark green with a large 3D check mark and a continue button."
+  },
+  {
+   "file": "media/apps/01M6AYZHD867BGVA7RW7GMFFJ2/ppahr4a26zfe3p7q4q-lg-d730df66.webp",
+   "position": 6,
+   "caption": "Account type choice between personal and business cards, with a step progress bar at the top."
+  },
+  {
+   "file": "media/apps/01M6AYZHD867BGVA7RW7GMFFJ2/ppjsbzva58w9ws1ccp-lg-ffe918f4.webp",
+   "position": 7,
+   "caption": "Personal details form with country dropdown, legal name fields and date of birth inputs."
+  },
+  {
+   "file": "media/apps/01M6AYZHD867BGVA7RW7GMFFJ2/ppj7j52arg2avfvf3x-lg-0d8ceb58.webp",
+   "position": 8,
+   "caption": "Personal details form filled with name, birth month and year, ready to save and continue."
+  },
+  {
+   "file": "media/apps/01M6AYZHD867BGVA7RW7GMFFJ2/pp6pjsv1nqxsm4weet-lg-b2706837.webp",
+   "position": 9,
+   "caption": "Address search field with an option to enter the address manually and a go back link."
+  },
+  {
+   "file": "media/apps/01M6AYZHD867BGVA7RW7GMFFJ2/ppdyk5spcpkp3k6f48-lg-cff4ac2b.webp",
+   "position": 10,
+   "caption": "Manual address form with home address, city, postcode and country fields and a continue button."
+  },
+  {
+   "file": "media/apps/01M6AYZHD867BGVA7RW7GMFFJ2/ppahn8fbyhr12w5g9c-lg-1f1b49c1.webp",
+   "position": 11,
+   "caption": "Filled address form asking the user to confirm home address, city, postcode and country."
+  },
+  {
+   "file": "media/apps/01M6AYZHD867BGVA7RW7GMFFJ2/ppb0evjc363xp1nffg-lg-7f8353e2.webp",
+   "position": 12,
+   "caption": "Additional information form with an empty occupation dropdown and a confirm and continue button."
+  },
+  {
+   "file": "media/apps/01M6AYZHD867BGVA7RW7GMFFJ2/pps6ben2b7p9bgfc6j-lg-8b6c57e7.webp",
+   "position": 13,
+   "caption": "Additional information form with occupation set to private employee, ready to confirm."
+  },
+  {
+   "file": "media/apps/01M6AYZHD867BGVA7RW7GMFFJ2/ppqd0x28ekeree6fkp-lg-ceee0ba5.webp",
+   "position": 14,
+   "caption": "Welcome home page with sidebar navigation, send and add money buttons, setup cards and a referral banner."
+  },
+  {
+   "file": "media/apps/01M6AYZHD867BGVA7RW7GMFFJ2/ppjew7k2xz5yd1m2vj-lg-14585ac3.webp",
+   "position": 15,
+   "caption": "Country of residence question with an empty country dropdown, disabled Continue button and a step progress bar."
+  },
+  {
+   "file": "media/apps/01M6AYZHD867BGVA7RW7GMFFJ2/pph79xnb5716a7jrq3-lg-5ddf1db3.webp",
+   "position": 16,
+   "caption": "Country dropdown opened below the field with an empty search box for finding a country."
+  },
+  {
+   "file": "media/apps/01M6AYZHD867BGVA7RW7GMFFJ2/pp9sw2325eg2egnpnm-lg-42fad6c6.webp",
+   "position": 17,
+   "caption": "Searchable country dropdown filtered by \"uni\" listing countries with flags and one marked unavailable."
+  },
+  {
+   "file": "media/apps/01M6AYZHD867BGVA7RW7GMFFJ2/ppj3p2gz3m2swfws9e-lg-b2271160.webp",
+   "position": 18,
+   "caption": "Residence form with United States selected, an empty state dropdown and a disabled Continue button."
+  },
+  {
+   "file": "media/apps/01M6AYZHD867BGVA7RW7GMFFJ2/pp8p5f9wffbjtqz8a1-lg-266c9eb1.webp",
+   "position": 19,
+   "caption": "Residence form filled with United States and California, with the green Continue button now enabled."
+  },
+  {
+   "file": "media/apps/01M6AYZHD867BGVA7RW7GMFFJ2/ppc962t7w70sqnefwn-lg-a1073e7b.webp",
+   "position": 20,
+   "caption": "List of features available in the US, each with an icon, check mark and currency links, under a US flag."
+  }
+ ]
+}

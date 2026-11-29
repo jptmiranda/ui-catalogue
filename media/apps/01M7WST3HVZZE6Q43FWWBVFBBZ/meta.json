@@ -1,0 +1,115 @@
+{
+ "id": "01M7WST3HVZZE6Q43FWWBVFBBZ",
+ "slug": "typeform",
+ "name": "Typeform",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "dashboard",
+  "verification",
+  "billing"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/typeform",
+ "screens": [
+  {
+   "file": "media/apps/01M7WST3HVZZE6Q43FWWBVFBBZ/ppy3ke58qbxdp4r621-lg-494e35a7.webp",
+   "position": 1,
+   "caption": "Product landing page with headline, call to action, and form previews."
+  },
+  {
+   "file": "media/apps/01M7WST3HVZZE6Q43FWWBVFBBZ/pp25k5s6x8ahxd0yv8-lg-a2f98b38.webp",
+   "position": 2,
+   "caption": "Sign-up screen offering Google, Microsoft, and email registration options."
+  },
+  {
+   "file": "media/apps/01M7WST3HVZZE6Q43FWWBVFBBZ/pp7xye2wzmhex41kft-lg-eba35b36.webp",
+   "position": 3,
+   "caption": "Registration form with blank email and password fields alongside terms agreement checkbox."
+  },
+  {
+   "file": "media/apps/01M7WST3HVZZE6Q43FWWBVFBBZ/pp7prw27dpfj19jac3-lg-37fdba61.webp",
+   "position": 4,
+   "caption": "Sign-up form showing password validation error message below a short masked password."
+  },
+  {
+   "file": "media/apps/01M7WST3HVZZE6Q43FWWBVFBBZ/ppp3g3eehy73at26zj-lg-246d3269.webp",
+   "position": 5,
+   "caption": "Sign-up form displaying unmasked password text alongside a character requirement error."
+  },
+  {
+   "file": "media/apps/01M7WST3HVZZE6Q43FWWBVFBBZ/ppeba0rha9152n28bg-lg-0f821d44.webp",
+   "position": 6,
+   "caption": "Completed email and password fields ready for terms acceptance on registration form."
+  },
+  {
+   "file": "media/apps/01M7WST3HVZZE6Q43FWWBVFBBZ/pphmy22m93p69ep5by-lg-9b601847.webp",
+   "position": 7,
+   "caption": "Sign-up form with terms of service checkbox selected and ready to submit."
+  },
+  {
+   "file": "media/apps/01M7WST3HVZZE6Q43FWWBVFBBZ/ppzc9nz9w0kq0k403y-lg-9330e812.webp",
+   "position": 8,
+   "caption": "Registration form with expanded communication and data preferences using radio buttons."
+  },
+  {
+   "file": "media/apps/01M7WST3HVZZE6Q43FWWBVFBBZ/ppzn7mmc15rjgdfy81-lg-e616dad2.webp",
+   "position": 9,
+   "caption": "Email verification prompt asking the user to check their inbox to activate their account."
+  },
+  {
+   "file": "media/apps/01M7WST3HVZZE6Q43FWWBVFBBZ/pp6k1n5rxqkf4zkv1h-lg-d22014a1.webp",
+   "position": 10,
+   "caption": "Minimal splash transition screen featuring the brand logo and tagline."
+  },
+  {
+   "file": "media/apps/01M7WST3HVZZE6Q43FWWBVFBBZ/ppkpddm3anw3s1f31y-lg-e2c04518.webp",
+   "position": 11,
+   "caption": "Onboarding survey question asking how the user intends to use the platform."
+  },
+  {
+   "file": "media/apps/01M7WST3HVZZE6Q43FWWBVFBBZ/ppg6vwekxpxqx12g5w-lg-16387064.webp",
+   "position": 12,
+   "caption": "Setup survey question with an option selected and a continue button displayed."
+  },
+  {
+   "file": "media/apps/01M7WST3HVZZE6Q43FWWBVFBBZ/ppngnmz7ff2f0za6xk-lg-ea630637.webp",
+   "position": 13,
+   "caption": "Multiple choice onboarding step inquiring about the user's primary objectives."
+  },
+  {
+   "file": "media/apps/01M7WST3HVZZE6Q43FWWBVFBBZ/pp38w6f8nrandygkjx-lg-2ae5fff4.webp",
+   "position": 14,
+   "caption": "Setup form input field requesting a website link to configure automatic branding."
+  },
+  {
+   "file": "media/apps/01M7WST3HVZZE6Q43FWWBVFBBZ/ppykdbxcd4gmf5qxfe-lg-96582a98.webp",
+   "position": 15,
+   "caption": "Selection screen presenting options to start from scratch, import questions, or use AI."
+  },
+  {
+   "file": "media/apps/01M7WST3HVZZE6Q43FWWBVFBBZ/ppdfqy58t0e5y2wwse-lg-8dcc656a.webp",
+   "position": 16,
+   "caption": "Modal dialog listing categories and types of form elements to insert into the form."
+  },
+  {
+   "file": "media/apps/01M7WST3HVZZE6Q43FWWBVFBBZ/ppz2r4281tdeqx5t39-lg-48a10ae1.webp",
+   "position": 17,
+   "caption": "Form builder canvas with question settings panel and live multiple choice preview."
+  },
+  {
+   "file": "media/apps/01M7WST3HVZZE6Q43FWWBVFBBZ/pps5tzczg9xy10fevk-lg-5edd077c.webp",
+   "position": 18,
+   "caption": "Workspace dashboard listing forms and suggested templates with response limit banner."
+  },
+  {
+   "file": "media/apps/01M7WST3HVZZE6Q43FWWBVFBBZ/pp85rnmmdmyx40n1ew-lg-663a2d3a.webp",
+   "position": 19,
+   "caption": "Workspace dashboard displaying saved forms, AI template suggestions, and navigation."
+  },
+  {
+   "file": "media/apps/01M7WST3HVZZE6Q43FWWBVFBBZ/ppnj2eat4fpgybt9es-lg-46c5a9c0.webp",
+   "position": 20,
+   "caption": "Form creation options with choices to start from scratch, import, or create with AI."
+  }
+ ]
+}

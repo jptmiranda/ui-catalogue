@@ -1,0 +1,115 @@
+{
+ "id": "01M6248B807QSTHAKY6TV29J9Q",
+ "slug": "perplexity-p667",
+ "name": "Perplexity",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "chat bot",
+  "charts",
+  "article detail"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/perplexity-p667",
+ "screens": [
+  {
+   "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppm1ytrxar4qpwbyzm-lg-16849146.webp",
+   "position": 1,
+   "caption": "Sign-up options with a centered logo and buttons for Apple, Google, email and single sign-on."
+  },
+  {
+   "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppt43544cz1k572bc5-lg-bf358ac2.webp",
+   "position": 2,
+   "caption": "Empty email field with a disabled Continue button above the keyboard."
+  },
+  {
+   "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pptsb0130gj74btem5-lg-6ef5d646.webp",
+   "position": 3,
+   "caption": "Email field filled in with an active teal Continue button above the keyboard."
+  },
+  {
+   "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppkhsjz2mk7s9g89s9-lg-c4499387.webp",
+   "position": 4,
+   "caption": "Check your email message saying a temporary login link was sent, with an option to enter a code."
+  },
+  {
+   "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppxvs7w4f2x092s4m5-lg-8bf06f8b.webp",
+   "position": 5,
+   "caption": "Verification code field with a disabled Continue button and a number pad below."
+  },
+  {
+   "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppqgxqd084x0qz8cwf-lg-9f5c28d6.webp",
+   "position": 6,
+   "caption": "Entered six-digit code with a loading spinner while the code is checked."
+  },
+  {
+   "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppmryy1s0cbd9r2n3c-lg-3a5a2b9c.webp",
+   "position": 7,
+   "caption": "Pro plan paywall with a Free vs Pro feature table, Pro and Max toggle, and yearly or monthly prices."
+  },
+  {
+   "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppb5rr1p096s9s5rf7-lg-e341c0cd.webp",
+   "position": 8,
+   "caption": "Home with Search and Computer tabs, an intro to the Computer feature, and an Ask anything input bar."
+  },
+  {
+   "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp9fa8pmdatk1pdz0e-lg-df4c7823.webp",
+   "position": 9,
+   "caption": "Pro plan paywall with a Free vs Pro feature table, Pro/Max toggle, and yearly or monthly price cards."
+  },
+  {
+   "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp2dsb7nkzf7fqqr4p-lg-c066be9e.webp",
+   "position": 10,
+   "caption": "Pro paywall with a processing message in place of the price cards while the purchase goes through."
+  },
+  {
+   "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp6j1sb09w0qg8dygj-lg-fc6346aa.webp",
+   "position": 11,
+   "caption": "Purchase success dialog saying \"You're all set\" with an OK button over the dimmed Pro paywall."
+  },
+  {
+   "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppcg27eqbn6njpfvma-lg-70cf0cf7.webp",
+   "position": 12,
+   "caption": "Empty Computer mode with a centered icon, Search/Computer toggle, and a session prompt input at the bottom."
+  },
+  {
+   "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppy6xnpzwtcp32ry29-lg-2350075c.webp",
+   "position": 13,
+   "caption": "Out of credits message with an Add credits button above the session prompt input in Computer mode."
+  },
+  {
+   "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppp6gs5p4arxt5y5c1-lg-3d562295.webp",
+   "position": 14,
+   "caption": "AI search home with a centered wordmark, Search and Computer toggle, and an Ask anything prompt box."
+  },
+  {
+   "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp1gfqbpvpqrjdq09g-lg-6541534f.webp",
+   "position": 15,
+   "caption": "AI search home showing a pro wordmark, a completed matcha latte recipe task, and a prompt input box."
+  },
+  {
+   "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pptepdbcew01exme9e-lg-8761c566.webp",
+   "position": 16,
+   "caption": "Computer mode intro explaining multi-step automated workflows with an Upgrade to Pro button."
+  },
+  {
+   "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppfh4pvph79wysgq0m-lg-42e18617.webp",
+   "position": 17,
+   "caption": "Computer mode loading with an animated laptop icon in the center and a Start a session input below."
+  },
+  {
+   "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppwqk0vykh34vgffap-lg-4a430808.webp",
+   "position": 18,
+   "caption": "Query typed into a prompt box with autocomplete search suggestions above the keyboard."
+  },
+  {
+   "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pptzybj5cmfnfvqned-lg-1cf6177a.webp",
+   "position": 19,
+   "caption": "Sent question bubble with a Thinking indicator while the AI answer loads."
+  },
+  {
+   "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppjm0n7de4848yb449-lg-b471fce2.webp",
+   "position": 20,
+   "caption": "AI answer with recipe ingredients and steps beneath a row of video thumbnails."
+  }
+ ]
+}

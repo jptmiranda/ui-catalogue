@@ -1,0 +1,115 @@
+{
+ "id": "01M5Z706CCM7YW4Q4CYCKSM9XE",
+ "slug": "nike-run-club",
+ "name": "Nike Run Club",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "progress",
+  "event detail",
+  "dashboard"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/nike-run-club",
+ "screens": [
+  {
+   "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppjd56188rvfdcqbvq-lg-045b7472.webp",
+   "position": 1,
+   "caption": "Splash screen featuring the brand running logo on a black background."
+  },
+  {
+   "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppx2t7gr7hm1n4d4bv-lg-fcbadfee.webp",
+   "position": 2,
+   "caption": "Welcome screen with a background photo of a runner and buttons to join or sign in."
+  },
+  {
+   "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppgf6jwp63p2537kj2-lg-f5adaf71.webp",
+   "position": 3,
+   "caption": "Email entry screen in an in-app browser to sign in or create an account."
+  },
+  {
+   "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppm8y95crdgeez0qd9-lg-ad9e1e9b.webp",
+   "position": 4,
+   "caption": "Email entry screen with a filled email address field."
+  },
+  {
+   "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppnjb1c8sh7g3vejds-lg-9a2950fb.webp",
+   "position": 5,
+   "caption": "Registration form with verification code, name, and password entry fields."
+  },
+  {
+   "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp7dphc2q34p9ecpvx-lg-ee513d43.webp",
+   "position": 6,
+   "caption": "Registration form filled with verification code, user name, and valid password."
+  },
+  {
+   "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp42w7czew2v8v771x-lg-4021146f.webp",
+   "position": 7,
+   "caption": "Account creation form showing date of birth inputs, terms checkboxes, and create account button."
+  },
+  {
+   "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pprfxbswgtm6tg3m0p-lg-f6f01ab4.webp",
+   "position": 8,
+   "caption": "Registration form with completed date of birth and accepted terms checkbox."
+  },
+  {
+   "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp8xp1d1b1th4z57g8-lg-21cbb1b4.webp",
+   "position": 9,
+   "caption": "In-app browser confirmation showing a successful sign-in message with a continue button."
+  },
+  {
+   "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppv7b4kt89g147hnnm-lg-afbbf0fc.webp",
+   "position": 10,
+   "caption": "Bottom sheet explaining app tracking transparency for personalized ads before iOS prompt."
+  },
+  {
+   "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp60bh9vrtprh5a1hb-lg-1f60934b.webp",
+   "position": 11,
+   "caption": "Welcome screen with user greeting, profile picture upload placeholder, and a get started button."
+  },
+  {
+   "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppnht3a8ze20pa3bp0-lg-19f9b2dc.webp",
+   "position": 12,
+   "caption": "Photo cropping and selection screen with cancel and choose buttons."
+  },
+  {
+   "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp9zd9b203mdsdrx5y-lg-73942573.webp",
+   "position": 13,
+   "caption": "Welcome screen displaying the uploaded profile photo and a get started button."
+  },
+  {
+   "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp76q8ekg7dvgavwvj-lg-3dc4bec4.webp",
+   "position": 14,
+   "caption": "Apple Health integration prompt explaining fitness data syncing with an allow access button."
+  },
+  {
+   "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp73k721e0dsj63qeh-lg-44427706.webp",
+   "position": 15,
+   "caption": "Shopping preferences selection screen with options for Men's and Women's gear."
+  },
+  {
+   "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pps5ejktk0ypy255xc-lg-1a744777.webp",
+   "position": 16,
+   "caption": "Body measurements prompt with buttons to enter height and weight or select default values."
+  },
+  {
+   "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppeq8191b1rjfykjjd-lg-dc3fdc2d.webp",
+   "position": 17,
+   "caption": "Height selection screen with a scroll picker for feet and inches."
+  },
+  {
+   "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppjphjzfxnmcgx2y4s-lg-174838d9.webp",
+   "position": 18,
+   "caption": "Height picker sheet allowing the user to select feet and inches."
+  },
+  {
+   "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppw7s0h0xyhm6vy6zw-lg-60b38bde.webp",
+   "position": 19,
+   "caption": "Weight picker sheet allowing the user to select pounds."
+  },
+  {
+   "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppknez0ez936wbz4q1-lg-3c7a19a4.webp",
+   "position": 20,
+   "caption": "Weight picker sheet with 135 pounds selected on the wheel."
+  }
+ ]
+}

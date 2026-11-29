@@ -1,0 +1,115 @@
+{
+ "id": "01M4Y9V4C65HTA55A8EK2MYXXT",
+ "slug": "uber-eats",
+ "name": "Uber Eats",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "checkout",
+  "product detail",
+  "account setup"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/uber-eats",
+ "screens": [
+  {
+   "file": "media/apps/01M4Y9V4C65HTA55A8EK2MYXXT/ppj5d8m9xebfxggxnt-lg-3e457c40.webp",
+   "position": 1,
+   "caption": "Green splash screen with a centered brand wordmark."
+  },
+  {
+   "file": "media/apps/01M4Y9V4C65HTA55A8EK2MYXXT/ppg16kc2smrz449fj2-lg-c153e8ab.webp",
+   "position": 2,
+   "caption": "Welcome sign-in screen with phone number input and social login options."
+  },
+  {
+   "file": "media/apps/01M4Y9V4C65HTA55A8EK2MYXXT/ppxtgsgp1p7h5zf77g-lg-77bef0fe.webp",
+   "position": 3,
+   "caption": "Welcome screen with phone number entered, social login buttons, and legal terms."
+  },
+  {
+   "file": "media/apps/01M4Y9V4C65HTA55A8EK2MYXXT/ppy6y0mdc3b83nar4d-lg-ef4ff22a.webp",
+   "position": 4,
+   "caption": "SMS verification screen with empty four-digit code input boxes."
+  },
+  {
+   "file": "media/apps/01M4Y9V4C65HTA55A8EK2MYXXT/pp2c7t1fpcgpfb4hqf-lg-12960523.webp",
+   "position": 5,
+   "caption": "SMS code verification screen with entered four-digit passcode."
+  },
+  {
+   "file": "media/apps/01M4Y9V4C65HTA55A8EK2MYXXT/ppfnbbjctk970x71g3-lg-148152b9.webp",
+   "position": 6,
+   "caption": "Email entry screen with an empty text input field."
+  },
+  {
+   "file": "media/apps/01M4Y9V4C65HTA55A8EK2MYXXT/pp2342b58m1hm4bx7p-lg-24b2f7c5.webp",
+   "position": 7,
+   "caption": "Email address form with a filled input field and an active next button."
+  },
+  {
+   "file": "media/apps/01M4Y9V4C65HTA55A8EK2MYXXT/pp3qp3x89m3tk0q0zn-lg-5e2f5050.webp",
+   "position": 8,
+   "caption": "Name entry screen with first name and last name text input fields."
+  },
+  {
+   "file": "media/apps/01M4Y9V4C65HTA55A8EK2MYXXT/ppdztkwbey645nhzvb-lg-b551f0e8.webp",
+   "position": 9,
+   "caption": "Name entry form with first name and last name input fields."
+  },
+  {
+   "file": "media/apps/01M4Y9V4C65HTA55A8EK2MYXXT/ppen82tyggyzqp8268-lg-8878f823.webp",
+   "position": 10,
+   "caption": "Terms of use and privacy notice agreement screen with an unselected checkbox."
+  },
+  {
+   "file": "media/apps/01M4Y9V4C65HTA55A8EK2MYXXT/ppedt1cg5whawvjtkx-lg-e3418421.webp",
+   "position": 11,
+   "caption": "Terms of use and privacy notice agreement with a selected agreement checkbox."
+  },
+  {
+   "file": "media/apps/01M4Y9V4C65HTA55A8EK2MYXXT/ppcmtw89jhwtp6eezj-lg-b998fe2c.webp",
+   "position": 12,
+   "caption": "Location permission prompt with map illustration and buttons to share location or enter address."
+  },
+  {
+   "file": "media/apps/01M4Y9V4C65HTA55A8EK2MYXXT/pp34q066r26yb220a5-lg-6b770d44.webp",
+   "position": 13,
+   "caption": "Address entry screen with a search bar, label shortcuts, and current location toggle."
+  },
+  {
+   "file": "media/apps/01M4Y9V4C65HTA55A8EK2MYXXT/ppb427vs8fmm6ywv51-lg-8d5dee23.webp",
+   "position": 14,
+   "caption": "Empty address search bar with an open on-screen keyboard."
+  },
+  {
+   "file": "media/apps/01M4Y9V4C65HTA55A8EK2MYXXT/ppnpr0gmb5vg815579-lg-2cb3d508.webp",
+   "position": 15,
+   "caption": "Address search results list displaying matching street addresses."
+  },
+  {
+   "file": "media/apps/01M4Y9V4C65HTA55A8EK2MYXXT/pp4maym5p60aqjyg4g-lg-19d84704.webp",
+   "position": 16,
+   "caption": "Building type selection list featuring house, apartment, office, and hotel options."
+  },
+  {
+   "file": "media/apps/01M4Y9V4C65HTA55A8EK2MYXXT/pp6k6227ssa0btbv62-lg-6f716602.webp",
+   "position": 17,
+   "caption": "Address info form with a map pin editor, building type, and dropoff options."
+  },
+  {
+   "file": "media/apps/01M4Y9V4C65HTA55A8EK2MYXXT/ppfmv75vf7s4b2k60x-lg-b90a1c62.webp",
+   "position": 18,
+   "caption": "Dropoff instructions and address label selection options with an empty label field."
+  },
+  {
+   "file": "media/apps/01M4Y9V4C65HTA55A8EK2MYXXT/ppkqhrqyd2nhjwkxbm-lg-431782c6.webp",
+   "position": 19,
+   "caption": "Delivery instructions form filled with text and an address label selector."
+  },
+  {
+   "file": "media/apps/01M4Y9V4C65HTA55A8EK2MYXXT/ppcdd4k6jp1wysj1tn-lg-00f662fe.webp",
+   "position": 20,
+   "caption": "Address info screen with Home label selected and delivery instructions filled in."
+  }
+ ]
+}

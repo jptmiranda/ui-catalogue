@@ -1,0 +1,115 @@
+{
+ "id": "01M4KHFX0VJAQYE9RSSJ0SP87W",
+ "slug": "veed-ts57",
+ "name": "VEED",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "media editor",
+  "video player",
+  "chat bot"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/veed-ts57",
+ "screens": [
+  {
+   "file": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppdrh4599cmqp14ww9-lg-2739e251.webp",
+   "position": 1,
+   "caption": "Landing page with an AI video prompt bar, quick action buttons, and sample video cards."
+  },
+  {
+   "file": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppmj6hm8q2be8cwtr3-lg-da736b45.webp",
+   "position": 2,
+   "caption": "Sign-up modal with social login buttons and sample video previews."
+  },
+  {
+   "file": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppnrhw0p6jwm9c4tf7-lg-1e4de08f.webp",
+   "position": 3,
+   "caption": "Email entry form for sign-up with an illustration of video previews."
+  },
+  {
+   "file": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppmappvy7bhphdeyxy-lg-887e061c.webp",
+   "position": 4,
+   "caption": "Filled email input field with a validation checkmark and a continue button."
+  },
+  {
+   "file": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pptp34gh6w0eh953dr-lg-4b978136.webp",
+   "position": 5,
+   "caption": "One-time code entry screen with four empty digit slots and a paste code button."
+  },
+  {
+   "file": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppndg8vy631cstf0zh-lg-fac4bed3.webp",
+   "position": 6,
+   "caption": "One-time code verification screen with entered numbers and a countdown timer."
+  },
+  {
+   "file": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppsxehzk2zd30tnk42-lg-f170cfea.webp",
+   "position": 7,
+   "caption": "Account creation screen prompting for first name input."
+  },
+  {
+   "file": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pprn4187sn37qzx6af-lg-c6b1b4a3.webp",
+   "position": 8,
+   "caption": "Account creation form with first name entered and continue button enabled."
+  },
+  {
+   "file": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppjx0p6vcn9e1n3qsj-lg-39909ce1.webp",
+   "position": 9,
+   "caption": "Onboarding question asking what the user will use the platform for with selection tiles."
+  },
+  {
+   "file": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppwb68j5egh69k8d7q-lg-7487c5d1.webp",
+   "position": 10,
+   "caption": "Selected marketing content tile on the onboarding intent question."
+  },
+  {
+   "file": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppkv5bx01zwnrxet6f-lg-b2a3608f.webp",
+   "position": 11,
+   "caption": "Referral source question with an ear lollipop graphic and a list of channel options."
+  },
+  {
+   "file": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp8w9r8nzyrgpbwd66-lg-7e2842d4.webp",
+   "position": 12,
+   "caption": "Email opt-in permission prompt showing a mini printer illustration with accept and decline buttons."
+  },
+  {
+   "file": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppd1a1g47sat5tpvnb-lg-5efab027.webp",
+   "position": 13,
+   "caption": "Subscription plans comparison with monthly or yearly billing toggle and feature lists."
+  },
+  {
+   "file": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppy4d9gax98bc4td35-lg-1584c82a.webp",
+   "position": 14,
+   "caption": "Prompt asking what brings the user to the app today with action options."
+  },
+  {
+   "file": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppvb5yhkxmst9ceran-lg-6f2d41a0.webp",
+   "position": 15,
+   "caption": "App loading screen displaying a faint brand logo and sidebar skeleton."
+  },
+  {
+   "file": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp8w6zjx5ktbxsd2yq-lg-782e0d6c.webp",
+   "position": 16,
+   "caption": "Workspace dashboard with sidebar navigation, creation cards, and a referral reward popover."
+  },
+  {
+   "file": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppkkpwava1mvejhba5-lg-b947189e.webp",
+   "position": 17,
+   "caption": "Workspace dashboard with quick video creation action cards and an empty recent videos section."
+  },
+  {
+   "file": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp9whn9vjcxxe0ftk6-lg-a8981f25.webp",
+   "position": 18,
+   "caption": "Creation modal menu offering new blank project, AI video tools, and editing utilities over a workspace."
+  },
+  {
+   "file": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppfb5478p9h5ww7m06-lg-c6dc72c2.webp",
+   "position": 19,
+   "caption": "Video creation dialog prompting to upload media, record, or generate with AI over an empty editor canvas."
+  },
+  {
+   "file": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppb6axnzhdx05pzs9x-lg-7ff89acf.webp",
+   "position": 20,
+   "caption": "Video editor interface displaying upload progress banner, AI tools panel, and timeline controls."
+  }
+ ]
+}

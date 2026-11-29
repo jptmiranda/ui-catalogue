@@ -1,0 +1,115 @@
+{
+ "id": "01M82B3HNMVVR8QAY9NWR0H1A5",
+ "slug": "netflix-web",
+ "name": "Netflix",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "account setup",
+  "home",
+  "verification"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/netflix-web",
+ "screens": [
+  {
+   "file": "media/apps/01M82B3HNMVVR8QAY9NWR0H1A5/pp0vk2zrjtyry00sqj-lg-9d1941d4.webp",
+   "position": 1,
+   "caption": "Landing page with email input, promotional banner, and movie posters background."
+  },
+  {
+   "file": "media/apps/01M82B3HNMVVR8QAY9NWR0H1A5/ppxtd7p122hdrytm6g-lg-6976d054.webp",
+   "position": 2,
+   "caption": "Landing page with email input displaying an error message below the field."
+  },
+  {
+   "file": "media/apps/01M82B3HNMVVR8QAY9NWR0H1A5/pp5ab2ya8nwfqcppee-lg-07b5d30f.webp",
+   "position": 3,
+   "caption": "Landing page with email entered in input field ready to proceed."
+  },
+  {
+   "file": "media/apps/01M82B3HNMVVR8QAY9NWR0H1A5/pp1c30pktdp57fdw4y-lg-0cb2261d.webp",
+   "position": 4,
+   "caption": "Onboarding step introducing account setup with a device illustration."
+  },
+  {
+   "file": "media/apps/01M82B3HNMVVR8QAY9NWR0H1A5/pp00jh1qt3fpfpah4j-lg-88b929ad.webp",
+   "position": 5,
+   "caption": "Password creation step with prefilled email address and empty password field."
+  },
+  {
+   "file": "media/apps/01M82B3HNMVVR8QAY9NWR0H1A5/ppfj6fht1cynd8jnab-lg-988d9f22.webp",
+   "position": 6,
+   "caption": "Password input with an inline character requirement validation error."
+  },
+  {
+   "file": "media/apps/01M82B3HNMVVR8QAY9NWR0H1A5/ppmd3aqvwrgbj5h9ap-lg-e6c35a3d.webp",
+   "position": 7,
+   "caption": "Password input populated with masked characters and ready to continue."
+  },
+  {
+   "file": "media/apps/01M82B3HNMVVR8QAY9NWR0H1A5/pp31069y6agzpry8p9-lg-e14c8f0c.webp",
+   "position": 8,
+   "caption": "Email verification prompt with a skip option and security badge icon."
+  },
+  {
+   "file": "media/apps/01M82B3HNMVVR8QAY9NWR0H1A5/ppnb9wpavcn47ynb06-lg-f2386243.webp",
+   "position": 9,
+   "caption": "Plan selection intro screen with feature highlights and a verified email banner."
+  },
+  {
+   "file": "media/apps/01M82B3HNMVVR8QAY9NWR0H1A5/ppazdyea8fm35k1ycq-lg-ebc67dc8.webp",
+   "position": 10,
+   "caption": "Account confirmation screen prompting for a mobile phone number."
+  },
+  {
+   "file": "media/apps/01M82B3HNMVVR8QAY9NWR0H1A5/ppvaanfwyxyw5bzsp4-lg-5dfee0cc.webp",
+   "position": 11,
+   "caption": "Phone number entry step with a mobile number filled into the field."
+  },
+  {
+   "file": "media/apps/01M82B3HNMVVR8QAY9NWR0H1A5/pp09s7z3ew9ta5y9dr-lg-1b1bb931.webp",
+   "position": 12,
+   "caption": "SMS verification code entry screen with an empty verification input field."
+  },
+  {
+   "file": "media/apps/01M82B3HNMVVR8QAY9NWR0H1A5/pppq0an7xxzjnn8r48-lg-208ab3c7.webp",
+   "position": 13,
+   "caption": "SMS verification screen with a 6-digit one-time passcode entered."
+  },
+  {
+   "file": "media/apps/01M82B3HNMVVR8QAY9NWR0H1A5/pp6bpksy0grhfx49x4-lg-d6d7af51.webp",
+   "position": 14,
+   "caption": "Welcome screen confirming membership start with an option to add password recovery info."
+  },
+  {
+   "file": "media/apps/01M82B3HNMVVR8QAY9NWR0H1A5/ppeyrgwzxxf92gt7h8-lg-f9286709.webp",
+   "position": 15,
+   "caption": "Walkthrough tooltip explaining browse filters overlaid on the browse homepage."
+  },
+  {
+   "file": "media/apps/01M82B3HNMVVR8QAY9NWR0H1A5/pp0ay5wcbwc2p98kjh-lg-7725937f.webp",
+   "position": 16,
+   "caption": "Tutorial dialog explaining multi-device support over a dimmed homepage."
+  },
+  {
+   "file": "media/apps/01M82B3HNMVVR8QAY9NWR0H1A5/pp2h26mrw8j1tpwz8n-lg-5f5a475d.webp",
+   "position": 17,
+   "caption": "Video streaming home dashboard featuring a Young Sheldon spotlight banner and categorized rows of titles."
+  },
+  {
+   "file": "media/apps/01M82B3HNMVVR8QAY9NWR0H1A5/pp7btkb3zt0zcfaddz-lg-6f7281ba.webp",
+   "position": 18,
+   "caption": "Subscription tier selection table comparing Premium, Standard, and ad-supported plans with Premium highlighted."
+  },
+  {
+   "file": "media/apps/01M82B3HNMVVR8QAY9NWR0H1A5/ppbcrh66fq61g6n4ey-lg-40757d0b.webp",
+   "position": 19,
+   "caption": "Subscription plan comparison table showing the Standard with ads tier actively selected."
+  },
+  {
+   "file": "media/apps/01M82B3HNMVVR8QAY9NWR0H1A5/ppnxk9fcyxv1haqj84-lg-1adfb5be.webp",
+   "position": 20,
+   "caption": "Bottom section of the plan selection page with legal terms, disclosures, and a primary Next button."
+  }
+ ]
+}

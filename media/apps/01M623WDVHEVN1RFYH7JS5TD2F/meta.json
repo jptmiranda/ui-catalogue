@@ -1,0 +1,115 @@
+{
+ "id": "01M623WDVHEVN1RFYH7JS5TD2F",
+ "slug": "acorns",
+ "name": "Acorns",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "account setup",
+  "charts",
+  "verification"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/acorns",
+ "screens": [
+  {
+   "file": "media/apps/01M623WDVHEVN1RFYH7JS5TD2F/ppj9k3n1vfznxazkes-lg-3bb3c15f.webp",
+   "position": 1,
+   "caption": "Solid green splash with a white acorn logo centered."
+  },
+  {
+   "file": "media/apps/01M623WDVHEVN1RFYH7JS5TD2F/ppt49a93wnbhjpbsxz-lg-8d41efd8.webp",
+   "position": 2,
+   "caption": "Welcome page with an illustrated green landscape and squirrel, a Get started button and a log in link."
+  },
+  {
+   "file": "media/apps/01M623WDVHEVN1RFYH7JS5TD2F/ppxnvpk29tncdjscmj-lg-a743274e.webp",
+   "position": 3,
+   "caption": "Sign up form with an empty email field, a disabled join button and a promo code link."
+  },
+  {
+   "file": "media/apps/01M623WDVHEVN1RFYH7JS5TD2F/ppjtg5czt715xmzyq4-lg-bdb98ec5.webp",
+   "position": 4,
+   "caption": "Sign up form with a filled email field and an active green join button."
+  },
+  {
+   "file": "media/apps/01M623WDVHEVN1RFYH7JS5TD2F/pptxf71xvhqyxmft06-lg-83c571d8.webp",
+   "position": 5,
+   "caption": "Password creation field with unmet strength requirements and a disabled Create account button."
+  },
+  {
+   "file": "media/apps/01M623WDVHEVN1RFYH7JS5TD2F/ppwncaqa0eytn89nq4-lg-dd31ade0.webp",
+   "position": 6,
+   "caption": "Password field with all strength requirements checked green and an active Create account button."
+  },
+  {
+   "file": "media/apps/01M623WDVHEVN1RFYH7JS5TD2F/ppsygyaar94bxqac67-lg-2c8df91c.webp",
+   "position": 7,
+   "caption": "Bottom sheet asking to accept terms, residency and agreements with I accept and Cancel buttons."
+  },
+  {
+   "file": "media/apps/01M623WDVHEVN1RFYH7JS5TD2F/ppgett4ky5r7n6b36y-lg-49ff3cc8.webp",
+   "position": 8,
+   "caption": "Phone number entry for two-factor authentication with a disabled Continue button."
+  },
+  {
+   "file": "media/apps/01M623WDVHEVN1RFYH7JS5TD2F/ppyyacc4spnm8gy9xp-lg-3ca49e5b.webp",
+   "position": 9,
+   "caption": "Phone number entry for two-factor authentication with a filled field, Continue button and number pad."
+  },
+  {
+   "file": "media/apps/01M623WDVHEVN1RFYH7JS5TD2F/ppgs69dmp4mef6n6dp-lg-ace961a1.webp",
+   "position": 10,
+   "caption": "Empty six-digit verification code entry with resend code option, help link and number pad."
+  },
+  {
+   "file": "media/apps/01M623WDVHEVN1RFYH7JS5TD2F/ppmyv85y0j5zjzbz7v-lg-279b704d.webp",
+   "position": 11,
+   "caption": "Six-digit verification code filled in with an active Confirm button above the number pad."
+  },
+  {
+   "file": "media/apps/01M623WDVHEVN1RFYH7JS5TD2F/pprct2r5jjwjz1pyzm-lg-fe079ae6.webp",
+   "position": 12,
+   "caption": "Empty personal details form for legal first name, last name and date of birth with a security note."
+  },
+  {
+   "file": "media/apps/01M623WDVHEVN1RFYH7JS5TD2F/ppkhbqzz9hgp6pw3n3-lg-3c80b726.webp",
+   "position": 13,
+   "caption": "Personal details form filled with name and date of birth and an enabled Next button."
+  },
+  {
+   "file": "media/apps/01M623WDVHEVN1RFYH7JS5TD2F/ppwfe2x8pybvkb6z26-lg-0ace2549.webp",
+   "position": 14,
+   "caption": "Empty residential address form with address lines, city, state dropdown and zip code fields."
+  },
+  {
+   "file": "media/apps/01M623WDVHEVN1RFYH7JS5TD2F/pp5tqy0z5absxravx0-lg-9432b4fd.webp",
+   "position": 15,
+   "caption": "Residential address form with street address entered and a number pad open below."
+  },
+  {
+   "file": "media/apps/01M623WDVHEVN1RFYH7JS5TD2F/ppk2741366fdv68v3m-lg-9156a006.webp",
+   "position": 16,
+   "caption": "Address form filled with city, state and zip code above a number pad and Next button."
+  },
+  {
+   "file": "media/apps/01M623WDVHEVN1RFYH7JS5TD2F/ppctwfkwa88tbp1jfc-lg-f82efad5.webp",
+   "position": 17,
+   "caption": "Identity verification form asking for a Social Security number below a fingerprint and padlock illustration."
+  },
+  {
+   "file": "media/apps/01M623WDVHEVN1RFYH7JS5TD2F/ppfsnw1jgm77xtra4d-lg-b5786990.webp",
+   "position": 18,
+   "caption": "Social Security number form with a masked filled-in value and an enabled green Continue button."
+  },
+  {
+   "file": "media/apps/01M623WDVHEVN1RFYH7JS5TD2F/ppqcgz6sccbdc400fs-lg-a4080edd.webp",
+   "position": 19,
+   "caption": "Consent dialog authorizing SSN verification with I agree and No, I do not agree options."
+  },
+  {
+   "file": "media/apps/01M623WDVHEVN1RFYH7JS5TD2F/pp3vf7v9bhagy74q9y-lg-bfcbe3ff.webp",
+   "position": 20,
+   "caption": "Bank selection list with logos of major US banks, a bank search field and a manual connect link."
+  }
+ ]
+}

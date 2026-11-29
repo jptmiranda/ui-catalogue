@@ -1,0 +1,115 @@
+{
+ "id": "01M88AZGB0VQBMKBKNNB4WHFTA",
+ "slug": "apple-maps",
+ "name": "Apple Maps",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "map",
+  "charts",
+  "home"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/apple-maps",
+ "screens": [
+  {
+   "file": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp7cz3ftm7tpqfrrj7-lg-4b77b939.webp",
+   "position": 1,
+   "caption": "Grid map placeholder with a location alert and a bottom sheet for searching and saved places."
+  },
+  {
+   "file": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pphjbz7ytt06g3vkas-lg-b6f44652.webp",
+   "position": 2,
+   "caption": "Road map view with an alert banner and bottom sheet featuring search and quick place shortcuts."
+  },
+  {
+   "file": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppngrrqa1kpdk9bka4-lg-d47946c1.webp",
+   "position": 3,
+   "caption": "Map view showing streets and temperature widget alongside a bottom sheet for search and places."
+  },
+  {
+   "file": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppazw7ykd66s6x850z-lg-3ae60c7a.webp",
+   "position": 4,
+   "caption": "City street map showing points of interest, street names, and a floating search bar at the bottom."
+  },
+  {
+   "file": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppmgjxc51qdgh1abw1-lg-c3d12775.webp",
+   "position": 5,
+   "caption": "Overview map of the San Francisco Bay Area with water bodies, scale bar, and bottom search bar."
+  },
+  {
+   "file": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppvgjhkj5w3je0fgcv-lg-426af674.webp",
+   "position": 6,
+   "caption": "3D interactive globe view of North and South America against a starry space background."
+  },
+  {
+   "file": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp46wby3z679zbtvcf-lg-b98becb9.webp",
+   "position": 7,
+   "caption": "Expanded search sheet showing favorite places, recent search locations, and guide cards."
+  },
+  {
+   "file": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppeffm0j4z8ywtf342-lg-dbbfd5ad.webp",
+   "position": 8,
+   "caption": "Bottom sheet menu showing custom guides and action buttons to share or mark location."
+  },
+  {
+   "file": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppxjmsrs1g3jnt4tpf-lg-7da6b5c1.webp",
+   "position": 9,
+   "caption": "Expanded map search drawer featuring recent destinations, curated guide cards, and action shortcuts."
+  },
+  {
+   "file": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pptqhaf9ta9txfm5j8-lg-0fe2dfb8.webp",
+   "position": 10,
+   "caption": "Feature explanation sheet asking for route learning permissions with a route illustration."
+  },
+  {
+   "file": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppjh0csvmkdkrbv0p0-lg-01d6dfba.webp",
+   "position": 11,
+   "caption": "System permission dialog requesting access to preferred routes and predicted destinations."
+  },
+  {
+   "file": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppqrgezgbx7842eswe-lg-415b9b84.webp",
+   "position": 12,
+   "caption": "Split screen view showing street imagery above an interactive map with a viewing direction indicator."
+  },
+  {
+   "file": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pprw7y3gfh8swbx9pb-lg-de541850.webp",
+   "position": 13,
+   "caption": "Full-screen street view displaying panoramic road photography with street name and location details."
+  },
+  {
+   "file": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppyjpr8qb0d1jfh461-lg-d6838b1d.webp",
+   "position": 14,
+   "caption": "Street-level panoramic view with a navigation reticle circle indicating where to step forward."
+  },
+  {
+   "file": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp3dnspkkey6hzjd5a-lg-4d9d6f2e.webp",
+   "position": 15,
+   "caption": "Street-level view showing an intersection with augmented point-of-interest labels for nearby businesses."
+  },
+  {
+   "file": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppncpevdvhyq3759r2-lg-e594d6f4.webp",
+   "position": 16,
+   "caption": "Street imagery with location details sheet offering options to hide labels, share, or report an issue."
+  },
+  {
+   "file": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp3zdzynzj0wpspf9s-lg-d80bb1a4.webp",
+   "position": 17,
+   "caption": "Street imagery with an open bottom sheet showing an option to show labels."
+  },
+  {
+   "file": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppb1a86hf8k87fdpfn-lg-b7155831.webp",
+   "position": 18,
+   "caption": "Full-screen street imagery with minimal location title card at the bottom."
+  },
+  {
+   "file": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp7a76r26k9hbxm3cs-lg-af89d3b5.webp",
+   "position": 19,
+   "caption": "Report an issue sheet displaying location preview and a list of feedback categories."
+  },
+  {
+   "file": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppjh84rrbzgk9vvkyg-lg-d065eca0.webp",
+   "position": 20,
+   "caption": "Feedback input form with a text field, character limit, and open software keyboard."
+  }
+ ]
+}

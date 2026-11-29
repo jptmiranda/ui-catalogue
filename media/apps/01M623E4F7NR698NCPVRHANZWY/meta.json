@@ -1,0 +1,115 @@
+{
+ "id": "01M623E4F7NR698NCPVRHANZWY",
+ "slug": "pillowtalk",
+ "name": "pillowtalk",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "chat bot",
+  "progress",
+  "home"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/pillowtalk",
+ "screens": [
+  {
+   "file": "media/apps/01M623E4F7NR698NCPVRHANZWY/pppcc5rg6xdrjdmb06-lg-b1192253.webp",
+   "position": 1,
+   "caption": "Splash with a black blob logo and wordmark on a lime green background."
+  },
+  {
+   "file": "media/apps/01M623E4F7NR698NCPVRHANZWY/pp1wrpaqv4n26r8q83-lg-73c6f4d1.webp",
+   "position": 2,
+   "caption": "Intro carousel slide with a lime abstract lips illustration, terms checkbox and Continue with Apple button."
+  },
+  {
+   "file": "media/apps/01M623E4F7NR698NCPVRHANZWY/ppnywzt7k3sdr5ynd1-lg-30219335.webp",
+   "position": 3,
+   "caption": "Intro slide with purple and blue cloud speech bubbles about decoding texts, terms checkbox unchecked."
+  },
+  {
+   "file": "media/apps/01M623E4F7NR698NCPVRHANZWY/ppb513kf6rqtww9jb0-lg-3a6eac2c.webp",
+   "position": 4,
+   "caption": "Intro slide with speech bubble art, terms accepted and the Continue with Apple button now enabled."
+  },
+  {
+   "file": "media/apps/01M623E4F7NR698NCPVRHANZWY/ppmxej5c9mcfm9c42e-lg-aff34c95.webp",
+   "position": 5,
+   "caption": "Sign in with Apple sheet with name, share or hide email options and a Continue button."
+  },
+  {
+   "file": "media/apps/01M623E4F7NR698NCPVRHANZWY/ppmty7fbkdxkcageqc-lg-04394c96.webp",
+   "position": 6,
+   "caption": "Large purple \"congrats you are in\" message on lime green with a button to personalize."
+  },
+  {
+   "file": "media/apps/01M623E4F7NR698NCPVRHANZWY/pptdyp7fvyaeqqccnv-lg-2e764ad3.webp",
+   "position": 7,
+   "caption": "Name entry step with a progress bar, lime creature illustration, empty field and keyboard."
+  },
+  {
+   "file": "media/apps/01M623E4F7NR698NCPVRHANZWY/pp7k06t9qfb70yphgr-lg-ba5a29f1.webp",
+   "position": 8,
+   "caption": "Name entry step with \"Alex Smith\" typed, progress bar at 1 of 5 and an active next arrow."
+  },
+  {
+   "file": "media/apps/01M623E4F7NR698NCPVRHANZWY/ppm3z82e4xyj61jb6y-lg-cf8bd349.webp",
+   "position": 9,
+   "caption": "Birthday question with a playful flower illustration, a month-day-year wheel picker and a disabled next button."
+  },
+  {
+   "file": "media/apps/01M623E4F7NR698NCPVRHANZWY/pp19kbg5jmj48be38h-lg-a47825d7.webp",
+   "position": 10,
+   "caption": "Birthday question with a wheel picker set to February 18, 1995 and an enabled next button."
+  },
+  {
+   "file": "media/apps/01M623E4F7NR698NCPVRHANZWY/ppewpszmdbq7vr8zvh-lg-ea9f916b.webp",
+   "position": 11,
+   "caption": "Gender question with playful face illustration and a list of pill-shaped answer options, none selected."
+  },
+  {
+   "file": "media/apps/01M623E4F7NR698NCPVRHANZWY/pp9461rpytnemtbpzm-lg-16cea973.webp",
+   "position": 12,
+   "caption": "Gender question with the homeboi option highlighted in lime with a checkmark and next enabled."
+  },
+  {
+   "file": "media/apps/01M623E4F7NR698NCPVRHANZWY/ppr8y42f9nchj3xz2w-lg-a33f463c.webp",
+   "position": 13,
+   "caption": "Goals question listing pill-shaped options like stress less and sleep soundly, with a full progress bar."
+  },
+  {
+   "file": "media/apps/01M623E4F7NR698NCPVRHANZWY/ppyy6smzhyswze5gk0-lg-b10f1e2f.webp",
+   "position": 14,
+   "caption": "Goals question with three options checked in lime, including stress less and sleep soundly."
+  },
+  {
+   "file": "media/apps/01M623E4F7NR698NCPVRHANZWY/ppqb2642hhc1sz2pz5-lg-aefa9961.webp",
+   "position": 15,
+   "caption": "Reminder setup with morning, day and evening times, each with a toggle, and the day toggle on."
+  },
+  {
+   "file": "media/apps/01M623E4F7NR698NCPVRHANZWY/pps4qpsem6hfmpfa2e-lg-06a0102b.webp",
+   "position": 16,
+   "caption": "Reminder setup with day and evening toggles switched on and morning off, plus set up later option."
+  },
+  {
+   "file": "media/apps/01M623E4F7NR698NCPVRHANZWY/ppjkj8q4ysapfkv9vd-lg-e6f34856.webp",
+   "position": 17,
+   "caption": "Free trial timeline paywall with a user review, annual price with discount badge and continue button."
+  },
+  {
+   "file": "media/apps/01M623E4F7NR698NCPVRHANZWY/ppncpks37tyhzj0d6n-lg-d7c03c47.webp",
+   "position": 18,
+   "caption": "Full access unlocked message with a green checkmark badge, sparkles and a let's go button."
+  },
+  {
+   "file": "media/apps/01M623E4F7NR698NCPVRHANZWY/pp087mj1jq3a86cw2z-lg-cd04f778.webp",
+   "position": 19,
+   "caption": "Journal home with a blurred photo card greeting and type, voice and transcribe entry options."
+  },
+  {
+   "file": "media/apps/01M623E4F7NR698NCPVRHANZWY/pp632fcf8j695j7wqk-lg-9f250488.webp",
+   "position": 20,
+   "caption": "Fourteen-day free trial timeline paywall with a review card, discount badge and continue button."
+  }
+ ]
+}

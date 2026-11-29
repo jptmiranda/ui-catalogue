@@ -1,0 +1,115 @@
+{
+ "id": "01M5Z4FEEBD84DTPSDN8FVJYT2",
+ "slug": "neo-financial",
+ "name": "Neo Financial",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "account setup",
+  "payment method",
+  "dashboard"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/neo-financial",
+ "screens": [
+  {
+   "file": "media/apps/01M5Z4FEEBD84DTPSDN8FVJYT2/pp93krqba6836tw0kd-lg-d9b05acd.webp",
+   "position": 1,
+   "caption": "Minimalist black screen centered with the white brand logo."
+  },
+  {
+   "file": "media/apps/01M5Z4FEEBD84DTPSDN8FVJYT2/ppmaacbsegmyqkhqsx-lg-1f8ddc74.webp",
+   "position": 2,
+   "caption": "Welcome screen with brand logo and buttons to log in or create an account."
+  },
+  {
+   "file": "media/apps/01M5Z4FEEBD84DTPSDN8FVJYT2/pp3wmkktpat0pdt7zv-lg-be8c0c0a.webp",
+   "position": 3,
+   "caption": "Account signup form with email and password fields, promo code button, and legal terms."
+  },
+  {
+   "file": "media/apps/01M5Z4FEEBD84DTPSDN8FVJYT2/ppfpb7pvpzmqxgychm-lg-be57b38b.webp",
+   "position": 4,
+   "caption": "Signup form displaying a weak password validation error message and requirements."
+  },
+  {
+   "file": "media/apps/01M5Z4FEEBD84DTPSDN8FVJYT2/pp63rejqpbqynmcy4w-lg-c6753b0c.webp",
+   "position": 5,
+   "caption": "Signup form showing a medium password strength meter and tips to strengthen it."
+  },
+  {
+   "file": "media/apps/01M5Z4FEEBD84DTPSDN8FVJYT2/pp4k1hdn41k71d2y98-lg-46fffa4a.webp",
+   "position": 6,
+   "caption": "Signup form with a strong password indicator satisfied and an active continue button."
+  },
+  {
+   "file": "media/apps/01M5Z4FEEBD84DTPSDN8FVJYT2/ppm9vssaa19fracad6-lg-57989a35.webp",
+   "position": 7,
+   "caption": "Phone number entry step with country flag picker and numeric keypad visible."
+  },
+  {
+   "file": "media/apps/01M5Z4FEEBD84DTPSDN8FVJYT2/ppwnyb0afxvc2v6y68-lg-de66726d.webp",
+   "position": 8,
+   "caption": "Mobile number entry with input completed and next arrow button enabled."
+  },
+  {
+   "file": "media/apps/01M5Z4FEEBD84DTPSDN8FVJYT2/pp275na98hjf599989-lg-ea4f59fd.webp",
+   "position": 9,
+   "caption": "Six-digit verification code entry screen with a numeric keypad."
+  },
+  {
+   "file": "media/apps/01M5Z4FEEBD84DTPSDN8FVJYT2/ppdx9sb1kynsv4tc9b-lg-cb1f1b1f.webp",
+   "position": 10,
+   "caption": "Email confirmation prompt with an envelope illustration and open email button."
+  },
+  {
+   "file": "media/apps/01M5Z4FEEBD84DTPSDN8FVJYT2/ppph9w9scvyswdf6cv-lg-3c014cc8.webp",
+   "position": 11,
+   "caption": "Face ID login setup prompt with an illustration and enable button."
+  },
+  {
+   "file": "media/apps/01M5Z4FEEBD84DTPSDN8FVJYT2/ppszbsd50jmd522nfg-lg-38257e28.webp",
+   "position": 12,
+   "caption": "Home screen showing product discovery cards and a bottom navigation tab bar."
+  },
+  {
+   "file": "media/apps/01M5Z4FEEBD84DTPSDN8FVJYT2/pprq2dbpywbqc1yn1t-lg-a9c70783.webp",
+   "position": 13,
+   "caption": "Financial accounts home dashboard featuring product discovery cards for credit cards and accounts."
+  },
+  {
+   "file": "media/apps/01M5Z4FEEBD84DTPSDN8FVJYT2/ppzyk418y3nkzkgyqf-lg-20ab626e.webp",
+   "position": 14,
+   "caption": "Accounts feed showing a promotional carousel card for credit cards and rewards suggestions."
+  },
+  {
+   "file": "media/apps/01M5Z4FEEBD84DTPSDN8FVJYT2/pp9zavyd482a8kpqbd-lg-bdaf4d00.webp",
+   "position": 15,
+   "caption": "Accounts home feed featuring a chequing account cashback promo slide within the carousel."
+  },
+  {
+   "file": "media/apps/01M5Z4FEEBD84DTPSDN8FVJYT2/ppsywberwwznfc5rgh-lg-658f8bb7.webp",
+   "position": 16,
+   "caption": "Personalized account dashboard displaying cash totals, chequing, savings, and an action banner."
+  },
+  {
+   "file": "media/apps/01M5Z4FEEBD84DTPSDN8FVJYT2/pp41e0w94tfnrmtw23-lg-a7d8132e.webp",
+   "position": 17,
+   "caption": "Accounts overview showing active credit cards, cash balance list, and a referral promo banner."
+  },
+  {
+   "file": "media/apps/01M5Z4FEEBD84DTPSDN8FVJYT2/ppprvjtvtewdgrxzcp-lg-1b75c07c.webp",
+   "position": 18,
+   "caption": "Accounts screen featuring a prominent high-interest savings promotion card with a safe illustration."
+  },
+  {
+   "file": "media/apps/01M5Z4FEEBD84DTPSDN8FVJYT2/pp2k1ar0dgvzbpprsk-lg-c05a7b94.webp",
+   "position": 19,
+   "caption": "List of credit card options with perk summaries and category titles."
+  },
+  {
+   "file": "media/apps/01M5Z4FEEBD84DTPSDN8FVJYT2/ppfmm5fzaqh07kqgsz-lg-fd79a523.webp",
+   "position": 20,
+   "caption": "Credit card detail view displaying annual fee, income requirement, and card mockup."
+  }
+ ]
+}

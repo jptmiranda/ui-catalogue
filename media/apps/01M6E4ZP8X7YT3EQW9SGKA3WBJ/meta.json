@@ -1,0 +1,115 @@
+{
+ "id": "01M6E4ZP8X7YT3EQW9SGKA3WBJ",
+ "slug": "notion-web",
+ "name": "Notion",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "note detail",
+  "chat bot",
+  "comments"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/notion-web",
+ "screens": [
+  {
+   "file": "media/apps/01M6E4ZP8X7YT3EQW9SGKA3WBJ/pp0002vjct1qngdy8e-lg-500093aa.webp",
+   "position": 1,
+   "caption": "Product landing page introducing AI agents with headline, call-to-action buttons, and app mockup."
+  },
+  {
+   "file": "media/apps/01M6E4ZP8X7YT3EQW9SGKA3WBJ/pp07fn078xzn9md2mq-lg-5ce82516.webp",
+   "position": 2,
+   "caption": "Signup form with a work email input field and alternative third-party login buttons."
+  },
+  {
+   "file": "media/apps/01M6E4ZP8X7YT3EQW9SGKA3WBJ/pp89eev70tv9k83h9e-lg-472d494e.webp",
+   "position": 3,
+   "caption": "Signup form displaying a populated work email field ready for submission."
+  },
+  {
+   "file": "media/apps/01M6E4ZP8X7YT3EQW9SGKA3WBJ/ppvd3e4c8yr6bcrcwy-lg-b88cbba1.webp",
+   "position": 4,
+   "caption": "Email verification step showing an empty verification code input field and resend timer."
+  },
+  {
+   "file": "media/apps/01M6E4ZP8X7YT3EQW9SGKA3WBJ/ppaaszf08ar2bwjtnd-lg-32f36ecd.webp",
+   "position": 5,
+   "caption": "Verification code screen with a six-digit code entered into the input field."
+  },
+  {
+   "file": "media/apps/01M6E4ZP8X7YT3EQW9SGKA3WBJ/ppma9hcdrsbatbt3tk-lg-ca28fff9.webp",
+   "position": 6,
+   "caption": "Profile customization screen featuring an avatar placeholder, name input, and marketing checkbox."
+  },
+  {
+   "file": "media/apps/01M6E4ZP8X7YT3EQW9SGKA3WBJ/pp41jxbjpfn25sx4hs-lg-a50faa5e.webp",
+   "position": 7,
+   "caption": "Profile setup screen with an uploaded user photo avatar and entered name."
+  },
+  {
+   "file": "media/apps/01M6E4ZP8X7YT3EQW9SGKA3WBJ/ppxjfjsn2s3xr6evv6-lg-f2d3d02a.webp",
+   "position": 8,
+   "caption": "Workspace selection screen showing an invitation to join an existing team or create a new workspace."
+  },
+  {
+   "file": "media/apps/01M6E4ZP8X7YT3EQW9SGKA3WBJ/ppcmr8we8995yhmm83-lg-af60e7e8.webp",
+   "position": 9,
+   "caption": "Onboarding question asking how you want to use the app with work, personal, and school options."
+  },
+  {
+   "file": "media/apps/01M6E4ZP8X7YT3EQW9SGKA3WBJ/ppcszdrmm513h73grs-lg-1f951653.webp",
+   "position": 10,
+   "caption": "Loading popup reading \"Getting ready...\" over a team invitation form."
+  },
+  {
+   "file": "media/apps/01M6E4ZP8X7YT3EQW9SGKA3WBJ/pp3q7gbvwpx8yrpb32-lg-f8affcd0.webp",
+   "position": 11,
+   "caption": "Team member invitation step with email input fields and a link sharing option."
+  },
+  {
+   "file": "media/apps/01M6E4ZP8X7YT3EQW9SGKA3WBJ/ppn19b6w8046qhards-lg-f1205df3.webp",
+   "position": 12,
+   "caption": "Plan selection screen comparing Business trial and Free tier features."
+  },
+  {
+   "file": "media/apps/01M6E4ZP8X7YT3EQW9SGKA3WBJ/ppakcjag5nxks9xfm9-lg-a9e4965c.webp",
+   "position": 13,
+   "caption": "Prompt promoting the desktop app with an illustration and a download button."
+  },
+  {
+   "file": "media/apps/01M6E4ZP8X7YT3EQW9SGKA3WBJ/ppdrfe5zj5asxe5vpj-lg-52c6696d.webp",
+   "position": 14,
+   "caption": "Workspace welcome page showing onboarding checklist with an AI chat side panel."
+  },
+  {
+   "file": "media/apps/01M6E4ZP8X7YT3EQW9SGKA3WBJ/pp89hnct1f02va2zmt-lg-cce4ae52.webp",
+   "position": 15,
+   "caption": "Workspace welcome page with a sidebar navigation and a setup checklist document."
+  },
+  {
+   "file": "media/apps/01M6E4ZP8X7YT3EQW9SGKA3WBJ/ppm769qkw82cx6mesr-lg-c157c624.webp",
+   "position": 16,
+   "caption": "Team invitation form with email input fields and an option to copy an invite link."
+  },
+  {
+   "file": "media/apps/01M6E4ZP8X7YT3EQW9SGKA3WBJ/ppchpk4b0vp67ya213-lg-dfc281b9.webp",
+   "position": 17,
+   "caption": "Team invitation form showing a confirmation toast for copying the invite link."
+  },
+  {
+   "file": "media/apps/01M6E4ZP8X7YT3EQW9SGKA3WBJ/pphkp7236pqnxg767f-lg-eb794386.webp",
+   "position": 18,
+   "caption": "Free trial checkout form with business name, tax ID, and payment card details."
+  },
+  {
+   "file": "media/apps/01M6E4ZP8X7YT3EQW9SGKA3WBJ/pp7vvmdm2dh29tnkmw-lg-0779ed99.webp",
+   "position": 19,
+   "caption": "Billing form displaying a validation error message next to an unchecked terms box."
+  },
+  {
+   "file": "media/apps/01M6E4ZP8X7YT3EQW9SGKA3WBJ/ppmw6dptntfmj1vcch-lg-0cdb6dcc.webp",
+   "position": 20,
+   "caption": "Completed billing form with the subscription terms checkbox checked to start trial."
+  }
+ ]
+}

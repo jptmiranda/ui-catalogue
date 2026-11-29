@@ -1,0 +1,115 @@
+{
+ "id": "01M4ZYDG1R7T1PTTNJ8BA1EDBV",
+ "slug": "alltrails",
+ "name": "AllTrails",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "map",
+  "product detail",
+  "progress"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/alltrails",
+ "screens": [
+  {
+   "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppqys7k8zhvx6yhajg-lg-30f3ab7d.webp",
+   "position": 1,
+   "caption": "App splash screen displaying a green mountain logo on a dark background."
+  },
+  {
+   "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp2bqqeh01ne4gd69n-lg-e4885993.webp",
+   "position": 2,
+   "caption": "Sign-up or log-in landing screen with social authentication options and email sign-up."
+  },
+  {
+   "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp0ccacp1pfyv003dj-lg-e8fb13b7.webp",
+   "position": 3,
+   "caption": "Email input form for creating an account."
+  },
+  {
+   "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppd0t4fzmgy31jezya-lg-5db74589.webp",
+   "position": 4,
+   "caption": "Email address entered in the input field with on-screen keyboard visible."
+  },
+  {
+   "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp32kf9xjag1zh95mj-lg-4f915265.webp",
+   "position": 5,
+   "caption": "Password creation step with a step progress indicator."
+  },
+  {
+   "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppw5v74ee4c0k8n5cw-lg-df68baeb.webp",
+   "position": 6,
+   "caption": "Active password creation step with an enabled continue button."
+  },
+  {
+   "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp1srvb6q6gde3xh8w-lg-5dce243a.webp",
+   "position": 7,
+   "caption": "Name entry step with first and last name text fields and a progress bar."
+  },
+  {
+   "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp576fahsahc00s798-lg-1cc1a0e6.webp",
+   "position": 8,
+   "caption": "First and last name fields filled out with keyboard displayed and finish button active."
+  },
+  {
+   "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppjsnwdtaa4ma2xtdd-lg-72d8506b.webp",
+   "position": 9,
+   "caption": "Name entry screen with first and last name input fields and a software keyboard."
+  },
+  {
+   "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp29haskp7sadxta8z-lg-bc5f3b30.webp",
+   "position": 10,
+   "caption": "Subscription paywall presenting Peak and Plus annual plan options and feature comparisons."
+  },
+  {
+   "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp366zke6dk73ath91-lg-497502ec.webp",
+   "position": 11,
+   "caption": "Comparison table of subscription plan features with a free trial button."
+  },
+  {
+   "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppqr7wnctfae06w2a9-lg-2836900c.webp",
+   "position": 12,
+   "caption": "Subscription feature comparison screen overlaid with a centered circular loading indicator."
+  },
+  {
+   "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp91yn79bnk4qvv3ys-lg-d410d988.webp",
+   "position": 13,
+   "caption": "Minimal transition screen displaying the Peak brand logo and text."
+  },
+  {
+   "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppapx0gdggv6ebcv9z-lg-25ce66f3.webp",
+   "position": 14,
+   "caption": "White transition screen with a centered purple arrow icon."
+  },
+  {
+   "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp6hrt09fr9dkfpeee-lg-131f97cf.webp",
+   "position": 15,
+   "caption": "Welcome screen displaying the Peak logo and a welcome message."
+  },
+  {
+   "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppkq0cwvth5m8j990c-lg-c8239079.webp",
+   "position": 16,
+   "caption": "Explore feed layout placeholder with gray skeleton loader shapes."
+  },
+  {
+   "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppb29ya5gt2whj95yx-lg-8d7e0faf.webp",
+   "position": 17,
+   "caption": "Pop-up dialog announcing the free trial start with notification reminder options."
+  },
+  {
+   "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp4pn0kw0zhapwsrhc-lg-24dcf5a6.webp",
+   "position": 18,
+   "caption": "Feature overview list highlighting unlocked Peak membership benefits."
+  },
+  {
+   "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppmshh0950qc3pnvwk-lg-ea850a2c.webp",
+   "position": 19,
+   "caption": "Trail explore feed showing cards with photos, route stats, category filter chips, and search bar."
+  },
+  {
+   "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppcv1ct8p9a5p8bybr-lg-c6dc441e.webp",
+   "position": 20,
+   "caption": "Explore feed featuring a promotional banner for a premium subscription alongside trail cards."
+  }
+ ]
+}

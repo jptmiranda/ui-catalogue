@@ -1,0 +1,115 @@
+{
+ "id": "01M5Z6JA6SVQA4MR8FDN4WYQSB",
+ "slug": "chime",
+ "name": "Chime",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "account setup",
+  "verification",
+  "payment method"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/chime",
+ "screens": [
+  {
+   "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppwddkan4phjq1hahj-lg-c246c29f.webp",
+   "position": 1,
+   "caption": "App logo centered on a dark green background."
+  },
+  {
+   "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppn5edsvfkq8j7f4nk-lg-cebf45b6.webp",
+   "position": 2,
+   "caption": "Welcome screen showcasing credit and debit cards with buttons to sign up or log in."
+  },
+  {
+   "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppkh89v1pxyvmh95x3-lg-9434873f.webp",
+   "position": 3,
+   "caption": "Feature intro screen highlighting peer-to-peer payments with sign up and log in options."
+  },
+  {
+   "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp5tj8a74z205p69yv-lg-c4068896.webp",
+   "position": 4,
+   "caption": "Account setup step to enter legal first name, last name, and email address."
+  },
+  {
+   "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppk99mjg7frek50qy8-lg-1fdad7a7.webp",
+   "position": 5,
+   "caption": "Completed name and email input form with an active Next button during account creation."
+  },
+  {
+   "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppeh31ze0nesf06602-lg-5204b866.webp",
+   "position": 6,
+   "caption": "Phone number input screen with legal consent text and an inactive Next button."
+  },
+  {
+   "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppccmzf3zx1g5h5mtt-lg-6e04de9e.webp",
+   "position": 7,
+   "caption": "Mobile phone entry screen with a filled number and an active confirmation button."
+  },
+  {
+   "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppd2qwtwmjk5v5t9fh-lg-8032536f.webp",
+   "position": 8,
+   "caption": "SMS verification code entry screen with a resend countdown timer."
+  },
+  {
+   "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppkmjty9b167dbmvny-lg-a9832f9c.webp",
+   "position": 9,
+   "caption": "SMS verification code input field with a countdown timer to resend."
+  },
+  {
+   "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp72rn0vazne5pf87n-lg-72005205.webp",
+   "position": 10,
+   "caption": "Card offer screen highlighting benefits like fee-free banking alongside a card preview."
+  },
+  {
+   "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppdg7h2n7j4rtst0k0-lg-e5831652.webp",
+   "position": 11,
+   "caption": "Bottom sheet overlay displaying a card preview with color options to customize the card."
+  },
+  {
+   "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp1evwthmfv2v7zbjk-lg-784d2292.webp",
+   "position": 12,
+   "caption": "Password creation screen with a text field and character requirement guidelines."
+  },
+  {
+   "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pprb1vnqjt54nr700b-lg-cac8f7e6.webp",
+   "position": 13,
+   "caption": "Password creation screen showing typed characters, a weak strength bar, and guidance."
+  },
+  {
+   "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppm8ypb18by5rpaa8k-lg-62ed4ee6.webp",
+   "position": 14,
+   "caption": "Password creation screen showing a strong password strength indicator and active next button."
+  },
+  {
+   "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppq0ceg1p95e6fhfx8-lg-52fd6a4d.webp",
+   "position": 15,
+   "caption": "Employment and income details form featuring expandable question fields."
+  },
+  {
+   "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppagxjme9xre3pj62n-lg-501fd356.webp",
+   "position": 16,
+   "caption": "Expanded dropdown menu showing income source options on an account setup form."
+  },
+  {
+   "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pppgn34vqnafc5qaz5-lg-7a04b0ff.webp",
+   "position": 17,
+   "caption": "Dropdown selections for income source, occupation, annual income range, and referral source."
+  },
+  {
+   "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp9wa1jawt6fn0vswy-lg-49c65365.webp",
+   "position": 18,
+   "caption": "Loading screen with a padlock illustration displaying an account security message."
+  },
+  {
+   "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppywqvnw0e4r66jn7h-lg-b8cda9a6.webp",
+   "position": 19,
+   "caption": "Form with empty fields to enter and confirm Social Security Number for identity check."
+  },
+  {
+   "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppvtja9thrj16wj763-lg-d2572bac.webp",
+   "position": 20,
+   "caption": "Masked entry fields for Social Security Number confirmation with an enabled agree button."
+  }
+ ]
+}

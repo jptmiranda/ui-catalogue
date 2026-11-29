@@ -1,0 +1,115 @@
+{
+ "id": "01M5Z6AY7TANGM6PQ5A3DKM5W0",
+ "slug": "apple-fitness",
+ "name": "Apple Fitness",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "dashboard",
+  "progress",
+  "home"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/apple-fitness",
+ "screens": [
+  {
+   "file": "media/apps/01M5Z6AY7TANGM6PQ5A3DKM5W0/pp1zx1353me4d5440d-lg-6221a031.webp",
+   "position": 1,
+   "caption": "Welcome screen outlining key features of the app with an action button."
+  },
+  {
+   "file": "media/apps/01M5Z6AY7TANGM6PQ5A3DKM5W0/pp6xrp46ya4ek41c4g-lg-9da28669.webp",
+   "position": 2,
+   "caption": "Form for entering personal health details such as birth date, sex, height, and weight."
+  },
+  {
+   "file": "media/apps/01M5Z6AY7TANGM6PQ5A3DKM5W0/ppht4t3ewr24sqczzx-lg-670b9338.webp",
+   "position": 3,
+   "caption": "Daily calorie burn goal setup with activity level selector and stepper controls."
+  },
+  {
+   "file": "media/apps/01M5Z6AY7TANGM6PQ5A3DKM5W0/pp3hnk8n8ba349d2ht-lg-a9ad8412.webp",
+   "position": 4,
+   "caption": "Daily move goal configuration showing moderate calorie target with plus and minus adjustments."
+  },
+  {
+   "file": "media/apps/01M5Z6AY7TANGM6PQ5A3DKM5W0/ppjmbftwhc2z4arn5h-lg-f6b3acd5.webp",
+   "position": 5,
+   "caption": "Notification prompt explaining motivational alerts with a preview mockup."
+  },
+  {
+   "file": "media/apps/01M5Z6AY7TANGM6PQ5A3DKM5W0/ppyvys35rpv5xgbyms-lg-cfca9a27.webp",
+   "position": 6,
+   "caption": "Activity summary dashboard featuring a customizable summary banner and daily metrics."
+  },
+  {
+   "file": "media/apps/01M5Z6AY7TANGM6PQ5A3DKM5W0/ppv0a83xy0znn4w2y0-lg-543e79bb.webp",
+   "position": 7,
+   "caption": "Activity dashboard displaying rings, step count bar charts, workout sessions, and awards."
+  },
+  {
+   "file": "media/apps/01M5Z6AY7TANGM6PQ5A3DKM5W0/ppysa2zb1tek64tsy1-lg-e6fb8f82.webp",
+   "position": 8,
+   "caption": "Lower section of activity dashboard showing fitness trends, awards, and summary edit controls."
+  },
+  {
+   "file": "media/apps/01M5Z6AY7TANGM6PQ5A3DKM5W0/pp8757p6b8ybw3hz1q-lg-2870e961.webp",
+   "position": 9,
+   "caption": "Daily activity view displaying a paused Move ring, resume options, and basic step and distance metrics."
+  },
+  {
+   "file": "media/apps/01M5Z6AY7TANGM6PQ5A3DKM5W0/pppnh90rx69hmgnc0s-lg-461c3ddd.webp",
+   "position": 10,
+   "caption": "Daily Move ring details showing zero of 250 calories burned alongside an hourly calorie timeline chart."
+  },
+  {
+   "file": "media/apps/01M5Z6AY7TANGM6PQ5A3DKM5W0/ppw21wh3w1h4f1b0jd-lg-43837552.webp",
+   "position": 11,
+   "caption": "Past day Move detail displaying 46 calories burned on the ring with hourly burn spikes and total steps."
+  },
+  {
+   "file": "media/apps/01M5Z6AY7TANGM6PQ5A3DKM5W0/pppbtfk59v9gyyztq2-lg-d4d86c2c.webp",
+   "position": 12,
+   "caption": "Activity view scrolled down to show action buttons and a list of recommended third-party workout apps."
+  },
+  {
+   "file": "media/apps/01M5Z6AY7TANGM6PQ5A3DKM5W0/pp3npwqqd5crb576pk-lg-bad8043a.webp",
+   "position": 13,
+   "caption": "Move activity screen with a popover menu offering options to adjust today's goal or change the daily goal."
+  },
+  {
+   "file": "media/apps/01M5Z6AY7TANGM6PQ5A3DKM5W0/ppbe5f9fpc7jcap0ag-lg-ba42c387.webp",
+   "position": 14,
+   "caption": "Modal sheet to set a temporary Move goal for today with a stepper control displaying 250 calories per day."
+  },
+  {
+   "file": "media/apps/01M5Z6AY7TANGM6PQ5A3DKM5W0/ppzca2s43dfgpapse1-lg-64de44d2.webp",
+   "position": 15,
+   "caption": "Modal sheet with stepper adjusted to 300 calories per day for today's temporary Move goal."
+  },
+  {
+   "file": "media/apps/01M5Z6AY7TANGM6PQ5A3DKM5W0/pp9xkkncmztg4agsaz-lg-6ea6f4e5.webp",
+   "position": 16,
+   "caption": "Move activity summary updated with the new 300 calorie target shown on the ring tracker."
+  },
+  {
+   "file": "media/apps/01M5Z6AY7TANGM6PQ5A3DKM5W0/pp756mqhbte3tf8bcn-lg-fb00618b.webp",
+   "position": 17,
+   "caption": "Modal sheet with options to pause the Move ring for today, until Monday, until next month, or custom."
+  },
+  {
+   "file": "media/apps/01M5Z6AY7TANGM6PQ5A3DKM5W0/ppx8bmw64g4m48ak3x-lg-80fa0b61.webp",
+   "position": 18,
+   "caption": "Custom duration wheel picker to pause the activity ring for a selected number of days."
+  },
+  {
+   "file": "media/apps/01M5Z6AY7TANGM6PQ5A3DKM5W0/pp2evg4q8sc69gqq9j-lg-a32f47e4.webp",
+   "position": 19,
+   "caption": "Custom duration screen with two days selected on the picker to pause the Move ring."
+  },
+  {
+   "file": "media/apps/01M5Z6AY7TANGM6PQ5A3DKM5W0/pps6q4n51t7291wdtt-lg-288219da.webp",
+   "position": 20,
+   "caption": "Move summary detail screen displaying a paused ring status, resuming date, and activity stats."
+  }
+ ]
+}

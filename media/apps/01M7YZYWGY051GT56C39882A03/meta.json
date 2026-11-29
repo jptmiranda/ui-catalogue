@@ -1,0 +1,115 @@
+{
+ "id": "01M7YZYWGY051GT56C39882A03",
+ "slug": "spline",
+ "name": "Spline",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "canvas",
+  "media editor",
+  "comments"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/spline",
+ "screens": [
+  {
+   "file": "media/apps/01M7YZYWGY051GT56C39882A03/ppq1t75fsyqegbqwsk-lg-3c8016d9.webp",
+   "position": 1,
+   "caption": "Landing page with an interactive 3D scene and a call-to-action button to get started."
+  },
+  {
+   "file": "media/apps/01M7YZYWGY051GT56C39882A03/ppm2t9c0wc65bwf8cg-lg-2b6bad3c.webp",
+   "position": 2,
+   "caption": "Sign-in and sign-up form with a Google button and an email field."
+  },
+  {
+   "file": "media/apps/01M7YZYWGY051GT56C39882A03/ppv3cwzz80v3en1zz2-lg-53128fe1.webp",
+   "position": 3,
+   "caption": "Sign-up screen with an email address entered into the input field."
+  },
+  {
+   "file": "media/apps/01M7YZYWGY051GT56C39882A03/ppdb4c95b9anerj10r-lg-cb2ab11c.webp",
+   "position": 4,
+   "caption": "Verification step showing six code boxes and a sending code toast notification."
+  },
+  {
+   "file": "media/apps/01M7YZYWGY051GT56C39882A03/pp84fvtgf6rpss9vv3-lg-44d5590c.webp",
+   "position": 5,
+   "caption": "Email code entry screen with six input slots and a resend code link."
+  },
+  {
+   "file": "media/apps/01M7YZYWGY051GT56C39882A03/ppf7ymknmcxxwb02zk-lg-3f52b3b2.webp",
+   "position": 6,
+   "caption": "Verification screen with a six-digit code entered and a loading indicator."
+  },
+  {
+   "file": "media/apps/01M7YZYWGY051GT56C39882A03/ppcw25bktethsbve2k-lg-c10239f0.webp",
+   "position": 7,
+   "caption": "Name entry screen during onboarding with a progress indicator below."
+  },
+  {
+   "file": "media/apps/01M7YZYWGY051GT56C39882A03/ppahd448j211e1z0x6-lg-3027473b.webp",
+   "position": 8,
+   "caption": "Account setup screen with full name entered and an active Next button."
+  },
+  {
+   "file": "media/apps/01M7YZYWGY051GT56C39882A03/ppx91qvjqgc21wq8ex-lg-39c042c6.webp",
+   "position": 9,
+   "caption": "Question asking what the user will use the tool for with selectable radio button options."
+  },
+  {
+   "file": "media/apps/01M7YZYWGY051GT56C39882A03/pp0enn1jhrzvw5pwtn-lg-f2011d0b.webp",
+   "position": 10,
+   "caption": "Question asking what the user will use the tool for with Work selected."
+  },
+  {
+   "file": "media/apps/01M7YZYWGY051GT56C39882A03/ppp88ckar5gsqdv7hf-lg-085475de.webp",
+   "position": 11,
+   "caption": "Onboarding form with dropdown menus to select occupation and role description."
+  },
+  {
+   "file": "media/apps/01M7YZYWGY051GT56C39882A03/ppx1d3rh6mn3jeq46n-lg-321aa271.webp",
+   "position": 12,
+   "caption": "Onboarding form with selected occupation as Designer and Independent Freelancer."
+  },
+  {
+   "file": "media/apps/01M7YZYWGY051GT56C39882A03/ppkf0kqq7nyfr782ps-lg-5ff7f141.webp",
+   "position": 13,
+   "caption": "Team invitation screen with input fields to enter email addresses."
+  },
+  {
+   "file": "media/apps/01M7YZYWGY051GT56C39882A03/ppq5256z6b8y4ahesq-lg-efd59a26.webp",
+   "position": 14,
+   "caption": "Survey question asking about prior 3D tool experience with radio buttons and a dropdown."
+  },
+  {
+   "file": "media/apps/01M7YZYWGY051GT56C39882A03/pp21xgzvae2ejt4a5t-lg-75e1a633.webp",
+   "position": 15,
+   "caption": "Newsletter opt-in prompt with radio buttons to receive news and updates."
+  },
+  {
+   "file": "media/apps/01M7YZYWGY051GT56C39882A03/pp1z5yfem0tszs60de-lg-a8951c4e.webp",
+   "position": 16,
+   "caption": "Subscription upgrade modal over the dashboard offering plans and listing premium features."
+  },
+  {
+   "file": "media/apps/01M7YZYWGY051GT56C39882A03/ppr2a7qs96bh1fv550-lg-5a46a073.webp",
+   "position": 17,
+   "caption": "Subscription modal with plan selection between Super and Super Team, billing toggle, and feature list."
+  },
+  {
+   "file": "media/apps/01M7YZYWGY051GT56C39882A03/ppfvjm43zmrvejct29-lg-c7fa520c.webp",
+   "position": 18,
+   "caption": "Payment information modal with credit card details and billing address input fields."
+  },
+  {
+   "file": "media/apps/01M7YZYWGY051GT56C39882A03/pp995mgcxdjw8ge26r-lg-6b153154.webp",
+   "position": 19,
+   "caption": "Filled payment information form displaying masked credit card and completed address details."
+  },
+  {
+   "file": "media/apps/01M7YZYWGY051GT56C39882A03/ppfa35cxhv6v2ww1xb-lg-0b5d1c72.webp",
+   "position": 20,
+   "caption": "Subscription review modal displaying billing frequency, order summary total, and payment method."
+  }
+ ]
+}

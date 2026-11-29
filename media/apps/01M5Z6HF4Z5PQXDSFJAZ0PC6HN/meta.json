@@ -1,0 +1,115 @@
+{
+ "id": "01M5Z6HF4Z5PQXDSFJAZ0PC6HN",
+ "slug": "whatsapp",
+ "name": "WhatsApp",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "chat detail",
+  "media editor",
+  "call"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/whatsapp",
+ "screens": [
+  {
+   "file": "media/apps/01M5Z6HF4Z5PQXDSFJAZ0PC6HN/pp6xrhby78eat7twp6-lg-e581f485.webp",
+   "position": 1,
+   "caption": "App launch splash screen with centered logo icon and parent company branding at the bottom."
+  },
+  {
+   "file": "media/apps/01M5Z6HF4Z5PQXDSFJAZ0PC6HN/pp91wt6yz7vgdgzegs-lg-5ec9d049.webp",
+   "position": 2,
+   "caption": "Welcome screen displaying app logo, terms and privacy policy statement, and a continue button."
+  },
+  {
+   "file": "media/apps/01M5Z6HF4Z5PQXDSFJAZ0PC6HN/pp86jsp52nhhj8b8w3-lg-fa08dd2e.webp",
+   "position": 3,
+   "caption": "Welcome screen featuring communication illustrations, legal terms text, and an acceptance button."
+  },
+  {
+   "file": "media/apps/01M5Z6HF4Z5PQXDSFJAZ0PC6HN/ppkxxxac46en8qrjgg-lg-42b52152.webp",
+   "position": 4,
+   "caption": "Phone number entry form with country selection, blank input field, and numeric keyboard."
+  },
+  {
+   "file": "media/apps/01M5Z6HF4Z5PQXDSFJAZ0PC6HN/ppbce5cd05fgbr7mgm-lg-2aaaaacb.webp",
+   "position": 5,
+   "caption": "Phone number entry screen filled with a mobile number and an active Next button above the keyboard."
+  },
+  {
+   "file": "media/apps/01M5Z6HF4Z5PQXDSFJAZ0PC6HN/ppbwn9v3qm4ppyapbh-lg-4c07c742.webp",
+   "position": 6,
+   "caption": "Loading screen with an activity spinner and text indicating credentials are being retrieved."
+  },
+  {
+   "file": "media/apps/01M5Z6HF4Z5PQXDSFJAZ0PC6HN/pp1c4bgxqb2ecs651e-lg-7dfecafa.webp",
+   "position": 7,
+   "caption": "Confirmation prompt asking if the entered phone number is correct with Edit and Yes options."
+  },
+  {
+   "file": "media/apps/01M5Z6HF4Z5PQXDSFJAZ0PC6HN/pptjeyw7y2yyfqxgxy-lg-ee1f0c26.webp",
+   "position": 8,
+   "caption": "Birth year selection screen with a scrollable wheel picker and an explanation of age requirement."
+  },
+  {
+   "file": "media/apps/01M5Z6HF4Z5PQXDSFJAZ0PC6HN/ppw229b3ma5xb12x0g-lg-5df67645.webp",
+   "position": 9,
+   "caption": "Birth year selection screen with a scrollable wheel picker and a next button."
+  },
+  {
+   "file": "media/apps/01M5Z6HF4Z5PQXDSFJAZ0PC6HN/ppwqc7fx8064pvn0g1-lg-359a858e.webp",
+   "position": 10,
+   "caption": "Profile setup screen with an avatar upload placeholder, name input field, and keyboard."
+  },
+  {
+   "file": "media/apps/01M5Z6HF4Z5PQXDSFJAZ0PC6HN/ppyr2znnpbg8shgw0p-lg-93004f90.webp",
+   "position": 11,
+   "caption": "Bottom sheet overlay with options to take a photo or choose an existing profile photo."
+  },
+  {
+   "file": "media/apps/01M5Z6HF4Z5PQXDSFJAZ0PC6HN/pp47zyy00j5ayegpgf-lg-828e8b9e.webp",
+   "position": 12,
+   "caption": "Photo cropping and scaling screen with a circular avatar guide and action buttons."
+  },
+  {
+   "file": "media/apps/01M5Z6HF4Z5PQXDSFJAZ0PC6HN/ppar1daagmp4f67891-lg-35bc8c86.webp",
+   "position": 13,
+   "caption": "Profile setup screen displaying selected photo, empty name input field, and keyboard."
+  },
+  {
+   "file": "media/apps/01M5Z6HF4Z5PQXDSFJAZ0PC6HN/ppgh9rhjhn86jpzhq8-lg-fc54b520.webp",
+   "position": 14,
+   "caption": "Profile setup screen with a profile photo, completed name field, and active done button."
+  },
+  {
+   "file": "media/apps/01M5Z6HF4Z5PQXDSFJAZ0PC6HN/ppgshvcmzbekt1n7c0-lg-df57c4c5.webp",
+   "position": 15,
+   "caption": "Phone number verification screen with dash inputs for entering a six-digit SMS code."
+  },
+  {
+   "file": "media/apps/01M5Z6HF4Z5PQXDSFJAZ0PC6HN/ppbhysa0bkr5q8a87g-lg-2801cd12.webp",
+   "position": 16,
+   "caption": "Loading screen displaying an activity spinner while validating the verification code."
+  },
+  {
+   "file": "media/apps/01M5Z6HF4Z5PQXDSFJAZ0PC6HN/pp3ht0162jvw93pv0r-lg-2ee98c0d.webp",
+   "position": 17,
+   "caption": "Loading screen checking for an iCloud chat backup during setup."
+  },
+  {
+   "file": "media/apps/01M5Z6HF4Z5PQXDSFJAZ0PC6HN/pp28wddw7b9fmz0d8c-lg-6e146a61.webp",
+   "position": 18,
+   "caption": "Backup recovery screen informing the user that no iCloud backup was found."
+  },
+  {
+   "file": "media/apps/01M5Z6HF4Z5PQXDSFJAZ0PC6HN/ppbjbk5a6z5y7jgmrg-lg-31345255.webp",
+   "position": 19,
+   "caption": "Empty chats tab with an illustration and call to action to start chatting."
+  },
+  {
+   "file": "media/apps/01M5Z6HF4Z5PQXDSFJAZ0PC6HN/ppthrn99kj7snbmjnc-lg-bca1b431.webp",
+   "position": 20,
+   "caption": "New chat menu with options to create groups, contacts, or communities, and a searchable contact list."
+  }
+ ]
+}

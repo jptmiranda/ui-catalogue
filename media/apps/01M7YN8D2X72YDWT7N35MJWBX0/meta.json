@@ -1,0 +1,115 @@
+{
+ "id": "01M7YN8D2X72YDWT7N35MJWBX0",
+ "slug": "gumroad",
+ "name": "Gumroad",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "dashboard",
+  "payment method",
+  "order detail"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/gumroad",
+ "screens": [
+  {
+   "file": "media/apps/01M7YN8D2X72YDWT7N35MJWBX0/ppa2fs98jmj474w2ta-lg-fc8ed76a.webp",
+   "position": 1,
+   "caption": "Landing page with headline, intro copy, call to action button, and creator artwork."
+  },
+  {
+   "file": "media/apps/01M7YN8D2X72YDWT7N35MJWBX0/ppa9dpe109195s3tw1-lg-e2cfe2cf.webp",
+   "position": 2,
+   "caption": "Sign up page with social login buttons, email and password fields, and colorful avatar artwork."
+  },
+  {
+   "file": "media/apps/01M7YN8D2X72YDWT7N35MJWBX0/ppkscaaadn1vsfpxqe-lg-c8b7cfc8.webp",
+   "position": 3,
+   "caption": "Sign up form populated with user email and a masked password."
+  },
+  {
+   "file": "media/apps/01M7YN8D2X72YDWT7N35MJWBX0/ppqm18yhmd8v6ph9ye-lg-f02fb491.webp",
+   "position": 4,
+   "caption": "Sign up form with filled credentials and a highlighted pink submission button."
+  },
+  {
+   "file": "media/apps/01M7YN8D2X72YDWT7N35MJWBX0/ppfkwjejbtsqwyvvcf-lg-1baa9295.webp",
+   "position": 5,
+   "caption": "Sign up form displaying a creating account loading state on the submit button."
+  },
+  {
+   "file": "media/apps/01M7YN8D2X72YDWT7N35MJWBX0/ppqvwfn5r4j1v46n7c-lg-a3398911.webp",
+   "position": 6,
+   "caption": "Settings page displaying an email confirmation alert banner, user details, and notification toggles."
+  },
+  {
+   "file": "media/apps/01M7YN8D2X72YDWT7N35MJWBX0/ppkd8yn2k76wphsm21-lg-4986eefb.webp",
+   "position": 7,
+   "caption": "Account settings screen with user details and notification preference toggle switches."
+  },
+  {
+   "file": "media/apps/01M7YN8D2X72YDWT7N35MJWBX0/ppbchcm0b8m57rw848-lg-92c3e304.webp",
+   "position": 8,
+   "caption": "Empty library view with an account confirmed banner, cartoon illustration, and discovery button."
+  },
+  {
+   "file": "media/apps/01M7YN8D2X72YDWT7N35MJWBX0/pppd81sr7gnsh0r5vv-lg-360dbb51.webp",
+   "position": 9,
+   "caption": "Empty library screen with a colorful banner encouraging users to discover digital products."
+  },
+  {
+   "file": "media/apps/01M7YN8D2X72YDWT7N35MJWBX0/ppth89ansjdsd2bpqz-lg-35693e73.webp",
+   "position": 10,
+   "caption": "Seller welcome screen featuring a getting started checklist and call to action to create a product."
+  },
+  {
+   "file": "media/apps/01M7YN8D2X72YDWT7N35MJWBX0/pp4s6av5xkt7qh0x58-lg-49f7ce2f.webp",
+   "position": 11,
+   "caption": "Welcome dashboard with seller onboarding checklist and user profile toggle in the navigation bar."
+  },
+  {
+   "file": "media/apps/01M7YN8D2X72YDWT7N35MJWBX0/pp4pz8qvfasrf5s3ny-lg-6627eeec.webp",
+   "position": 12,
+   "caption": "Creator dashboard with an open profile popup menu offering links to profile, affiliates, and logout."
+  },
+  {
+   "file": "media/apps/01M7YN8D2X72YDWT7N35MJWBX0/ppfwt60f3rhxkscajc-lg-5ad6a366.webp",
+   "position": 13,
+   "caption": "Creator home page with a welcome banner, getting started checklist, and an empty activity section."
+  },
+  {
+   "file": "media/apps/01M7YN8D2X72YDWT7N35MJWBX0/ppt64g97cvte1y9yxy-lg-4882ecf4.webp",
+   "position": 14,
+   "caption": "Creator home screen showing checklist progress, an empty best-selling products area, and activity feed."
+  },
+  {
+   "file": "media/apps/01M7YN8D2X72YDWT7N35MJWBX0/ppgmxztm7ehn5qpgvt-lg-699e1b51.webp",
+   "position": 15,
+   "caption": "Creator dashboard displaying checklist progress, best-selling products table, and real-time activity log."
+  },
+  {
+   "file": "media/apps/01M7YN8D2X72YDWT7N35MJWBX0/ppznn2995f8f1m7ke2-lg-652881a5.webp",
+   "position": 16,
+   "caption": "Sales overview dashboard listing top-performing digital products and an extended recent activity feed."
+  },
+  {
+   "file": "media/apps/01M7YN8D2X72YDWT7N35MJWBX0/ppe34npc9hnmybvwvn-lg-eb37a1b5.webp",
+   "position": 17,
+   "caption": "Product creation form with name field, product type selection tiles, and price entry."
+  },
+  {
+   "file": "media/apps/01M7YN8D2X72YDWT7N35MJWBX0/pp259fnrtn14dckk0m-lg-23ca2544.webp",
+   "position": 18,
+   "caption": "Product creation form with entered product name and selectable product type cards."
+  },
+  {
+   "file": "media/apps/01M7YN8D2X72YDWT7N35MJWBX0/ppf1qw073yyt94w69j-lg-511b6a78.webp",
+   "position": 19,
+   "caption": "Product creation form with e-book type selected among product category tiles."
+  },
+  {
+   "file": "media/apps/01M7YN8D2X72YDWT7N35MJWBX0/ppr6z76vdk5prj40nh-lg-34718747.webp",
+   "position": 20,
+   "caption": "Product creation form with completed name, e-book selection, and price input."
+  }
+ ]
+}

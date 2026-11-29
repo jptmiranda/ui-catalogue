@@ -1,0 +1,115 @@
+{
+ "id": "01M6242ASQNC6CC5W45S3VBW8V",
+ "slug": "craft-knuz",
+ "name": "Craft",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "note detail",
+  "home",
+  "reminder"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/craft-knuz",
+ "screens": [
+  {
+   "file": "media/apps/01M6242ASQNC6CC5W45S3VBW8V/ppaxd40pzdpe3q2vm1-lg-56645b96.webp",
+   "position": 1,
+   "caption": "Welcome page with user-written tagline quotes on cards with highlighted words and a Get Started button."
+  },
+  {
+   "file": "media/apps/01M6242ASQNC6CC5W45S3VBW8V/ppd5em6v14ygb18q33-lg-51d10366.webp",
+   "position": 2,
+   "caption": "Email entry with a Continue button plus Apple, Google, Microsoft and SSO sign-in options."
+  },
+  {
+   "file": "media/apps/01M6242ASQNC6CC5W45S3VBW8V/ppj0s1rxpcb3d54878-lg-daf69635.webp",
+   "position": 3,
+   "caption": "Email field being filled in with the keyboard open above social sign-in buttons."
+  },
+  {
+   "file": "media/apps/01M6242ASQNC6CC5W45S3VBW8V/ppf6j0ptk0nh3j5450-lg-8555b073.webp",
+   "position": 4,
+   "caption": "Empty six-digit email verification code field with a number pad and a spam folder hint."
+  },
+  {
+   "file": "media/apps/01M6242ASQNC6CC5W45S3VBW8V/ppkh4v7d6v8hs9ybft-lg-02b76151.webp",
+   "position": 5,
+   "caption": "Verification code partly entered with the keyboard suggesting a code autofilled from email."
+  },
+  {
+   "file": "media/apps/01M6242ASQNC6CC5W45S3VBW8V/ppkqd308s98t6natph-lg-2b1095da.webp",
+   "position": 6,
+   "caption": "Blurred blank page with a blue spinning loader in the centre while the account loads."
+  },
+  {
+   "file": "media/apps/01M6242ASQNC6CC5W45S3VBW8V/ppfnwkeq8b1k3kn49a-lg-5723e2b2.webp",
+   "position": 7,
+   "caption": "Name entry with empty first and last name fields, a disabled Continue button and the keyboard."
+  },
+  {
+   "file": "media/apps/01M6242ASQNC6CC5W45S3VBW8V/ppnab0rxnzhe7agkvw-lg-194b83c6.webp",
+   "position": 8,
+   "caption": "Name entry with first and last name filled in and an active blue Continue button."
+  },
+  {
+   "file": "media/apps/01M6242ASQNC6CC5W45S3VBW8V/ppf8kjdc6jmf2exgxw-lg-dbfa3770.webp",
+   "position": 9,
+   "caption": "Personalized greeting saying a quick guide to the basics follows, with a blue Get Started button."
+  },
+  {
+   "file": "media/apps/01M6242ASQNC6CC5W45S3VBW8V/ppxh9k7403t593xc5z-lg-b038e169.webp",
+   "position": 10,
+   "caption": "Interactive tutorial step asking the user to long press and drag a highlighted block to the top."
+  },
+  {
+   "file": "media/apps/01M6242ASQNC6CC5W45S3VBW8V/ppnxrwjtwj9s29w0wp-lg-bd1ee3ed.webp",
+   "position": 11,
+   "caption": "Tutorial block being dragged upward, lifted above its faded original position in the document."
+  },
+  {
+   "file": "media/apps/01M6242ASQNC6CC5W45S3VBW8V/pp2kjvw42e2ew08y1g-lg-6bb17b16.webp",
+   "position": 12,
+   "caption": "Tutorial step after the block was moved to the top, with a Reset link and an enabled Next button."
+  },
+  {
+   "file": "media/apps/01M6242ASQNC6CC5W45S3VBW8V/ppdqjba5mfcqxf7gz4-lg-862f6aeb.webp",
+   "position": 13,
+   "caption": "Easy Styling tutorial step asking the user to swipe on a block to change its style."
+  },
+  {
+   "file": "media/apps/01M6242ASQNC6CC5W45S3VBW8V/ppqc7ekz6d672321db-lg-49a26ec0.webp",
+   "position": 14,
+   "caption": "Selected tutorial block with a style panel of text types, list formats, Focus and Block options."
+  },
+  {
+   "file": "media/apps/01M6242ASQNC6CC5W45S3VBW8V/ppd0ppc23shbs8a9ps-lg-18ad8864.webp",
+   "position": 15,
+   "caption": "Tutorial block turned into a page block with preview, chosen in the open style panel."
+  },
+  {
+   "file": "media/apps/01M6242ASQNC6CC5W45S3VBW8V/pp02b7fwdy2ax0zxba-lg-da737148.webp",
+   "position": 16,
+   "caption": "Style panel with Page and Focus selected, adding a blue accent bar to the tutorial block."
+  },
+  {
+   "file": "media/apps/01M6242ASQNC6CC5W45S3VBW8V/ppj6r8p5wmd33jeb12-lg-746f7868.webp",
+   "position": 17,
+   "caption": "Styled page block with a blue focus bar after the styling task, with Reset and Next buttons."
+  },
+  {
+   "file": "media/apps/01M6242ASQNC6CC5W45S3VBW8V/ppatkqa7rwrv7nzkx4-lg-47894c07.webp",
+   "position": 18,
+   "caption": "Tutorial completion message reading \"That's it!\" with a short note and an Explore Craft button."
+  },
+  {
+   "file": "media/apps/01M6242ASQNC6CC5W45S3VBW8V/pp39a7er6d1qrbx1fs-lg-811326aa.webp",
+   "position": 19,
+   "caption": "Home page with a search bar, a row of document preview cards, doc links, a starred section and a bottom tab bar."
+  },
+  {
+   "file": "media/apps/01M6242ASQNC6CC5W45S3VBW8V/ppbhjheamk6yq041kb-lg-a87382c3.webp",
+   "position": 20,
+   "caption": "Home with document cards behind a floating quick-create prompt field and keyboard."
+  }
+ ]
+}

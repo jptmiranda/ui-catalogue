@@ -1,0 +1,115 @@
+{
+ "id": "01M89M4K9VPXAJNMJS0X5W66NF",
+ "slug": "apple-news",
+ "name": "Apple News",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "news feed",
+  "article detail",
+  "recipe detail"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/apple-news",
+ "screens": [
+  {
+   "file": "media/apps/01M89M4K9VPXAJNMJS0X5W66NF/ppypttyccgws2bn9n1-lg-02056f18.webp",
+   "position": 1,
+   "caption": "Welcome screen with the app logo, intro text, and a loading indicator."
+  },
+  {
+   "file": "media/apps/01M89M4K9VPXAJNMJS0X5W66NF/ppna83z8b5w2ez82vq-lg-19052230.webp",
+   "position": 2,
+   "caption": "Welcome screen with data privacy notice and a continue button."
+  },
+  {
+   "file": "media/apps/01M89M4K9VPXAJNMJS0X5W66NF/pp0tnxb44myq49zarn-lg-a340217d.webp",
+   "position": 3,
+   "caption": "Subscription promo overlay detailing benefits, monthly pricing, and a get started button."
+  },
+  {
+   "file": "media/apps/01M89M4K9VPXAJNMJS0X5W66NF/pp1cm11k3yb48rtqd2-lg-5458b42b.webp",
+   "position": 4,
+   "caption": "Main news feed with category filter chips, top story cards, and floating navigation bar."
+  },
+  {
+   "file": "media/apps/01M89M4K9VPXAJNMJS0X5W66NF/ppcx4ghb8cwjek8fn7-lg-1a4feca0.webp",
+   "position": 5,
+   "caption": "Subscription paywall screen with publication covers, feature checklist, and start button."
+  },
+  {
+   "file": "media/apps/01M89M4K9VPXAJNMJS0X5W66NF/ppb00pc6t7nc7fwzxn-lg-d073c99d.webp",
+   "position": 6,
+   "caption": "Subscriber edition feed featuring top stories, topic filter chips, and floating tab bar."
+  },
+  {
+   "file": "media/apps/01M89M4K9VPXAJNMJS0X5W66NF/ppsbv45cj0r6ztzjd4-lg-11fa8843.webp",
+   "position": 7,
+   "caption": "Today feed featuring category chips, a top story card with a photo, and latest news headlines."
+  },
+  {
+   "file": "media/apps/01M89M4K9VPXAJNMJS0X5W66NF/ppws8xrmvz22krhbdk-lg-ccae5027.webp",
+   "position": 8,
+   "caption": "Feed of news article cards with publication logos, headlines, bylines, and thumbnail photos."
+  },
+  {
+   "file": "media/apps/01M89M4K9VPXAJNMJS0X5W66NF/ppejtrtjc7wdhm93qv-lg-dc0d7f50.webp",
+   "position": 9,
+   "caption": "Subscriber perks banner and a list of narrated audio articles with play buttons."
+  },
+  {
+   "file": "media/apps/01M89M4K9VPXAJNMJS0X5W66NF/ppyaa0jja3p97yk18d-lg-56ee8ab1.webp",
+   "position": 10,
+   "caption": "Daily puzzles section presenting cards for Crossword Mini and Quartiles games."
+  },
+  {
+   "file": "media/apps/01M89M4K9VPXAJNMJS0X5W66NF/ppnwxxbfcwvccfpkhq-lg-5eff4e40.webp",
+   "position": 11,
+   "caption": "Ranked list of trending stories with numbered circular badges, publication sources, and titles."
+  },
+  {
+   "file": "media/apps/01M89M4K9VPXAJNMJS0X5W66NF/pp6c4153thyedgmyxm-lg-701297b0.webp",
+   "position": 12,
+   "caption": "Grid of recommended magazine issue covers with follow buttons beneath each title."
+  },
+  {
+   "file": "media/apps/01M89M4K9VPXAJNMJS0X5W66NF/ppy4xp1az7h05b276t-lg-9a413ab8.webp",
+   "position": 13,
+   "caption": "News article header with publisher logo, embedded video preview, and headline."
+  },
+  {
+   "file": "media/apps/01M89M4K9VPXAJNMJS0X5W66NF/ppk4e0w2akrcxxfv3q-lg-05bb8b8d.webp",
+   "position": 14,
+   "caption": "Article body text with bulleted briefing points and section headers."
+  },
+  {
+   "file": "media/apps/01M89M4K9VPXAJNMJS0X5W66NF/pp4mq1gxj5qw9v6j57-lg-3e33964f.webp",
+   "position": 15,
+   "caption": "Article section covering sports with headline, photo of celebrating team, and body copy."
+  },
+  {
+   "file": "media/apps/01M89M4K9VPXAJNMJS0X5W66NF/ppfpxtjbgqttqk760k-lg-647159b7.webp",
+   "position": 16,
+   "caption": "Article content with an embedded newsletter subscription card and graphics."
+  },
+  {
+   "file": "media/apps/01M89M4K9VPXAJNMJS0X5W66NF/pp8vf6q7tevdn1jrfj-lg-b4ea043f.webp",
+   "position": 17,
+   "caption": "Recommended reads section displaying cards with thumbnails, headlines, and publishers."
+  },
+  {
+   "file": "media/apps/01M89M4K9VPXAJNMJS0X5W66NF/ppfqj83ke15w3dycxe-lg-8457a2b3.webp",
+   "position": 18,
+   "caption": "News article with an embedded video player actively playing and showing controls."
+  },
+  {
+   "file": "media/apps/01M89M4K9VPXAJNMJS0X5W66NF/ppg85nx81z8r8vye20-lg-8267abeb.webp",
+   "position": 19,
+   "caption": "Video playing in an article with an open menu for playback speed and subtitles."
+  },
+  {
+   "file": "media/apps/01M89M4K9VPXAJNMJS0X5W66NF/ppr6cvs5hfr0w3cxtd-lg-b0ee2b5f.webp",
+   "position": 20,
+   "caption": "Video player with a menu showing playback speed options."
+  }
+ ]
+}

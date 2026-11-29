@@ -1,0 +1,115 @@
+{
+ "id": "01M676RREJE2SH8DCQ1NWM9R9Z",
+ "slug": "moonly",
+ "name": "Moonly",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "article detail",
+  "account setup",
+  "chat bot"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/moonly",
+ "screens": [
+  {
+   "file": "media/apps/01M676RREJE2SH8DCQ1NWM9R9Z/pp8071et77hr8mafgm-lg-b5b7225b.webp",
+   "position": 1,
+   "caption": "Splash with an orange crescent moon and a wordmark tagline reading your personal astrologer on dark background."
+  },
+  {
+   "file": "media/apps/01M676RREJE2SH8DCQ1NWM9R9Z/pp9a6m2s3892t2nmhd-lg-f34a643b.webp",
+   "position": 2,
+   "caption": "Welcome page with 3D-rendered feature cards, editor's choice and review badges, and a start button."
+  },
+  {
+   "file": "media/apps/01M676RREJE2SH8DCQ1NWM9R9Z/pp442ebnd57zfys74p-lg-1ad613b8.webp",
+   "position": 3,
+   "caption": "Gender identity question with three pronoun options, none selected yet."
+  },
+  {
+   "file": "media/apps/01M676RREJE2SH8DCQ1NWM9R9Z/pprjv5km1hckakmbx5-lg-8e826688.webp",
+   "position": 4,
+   "caption": "Gender identity question with the She / Her option selected by an orange radio."
+  },
+  {
+   "file": "media/apps/01M676RREJE2SH8DCQ1NWM9R9Z/pp8g4vkjnbz6ynpn0e-lg-3e4ebcdd.webp",
+   "position": 5,
+   "caption": "Feature intro for daily guidance with a hand-held phone mockup, floating 3D topic cards and a button."
+  },
+  {
+   "file": "media/apps/01M676RREJE2SH8DCQ1NWM9R9Z/ppa19bxdh3kpje0b99-lg-fbc3ccf4.webp",
+   "position": 6,
+   "caption": "Birthdate question with a scroll wheel picker, an explanation note and a disabled continue button."
+  },
+  {
+   "file": "media/apps/01M676RREJE2SH8DCQ1NWM9R9Z/pp02w9apm176m3gv1k-lg-03d13fdd.webp",
+   "position": 7,
+   "caption": "Birthdate wheel picker set to 18 February 1995 with an active continue button."
+  },
+  {
+   "file": "media/apps/01M676RREJE2SH8DCQ1NWM9R9Z/ppqt3598tx9zbrxkqd-lg-cf802d84.webp",
+   "position": 8,
+   "caption": "Birthplace question with an empty city field and the keyboard open."
+  },
+  {
+   "file": "media/apps/01M676RREJE2SH8DCQ1NWM9R9Z/pp0me7jgzm02a08vg4-lg-1c44dc00.webp",
+   "position": 9,
+   "caption": "Birthplace entry with typed city name, matching location suggestions and a keyboard."
+  },
+  {
+   "file": "media/apps/01M676RREJE2SH8DCQ1NWM9R9Z/ppassrgdnap4ktrskr-lg-8b519bde.webp",
+   "position": 10,
+   "caption": "Birthplace question with the selected city shown and a Continue button."
+  },
+  {
+   "file": "media/apps/01M676RREJE2SH8DCQ1NWM9R9Z/ppedjmv8t83gdzegg2-lg-7d6f779c.webp",
+   "position": 11,
+   "caption": "Birth time question with an hour, minute and AM/PM wheel picker plus Skip and Next buttons."
+  },
+  {
+   "file": "media/apps/01M676RREJE2SH8DCQ1NWM9R9Z/ppcre8tz10f92neqtj-lg-1968c160.webp",
+   "position": 12,
+   "caption": "Birth time wheel picker set to 9:00 AM with a note about approximate charts and Next button."
+  },
+  {
+   "file": "media/apps/01M676RREJE2SH8DCQ1NWM9R9Z/pp1an23byta4e9nhmy-lg-06bab61b.webp",
+   "position": 13,
+   "caption": "Loading panel with progress bar and 3D tree, heart and chain icons over a blurred time picker."
+  },
+  {
+   "file": "media/apps/01M676RREJE2SH8DCQ1NWM9R9Z/ppazk3szr3hjkmb311-lg-5c0ed9f9.webp",
+   "position": 14,
+   "caption": "Personalization progress with percentage bars, a 3D sun and planets, and a five-star user review card."
+  },
+  {
+   "file": "media/apps/01M676RREJE2SH8DCQ1NWM9R9Z/pp2gdy92gmem12kh0x-lg-b53c9f71.webp",
+   "position": 15,
+   "caption": "Before and after comparison cards showing life changes, with press logos and a Continue button."
+  },
+  {
+   "file": "media/apps/01M676RREJE2SH8DCQ1NWM9R9Z/pptmxfwm11gh0h3jsf-lg-69d20d7e.webp",
+   "position": 16,
+   "caption": "Plus subscription paywall with meditation photo, weekly, annual and lifetime plans, and included features."
+  },
+  {
+   "file": "media/apps/01M676RREJE2SH8DCQ1NWM9R9Z/ppz9t8mgerc3atnrcz-lg-0f283c8b.webp",
+   "position": 17,
+   "caption": "Bottom sheet over the moon calendar home inviting the user to start a journey, with a fantasy tree illustration."
+  },
+  {
+   "file": "media/apps/01M676RREJE2SH8DCQ1NWM9R9Z/ppxw8j7h1k77e6ztm3-lg-ab5a4e25.webp",
+   "position": 18,
+   "caption": "Daily moon transits home with a week strip of moon phases, quick actions and a swipeable horoscope card."
+  },
+  {
+   "file": "media/apps/01M676RREJE2SH8DCQ1NWM9R9Z/ppndf54nmzacecekkj-lg-bed52dde.webp",
+   "position": 19,
+   "caption": "Subscription paywall over a meditating woman photo with weekly, annual and lifetime plans and a feature list."
+  },
+  {
+   "file": "media/apps/01M676RREJE2SH8DCQ1NWM9R9Z/pp9a1372c82z0pw9w4-lg-e5bd66c7.webp",
+   "position": 20,
+   "caption": "Paywall scrolled to included features, user count, press mentions and a five-star review above Continue."
+  }
+ ]
+}

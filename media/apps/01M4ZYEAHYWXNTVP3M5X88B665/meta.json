@@ -1,0 +1,115 @@
+{
+ "id": "01M4ZYEAHYWXNTVP3M5X88B665",
+ "slug": "apple-health",
+ "name": "Apple Health",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "dashboard",
+  "account setup",
+  "charts"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/apple-health",
+ "screens": [
+  {
+   "file": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp3gwgcr2e7j73b45j-lg-eb257439.webp",
+   "position": 1,
+   "caption": "Introductory welcome screen introducing health data tracking with an illustration and continue button."
+  },
+  {
+   "file": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppzvvbrt3bt9hp9me5-lg-1e65e83f.webp",
+   "position": 2,
+   "caption": "Privacy and security informational screen explaining encrypted health data with a lock illustration."
+  },
+  {
+   "file": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppwg3nc20m333wt3yn-lg-242c56d6.webp",
+   "position": 3,
+   "caption": "Profile setup form with personal health details and placeholder entries."
+  },
+  {
+   "file": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp053dktm8fk5h0gkp-lg-dd918e88.webp",
+   "position": 4,
+   "caption": "Profile setup form with personal health detail fields."
+  },
+  {
+   "file": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppc2gvn56cyh7xwy1f-lg-b3613b75.webp",
+   "position": 5,
+   "caption": "Completed profile details form showing filled personal information fields."
+  },
+  {
+   "file": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp78m8y8xz1rr1a12m-lg-4a472640.webp",
+   "position": 6,
+   "caption": "Notification settings screen with toggle switches for walking steadiness and trends."
+  },
+  {
+   "file": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppmy2nsf6emed8gpa0-lg-0489a9b2.webp",
+   "position": 7,
+   "caption": "System permission dialog prompt asking to allow push notifications."
+  },
+  {
+   "file": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppsk14qrd49srbcy05-lg-ca255458.webp",
+   "position": 8,
+   "caption": "Health summary dashboard displaying pinned step counts and health checklist card."
+  },
+  {
+   "file": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppc4wjfdb8pnrxtr02-lg-e0bf8ed1.webp",
+   "position": 9,
+   "caption": "Health summary dashboard showing pinned metrics including steps and walking steadiness."
+  },
+  {
+   "file": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppep8w457ex4agdjb3-lg-d8625282.webp",
+   "position": 10,
+   "caption": "Cards suggesting health features to set up like records, sleep tracking, and mood logging."
+  },
+  {
+   "file": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppcd17swd39t3400es-lg-9915d1ca.webp",
+   "position": 11,
+   "caption": "Feed cards recommending features like blood pressure logging and emotions tracking."
+  },
+  {
+   "file": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppgd0dkqmvt7gn5jam-lg-eb68ea20.webp",
+   "position": 12,
+   "caption": "Health articles section with illustrated article cards on hearing health and hypertension."
+  },
+  {
+   "file": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp2x8pfwqqwwqhf2a4-lg-20ec746a.webp",
+   "position": 13,
+   "caption": "Recommended third-party health apps list and featured article card."
+  },
+  {
+   "file": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pptnks4tzh5b3wfk4n-lg-e9761cef.webp",
+   "position": 14,
+   "caption": "Health checklist page showing inactive safety features such as Medical ID and Crash Detection."
+  },
+  {
+   "file": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppwszbfw0x8br4bkh0-lg-2cba05b6.webp",
+   "position": 15,
+   "caption": "Health checklist listing notification features and active Emergency SOS."
+  },
+  {
+   "file": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp0ahapcavtjv963ep-lg-26e467d8.webp",
+   "position": 16,
+   "caption": "Form fields for personal information including name, birthday, and primary language."
+  },
+  {
+   "file": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppgaxy8rztwsky8kz7-lg-8c845b43.webp",
+   "position": 17,
+   "caption": "Context menu options to take a photo or choose a photo for the profile."
+  },
+  {
+   "file": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppwm1ybhyd4yztq4gn-lg-796947b1.webp",
+   "position": 18,
+   "caption": "Full photo preview selection screen with cancel and choose buttons."
+  },
+  {
+   "file": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppvcp9e4jx33x4bt89-lg-3af23a1d.webp",
+   "position": 19,
+   "caption": "Form displaying the chosen profile avatar with personal details fields."
+  },
+  {
+   "file": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppj3s6dpkgf1h156z2-lg-ea5df9d1.webp",
+   "position": 20,
+   "caption": "Filled personal information form with name, date of birth, and language."
+  }
+ ]
+}

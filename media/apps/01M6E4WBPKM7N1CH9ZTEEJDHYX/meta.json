@@ -1,0 +1,115 @@
+{
+ "id": "01M6E4WBPKM7N1CH9ZTEEJDHYX",
+ "slug": "dovetail-web",
+ "name": "Dovetail",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "note detail",
+  "dashboard",
+  "charts"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/dovetail-web",
+ "screens": [
+  {
+   "file": "media/apps/01M6E4WBPKM7N1CH9ZTEEJDHYX/pp5dtpkm0n84spmhw9-lg-5fcf8d6c.webp",
+   "position": 1,
+   "caption": "Marketing landing page highlighting customer feedback features with calls to action and client logos."
+  },
+  {
+   "file": "media/apps/01M6E4WBPKM7N1CH9ZTEEJDHYX/pp9b9htbpkjxqh3pnt-lg-d2cbb513.webp",
+   "position": 2,
+   "caption": "Sign-up page with Google and Microsoft single sign-on buttons and an email address text field."
+  },
+  {
+   "file": "media/apps/01M6E4WBPKM7N1CH9ZTEEJDHYX/ppah5phj5s49c3ntd1-lg-57b6c021.webp",
+   "position": 3,
+   "caption": "Sign-up page with an entered email address and a submit button."
+  },
+  {
+   "file": "media/apps/01M6E4WBPKM7N1CH9ZTEEJDHYX/pphxvejeb4v6qvd67t-lg-9f1078eb.webp",
+   "position": 4,
+   "caption": "Verification screen with an input field for a six-digit code sent via email."
+  },
+  {
+   "file": "media/apps/01M6E4WBPKM7N1CH9ZTEEJDHYX/ppvmgdf72xkkej9vq9-lg-43ebce57.webp",
+   "position": 5,
+   "caption": "Verification screen with a six-digit code filled into the input field."
+  },
+  {
+   "file": "media/apps/01M6E4WBPKM7N1CH9ZTEEJDHYX/ppr236ahkdjbptfedr-lg-d77eb7ca.webp",
+   "position": 6,
+   "caption": "Account registration form prompting the user to create and set a password."
+  },
+  {
+   "file": "media/apps/01M6E4WBPKM7N1CH9ZTEEJDHYX/pp2y7wfdexmqn73xhr-lg-f27c6f0e.webp",
+   "position": 7,
+   "caption": "Password creation form with password complexity requirements displayed below the input field."
+  },
+  {
+   "file": "media/apps/01M6E4WBPKM7N1CH9ZTEEJDHYX/ppczjf6e9yrcapt5pb-lg-9fcecddd.webp",
+   "position": 8,
+   "caption": "Password creation form with requirements checklist and an unmasked password field."
+  },
+  {
+   "file": "media/apps/01M6E4WBPKM7N1CH9ZTEEJDHYX/ppajz15c7mnq35rzzs-lg-83466857.webp",
+   "position": 9,
+   "caption": "Password creation form with validation rules checklist and a sign up button."
+  },
+  {
+   "file": "media/apps/01M6E4WBPKM7N1CH9ZTEEJDHYX/ppvvc0ccyqc5eewbsh-lg-fd4aa843.webp",
+   "position": 10,
+   "caption": "Workspace setup form with fields for full name, role selection, and workspace name."
+  },
+  {
+   "file": "media/apps/01M6E4WBPKM7N1CH9ZTEEJDHYX/ppz921p1vk5j06bny3-lg-420facae.webp",
+   "position": 11,
+   "caption": "Workspace setup form with populated fields for product management role and workspace name."
+  },
+  {
+   "file": "media/apps/01M6E4WBPKM7N1CH9ZTEEJDHYX/pph7wzbh07ez7gneja-lg-6162fee4.webp",
+   "position": 12,
+   "caption": "Project data dashboard displaying customer interview response cards in a grid layout."
+  },
+  {
+   "file": "media/apps/01M6E4WBPKM7N1CH9ZTEEJDHYX/pp47vc4hbyyhxjn55w-lg-5aa49340.webp",
+   "position": 13,
+   "caption": "Project dashboard with an expanded sidebar navigation and an AI agent promotional card."
+  },
+  {
+   "file": "media/apps/01M6E4WBPKM7N1CH9ZTEEJDHYX/ppveecmtdy91jwpw6h-lg-bc9d6efa.webp",
+   "position": 14,
+   "caption": "Browse view listing workspace project folders in a data table alongside the sidebar."
+  },
+  {
+   "file": "media/apps/01M6E4WBPKM7N1CH9ZTEEJDHYX/ppynd89db389xpsawx-lg-96df3373.webp",
+   "position": 15,
+   "caption": "Workspace setup form with fields for full name, role selection, workspace name, and data hosting region."
+  },
+  {
+   "file": "media/apps/01M6E4WBPKM7N1CH9ZTEEJDHYX/pp1rdpsab3q45cs6ce-lg-8676d4b4.webp",
+   "position": 16,
+   "caption": "Open dropdown menu showing role options such as Design, Research, and Product management during onboarding."
+  },
+  {
+   "file": "media/apps/01M6E4WBPKM7N1CH9ZTEEJDHYX/ppp9nd8vyqwbmydjqb-lg-45ed5000.webp",
+   "position": 17,
+   "caption": "Workspace setup form with role selected as Product management before continuing."
+  },
+  {
+   "file": "media/apps/01M6E4WBPKM7N1CH9ZTEEJDHYX/ppvp67g6bpnps4f8z1-lg-3413da55.webp",
+   "position": 18,
+   "caption": "Choice screen presenting two feature paths, Channels and Projects, with descriptions and preview cards."
+  },
+  {
+   "file": "media/apps/01M6E4WBPKM7N1CH9ZTEEJDHYX/pp1tzc0ee0jtfzngwa-lg-a7e134ad.webp",
+   "position": 19,
+   "caption": "Onboarding dialog modal showcasing call and document insights with pagination dots and a continue button."
+  },
+  {
+   "file": "media/apps/01M6E4WBPKM7N1CH9ZTEEJDHYX/pp0eybj2y5rrq66874-lg-b9b42c6e.webp",
+   "position": 20,
+   "caption": "Onboarding dialog highlighting app integrations with connected service icons and an import data button."
+  }
+ ]
+}

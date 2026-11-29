@@ -1,0 +1,115 @@
+{
+ "id": "01M7WZSAPF2518AWTKH6N74Z2F",
+ "slug": "expedia-web",
+ "name": "Expedia",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "product detail",
+  "checkout",
+  "order detail"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/expedia-web",
+ "screens": [
+  {
+   "file": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppj3sv537d1zq0efb7-lg-b270276f.webp",
+   "position": 1,
+   "caption": "Travel booking homepage with service search tabs, destination input fields, and accommodation stay types."
+  },
+  {
+   "file": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppf43f3v85d0hfmq61-lg-0f516429.webp",
+   "position": 2,
+   "caption": "Homepage with an open rewards popover offering sign-in and member benefit information."
+  },
+  {
+   "file": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppbr5evx6s11ffyvk9-lg-62caa506.webp",
+   "position": 3,
+   "caption": "Sign-in or registration screen with a Google login option and an empty email input field."
+  },
+  {
+   "file": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp8w9p5e8bv7dgdnfs-lg-806f797e.webp",
+   "position": 4,
+   "caption": "Sign-in or registration form with an email address entered into the input field."
+  },
+  {
+   "file": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppy1jtythc01j51e9t-lg-37a80679.webp",
+   "position": 5,
+   "caption": "Sign-in screen displaying a loading spinner at the bottom while processing email input."
+  },
+  {
+   "file": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppg0pvzd7y88t2w6ck-lg-8debd32c.webp",
+   "position": 6,
+   "caption": "Email confirmation screen with a blank six-digit code text field and keep me signed in option."
+  },
+  {
+   "file": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp9gedft4h8nbrz76q-lg-7e991fd6.webp",
+   "position": 7,
+   "caption": "Email confirmation screen with a six-digit verification code filled into the input field."
+  },
+  {
+   "file": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp1anezws8zs10vszz-lg-a1573c76.webp",
+   "position": 8,
+   "caption": "Account completion screen explaining shared account access across family brand logos."
+  },
+  {
+   "file": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppwpayfk3ag9qrh2jp-lg-0b64e1ae.webp",
+   "position": 9,
+   "caption": "Name input form asking what name the user uses on their travel ID, with first and last name fields."
+  },
+  {
+   "file": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppf456atnvganh127c-lg-98a54b81.webp",
+   "position": 10,
+   "caption": "Completed travel ID name form with first and last name entered as Jamie and an active Continue button."
+  },
+  {
+   "file": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp6j67dpcq7wj6bgfz-lg-e138cf6d.webp",
+   "position": 11,
+   "caption": "Password creation form with an empty password input field and a disabled Create password button."
+  },
+  {
+   "file": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppaqf72n7wdv8bjb57-lg-68c0afbe.webp",
+   "position": 12,
+   "caption": "Password creation form displaying a weak password strength meter and a list of password criteria."
+  },
+  {
+   "file": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp8331qeeek87gswcw-lg-4f1df4cf.webp",
+   "position": 13,
+   "caption": "Password creation field with the password revealed as plain text and a weak strength indicator."
+  },
+  {
+   "file": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp7pfb00fvx3hq44j2-lg-32a2fa7a.webp",
+   "position": 14,
+   "caption": "Password creation form showing a very strong password strength rating with a green progress bar."
+  },
+  {
+   "file": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppg070z0ad417ea51v-lg-85d1baed.webp",
+   "position": 15,
+   "caption": "Welcome screen introducing One Key rewards and the Blue tier status for the new user."
+  },
+  {
+   "file": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppsm3198e72ymmmmgy-lg-a7933007.webp",
+   "position": 16,
+   "caption": "Homepage with a travel search widget and an overlay prompting to download the mobile app with a QR code."
+  },
+  {
+   "file": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp02qhx8394ycy4x19-lg-9df1a6ed.webp",
+   "position": 17,
+   "caption": "Travel search tool with category tabs, inputs for destination, dates, and guests, and stay type cards."
+  },
+  {
+   "file": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp7z2wmxw3984x5yxy-lg-cd1c0aed.webp",
+   "position": 18,
+   "caption": "Home screen showing an expanded Shop Travel dropdown navigation menu."
+  },
+  {
+   "file": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppc55k4rp5jmpwx4ye-lg-f5789efe.webp",
+   "position": 19,
+   "caption": "Promotional package bundle banner above a carousel of trending travel destinations."
+  },
+  {
+   "file": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp4crnqzwcv9yz3hfr-lg-281d4e04.webp",
+   "position": 20,
+   "caption": "Trending destinations carousel scrolled to show additional beach and vacation locations."
+  }
+ ]
+}

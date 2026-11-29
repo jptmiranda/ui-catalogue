@@ -1,0 +1,115 @@
+{
+ "id": "01M623ZSPBVXDVF6GDEZTDGAGN",
+ "slug": "fuse",
+ "name": "Fuse",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "verification",
+  "account setup",
+  "home"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/fuse",
+ "screens": [
+  {
+   "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppz07720js0xfegyg5-lg-9a9d2e8b.webp",
+   "position": 1,
+   "caption": "White abstract logo mark centered on a solid black background."
+  },
+  {
+   "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pper778zsn74x07kk6-lg-5d93dc17.webp",
+   "position": 2,
+   "caption": "Welcome page with rotating Earn, Spend, Invest words, blue gradient and Apple sign-in button."
+  },
+  {
+   "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppbn3yx1hgcp9sp948-lg-f05b9181.webp",
+   "position": 3,
+   "caption": "Welcome page with rotating Invest, Spend, Pay words over a blue gradient and Continue with Apple button."
+  },
+  {
+   "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pp2aaxm4yxzg7tzy4b-lg-c699b0c9.webp",
+   "position": 4,
+   "caption": "Wallet security step introducing a biometric Device Key with remaining 2FA and Recovery keys listed."
+  },
+  {
+   "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppbw3z07cfbw0tb0zd-lg-b029139a.webp",
+   "position": 5,
+   "caption": "Welcome page with scrolling Save, Earn, Spend, Invest words, blue gradient, and Apple sign-in button."
+  },
+  {
+   "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pppj5p4zvnhp5gfw83-lg-6a90e88d.webp",
+   "position": 6,
+   "caption": "Wallet security step for creating a 2FA Key stored in iCloud, with orange gradient header."
+  },
+  {
+   "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppcca9q182t90d0q33-lg-acfc7fc1.webp",
+   "position": 7,
+   "caption": "Recovery Key step with an email entry field and keyboard open."
+  },
+  {
+   "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppr52qthvcrcs90dzh-lg-fd3f03b8.webp",
+   "position": 8,
+   "caption": "Recovery Key step with purple gradient header after earlier Device and 2FA keys completed."
+  },
+  {
+   "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pp6m5s6e76hh2ytadm-lg-f015f036.webp",
+   "position": 9,
+   "caption": "Six-digit email code entry with empty boxes, resend timer and number pad."
+  },
+  {
+   "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppza1gs5z6qk7gaz8v-lg-29e91548.webp",
+   "position": 10,
+   "caption": "Six-digit code being entered with Gmail autofill suggestion above the number pad."
+  },
+  {
+   "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppe6v5cazyyzhxfv25-lg-abbd9ced.webp",
+   "position": 11,
+   "caption": "Recovery key step with a 6-digit email code filled in, resend timer, and purple gradient header."
+  },
+  {
+   "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppx335xwxa0nw8x9z7-lg-eab32089.webp",
+   "position": 12,
+   "caption": "Wallet setup checklist with device, 2FA and recovery keys done and a spinner on the final step."
+  },
+  {
+   "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pp1y34gr0sp0wgznzt-lg-56227cf3.webp",
+   "position": 13,
+   "caption": "Completed wallet setup checklist with a green check and a message that the wallet is ready."
+  },
+  {
+   "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppkt4apetayys4sa9z-lg-769f25ac.webp",
+   "position": 14,
+   "caption": "Bottom sheet saying five free transactions remain, with Got it and Get Fuse+ upgrade buttons."
+  },
+  {
+   "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppwbp4krhtnjg5gy15-lg-b10caf48.webp",
+   "position": 15,
+   "caption": "Bottom sheet saying five free transactions remain, with Got it and Get Fuse Plus buttons over a blurred wallet."
+  },
+  {
+   "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppqvtqtkmky1465yk9-lg-1cdab3c9.webp",
+   "position": 16,
+   "caption": "Empty wallet home with $0.00 balance, receive button, product tiles and a membership promo banner."
+  },
+  {
+   "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppwexssekr7mey4rkg-lg-7a3def97.webp",
+   "position": 17,
+   "caption": "Empty wallet home with $0.00 balance, Receive button, tiles for cash, investments, earn and card."
+  },
+  {
+   "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppr3c9qyjxhrfbgmpk-lg-082fd63a.webp",
+   "position": 18,
+   "caption": "Bottom sheet for choosing a 2FA key to recover a wallet, listing a Ledger option."
+  },
+  {
+   "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppp4vb7h3rv238qtrt-lg-f196a937.webp",
+   "position": 19,
+   "caption": "Dark membership page listing free transaction and off-ramp benefits with a deposit-to-join button."
+  },
+  {
+   "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppd9b3h3cmdjk8ymgs-lg-a9bfb13d.webp",
+   "position": 20,
+   "caption": "Wallet home with total balance, time range chart, cash, investments, earn and card tiles, and a promo banner."
+  }
+ ]
+}

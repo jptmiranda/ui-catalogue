@@ -1,0 +1,115 @@
+{
+ "id": "01M676A41NP959X5J3315HPBSM",
+ "slug": "pinterest-qd5d",
+ "name": "Pinterest",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "media editor",
+  "account setup",
+  "comments"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/pinterest-qd5d",
+ "screens": [
+  {
+   "file": "media/apps/01M676A41NP959X5J3315HPBSM/pp7724cbhjstjn3fbt-lg-949fce0c.webp",
+   "position": 1,
+   "caption": "Red circular logo centered on a plain white launch screen."
+  },
+  {
+   "file": "media/apps/01M676A41NP959X5J3315HPBSM/ppwmwvejr7y946dasr-lg-156f6f6d.webp",
+   "position": 2,
+   "caption": "Welcome page with a collage of lifestyle photos, a tagline and sign up and log in buttons."
+  },
+  {
+   "file": "media/apps/01M676A41NP959X5J3315HPBSM/ppftryykc7wxc5cb8p-lg-c81053d5.webp",
+   "position": 3,
+   "caption": "Empty email entry field with step dots, a disabled next button and the keyboard open."
+  },
+  {
+   "file": "media/apps/01M676A41NP959X5J3315HPBSM/pp9d3x32a7wp1vd3bx-lg-3ff28d5f.webp",
+   "position": 4,
+   "caption": "Email field filled in with an active red next button above the keyboard."
+  },
+  {
+   "file": "media/apps/01M676A41NP959X5J3315HPBSM/pptkbb5yzrqwce6xjy-lg-7f58a693.webp",
+   "position": 5,
+   "caption": "Password creation field with a show password icon, a hint and a disabled next button."
+  },
+  {
+   "file": "media/apps/01M676A41NP959X5J3315HPBSM/ppx3xnbvavxa9hdncz-lg-d7667774.webp",
+   "position": 6,
+   "caption": "Password field with a strength meter reading Lookin' good, password tips and a next button."
+  },
+  {
+   "file": "media/apps/01M676A41NP959X5J3315HPBSM/ppn8289n6gb7zz35vh-lg-d1a0cfd4.webp",
+   "position": 7,
+   "caption": "Name field being typed above a birthdate wheel picker with a note on why age is asked."
+  },
+  {
+   "file": "media/apps/01M676A41NP959X5J3315HPBSM/ppjfse3kcsswwvsmqf-lg-37e2fa80.webp",
+   "position": 8,
+   "caption": "Full name entered with an update button above a birthdate wheel picker and keyboard."
+  },
+  {
+   "file": "media/apps/01M676A41NP959X5J3315HPBSM/ppw4xjavbsht8s0vc1-lg-70d5d88a.webp",
+   "position": 9,
+   "caption": "Birthdate wheel picker under an editable name field with an Update button and the keyboard open."
+  },
+  {
+   "file": "media/apps/01M676A41NP959X5J3315HPBSM/pppx1e9hvgjx20jskj-lg-3b3eddde.webp",
+   "position": 10,
+   "caption": "Birthdate wheel picker with a greeting to the user, an age privacy note and a red Next button."
+  },
+  {
+   "file": "media/apps/01M676A41NP959X5J3315HPBSM/ppa41m874h6jg65vds-lg-6e0af252.webp",
+   "position": 11,
+   "caption": "Gender question with Female, Male and Specify another option buttons and step dots at the top."
+  },
+  {
+   "file": "media/apps/01M676A41NP959X5J3315HPBSM/pp1cvd4b3960esxr9r-lg-bb967ecf.webp",
+   "position": 12,
+   "caption": "Where do you live question with United States selected as country and a red Next button."
+  },
+  {
+   "file": "media/apps/01M676A41NP959X5J3315HPBSM/ppfzh1vtjg6x84jpxv-lg-0f0ff4c2.webp",
+   "position": 13,
+   "caption": "Alphabetical country and region list with native names and an A–Z index scrubber on the side."
+  },
+  {
+   "file": "media/apps/01M676A41NP959X5J3315HPBSM/pp44wrsfxgnk0jb0p0-lg-3a78b01f.webp",
+   "position": 14,
+   "caption": "Country list scrolled to the S section, with Saint Helena to Slovakia and an alphabet index on the side."
+  },
+  {
+   "file": "media/apps/01M676A41NP959X5J3315HPBSM/ppghykk7sqcfeagk8c-lg-530e1d01.webp",
+   "position": 15,
+   "caption": "Where do you live question with Singapore selected as country and a red Next button."
+  },
+  {
+   "file": "media/apps/01M676A41NP959X5J3315HPBSM/ppfp510m00yp1mtkjp-lg-f697b58b.webp",
+   "position": 16,
+   "caption": "Interest picker grid of photo tiles like Baking and Home decor, with checkmarks on the selected ones."
+  },
+  {
+   "file": "media/apps/01M676A41NP959X5J3315HPBSM/ppjtfygh4fcqj3kexw-lg-3d437266.webp",
+   "position": 17,
+   "caption": "Grid of photo interest tiles such as Cars, Tattoos and Plants, one checked, with a Next button."
+  },
+  {
+   "file": "media/apps/01M676A41NP959X5J3315HPBSM/ppns2jygayrc0kmz8j-lg-b4314ef5.webp",
+   "position": 18,
+   "caption": "Loading message reading Tuning your feed with a stack of photo cards and a red progress bar."
+  },
+  {
+   "file": "media/apps/01M676A41NP959X5J3315HPBSM/ppnpdwwzztxm2bj9s3-lg-143307e1.webp",
+   "position": 19,
+   "caption": "Masonry home feed of pins with a dismissible privacy notice banner and a Go to Settings button."
+  },
+  {
+   "file": "media/apps/01M676A41NP959X5J3315HPBSM/ppmpdmtb1c848wqa1f-lg-3b87bf34.webp",
+   "position": 20,
+   "caption": "Masonry grid of photo pins showing flowers, fashion and a teacup, with board tabs at the top."
+  }
+ ]
+}

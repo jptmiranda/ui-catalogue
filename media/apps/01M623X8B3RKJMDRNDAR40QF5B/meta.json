@@ -1,0 +1,115 @@
+{
+ "id": "01M623X8B3RKJMDRNDAR40QF5B",
+ "slug": "notion-rvpf",
+ "name": "Notion",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "note detail",
+  "chat bot",
+  "comments"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/notion-rvpf",
+ "screens": [
+  {
+   "file": "media/apps/01M623X8B3RKJMDRNDAR40QF5B/ppyt5pdk17nsxkngwe-lg-6bb95976.webp",
+   "position": 1,
+   "caption": "Splash screen displaying the brand logo centered on a plain white background."
+  },
+  {
+   "file": "media/apps/01M623X8B3RKJMDRNDAR40QF5B/pph4hncjsap21g69nx-lg-827161af.webp",
+   "position": 2,
+   "caption": "Sign-up options screen listing authentication providers like Google, Apple, Microsoft, SSO, and email."
+  },
+  {
+   "file": "media/apps/01M623X8B3RKJMDRNDAR40QF5B/ppq9z52x1dnrf61w3r-lg-dea4212e.webp",
+   "position": 3,
+   "caption": "Sign-up screen showing an empty email address field and a Continue button."
+  },
+  {
+   "file": "media/apps/01M623X8B3RKJMDRNDAR40QF5B/ppw8914j3k6qkqsp4t-lg-eb80a423.webp",
+   "position": 4,
+   "caption": "Sign-up screen with an email entered in the text field and an active Continue button."
+  },
+  {
+   "file": "media/apps/01M623X8B3RKJMDRNDAR40QF5B/pppzwcqptmgyaepgm3-lg-02dbbd2c.webp",
+   "position": 5,
+   "caption": "Sign-up screen showing a loading spinner on the disabled Continue button."
+  },
+  {
+   "file": "media/apps/01M623X8B3RKJMDRNDAR40QF5B/pp6qr5451bcrez8wgs-lg-13580eea.webp",
+   "position": 6,
+   "caption": "Sign-up screen showing an 'Offline.' error message below the Continue button."
+  },
+  {
+   "file": "media/apps/01M623X8B3RKJMDRNDAR40QF5B/ppp14tny4xkxgez3x8-lg-981df57b.webp",
+   "position": 7,
+   "caption": "Verification screen with an empty verification code input field and a resend timer."
+  },
+  {
+   "file": "media/apps/01M623X8B3RKJMDRNDAR40QF5B/pp1f8prm3xb25w8n4c-lg-1f367a23.webp",
+   "position": 8,
+   "caption": "Verification screen showing a 6-digit code entered into the verification code field."
+  },
+  {
+   "file": "media/apps/01M623X8B3RKJMDRNDAR40QF5B/ppsbw6qm33j616dmvb-lg-52aba9e1.webp",
+   "position": 9,
+   "caption": "Profile creation screen with photo upload, name input showing an error, and marketing consent checkbox."
+  },
+  {
+   "file": "media/apps/01M623X8B3RKJMDRNDAR40QF5B/ppm35y0bg27n4y6c65-lg-6bb9d09c.webp",
+   "position": 10,
+   "caption": "Profile creation screen with completed name input, updated avatar icon, and enabled next button."
+  },
+  {
+   "file": "media/apps/01M623X8B3RKJMDRNDAR40QF5B/ppdhqr35tfey1w16qb-lg-c6406fc1.webp",
+   "position": 11,
+   "caption": "Usage preference selection screen with options for work, personal life, and school."
+  },
+  {
+   "file": "media/apps/01M623X8B3RKJMDRNDAR40QF5B/ppbe1a75tqt9jb88pn-lg-5acdfa7e.webp",
+   "position": 12,
+   "caption": "Introductory tutorial screen showcasing the home tab interface with a preview mockup."
+  },
+  {
+   "file": "media/apps/01M623X8B3RKJMDRNDAR40QF5B/pp80yw6rzrybww5rs2-lg-684b662a.webp",
+   "position": 13,
+   "caption": "Feature intro screen highlighting cross-device sync with device illustrations and a get started button."
+  },
+  {
+   "file": "media/apps/01M623X8B3RKJMDRNDAR40QF5B/ppv0te2ek42gyppm41-lg-127ca138.webp",
+   "position": 14,
+   "caption": "Loading dialog displaying a spinner and getting ready message over the previous screen."
+  },
+  {
+   "file": "media/apps/01M623X8B3RKJMDRNDAR40QF5B/ppss7sh6d5k049vw2e-lg-1129cac4.webp",
+   "position": 15,
+   "caption": "Home screen featuring an AI meeting notes announcement banner and a list of private pages."
+  },
+  {
+   "file": "media/apps/01M623X8B3RKJMDRNDAR40QF5B/pp4w7j4kp15whqstbd-lg-b88582a1.webp",
+   "position": 16,
+   "caption": "Search interface with recently accessed pages grouped by date and a bottom search bar."
+  },
+  {
+   "file": "media/apps/01M623X8B3RKJMDRNDAR40QF5B/ppw2xqgxs3d5wxpm4q-lg-0bc0217c.webp",
+   "position": 17,
+   "caption": "Search results view listing matching pages for a query alongside an Ask AI option."
+  },
+  {
+   "file": "media/apps/01M623X8B3RKJMDRNDAR40QF5B/pprs0dvjnw8k8y8qp1-lg-28ca007c.webp",
+   "position": 18,
+   "caption": "Search screen showing recent pages with an open bottom sheet for filter options."
+  },
+  {
+   "file": "media/apps/01M623X8B3RKJMDRNDAR40QF5B/ppxkjybc044dapz9aq-lg-e1722e35.webp",
+   "position": 19,
+   "caption": "Sort bottom sheet over search results listing sorting criteria with radio buttons."
+  },
+  {
+   "file": "media/apps/01M623X8B3RKJMDRNDAR40QF5B/ppybh3xbch088pa6ej-lg-585edf9c.webp",
+   "position": 20,
+   "caption": "Filter options bottom sheet with updated sorting preference highlighted in blue."
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "id": "01M5Z6CMAFBMFYKYK492N64207",
+ "slug": "swiggy",
+ "name": "Swiggy",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "checkout",
+  "order detail",
+  "product detail"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/swiggy",
+ "screens": [
+  {
+   "file": "media/apps/01M5Z6CMAFBMFYKYK492N64207/pp1s21p2cd95rg078n-lg-e4491e98.webp",
+   "position": 1,
+   "caption": "App splash screen with a white location pin logo over an orange background."
+  },
+  {
+   "file": "media/apps/01M5Z6CMAFBMFYKYK492N64207/ppdbkw9jd5h54r4f7t-lg-121476b8.webp",
+   "position": 2,
+   "caption": "Phone number entry form with country code selector dropdown and keypad."
+  },
+  {
+   "file": "media/apps/01M5Z6CMAFBMFYKYK492N64207/ppzc4bcm07k9wj21sd-lg-2654774f.webp",
+   "position": 3,
+   "caption": "Country code list open beneath a phone number input field with numeric keypad."
+  },
+  {
+   "file": "media/apps/01M5Z6CMAFBMFYKYK492N64207/pp6jzf1ffh1hhm0bh4-lg-4356183f.webp",
+   "position": 4,
+   "caption": "Phone number entry input with selected country code and number keypad."
+  },
+  {
+   "file": "media/apps/01M5Z6CMAFBMFYKYK492N64207/pphm55n7s3g38d5ahe-lg-c9d33203.webp",
+   "position": 5,
+   "caption": "Phone number input populated with digits and an active continue button."
+  },
+  {
+   "file": "media/apps/01M5Z6CMAFBMFYKYK492N64207/ppfrmxz31qsr35se66-lg-191605e0.webp",
+   "position": 6,
+   "caption": "Six-digit verification code input screen with countdown timer and keypad."
+  },
+  {
+   "file": "media/apps/01M5Z6CMAFBMFYKYK492N64207/pp2435x8dfat9dght2-lg-1730dc74.webp",
+   "position": 7,
+   "caption": "Partially entered six-digit OTP verification code with resend options."
+  },
+  {
+   "file": "media/apps/01M5Z6CMAFBMFYKYK492N64207/ppa9aceq2hb8f1jh15-lg-bcdfb0e2.webp",
+   "position": 8,
+   "caption": "Completed OTP code screen showing an in-progress validation indicator."
+  },
+  {
+   "file": "media/apps/01M5Z6CMAFBMFYKYK492N64207/pp2r7vxf7m6512v3jt-lg-c72b8aec.webp",
+   "position": 9,
+   "caption": "Name entry step with a full name text field and an on-screen keyboard."
+  },
+  {
+   "file": "media/apps/01M5Z6CMAFBMFYKYK492N64207/pp1bck6m1wyh1r7yr9-lg-3f6d06ca.webp",
+   "position": 10,
+   "caption": "Name input field filled with Alex Smith above an active Continue button."
+  },
+  {
+   "file": "media/apps/01M5Z6CMAFBMFYKYK492N64207/ppcy1anv8z4chva0vz-lg-e3918106.webp",
+   "position": 11,
+   "caption": "Location selection with an address search bar, quick action tiles, and an empty address illustration."
+  },
+  {
+   "file": "media/apps/01M5Z6CMAFBMFYKYK492N64207/pptvcbnc07ggmpkyr6-lg-947f0583.webp",
+   "position": 12,
+   "caption": "Address search input field with an active keyboard to enter a location."
+  },
+  {
+   "file": "media/apps/01M5Z6CMAFBMFYKYK492N64207/pphavraybnkte61gvt-lg-e6dfb398.webp",
+   "position": 13,
+   "caption": "Search results list for Mumbai showing matching locations and stations."
+  },
+  {
+   "file": "media/apps/01M5Z6CMAFBMFYKYK492N64207/pppx6qdf11vc9m1672-lg-f2b991c3.webp",
+   "position": 14,
+   "caption": "Skeleton loading placeholders for the home screen under the selected location header."
+  },
+  {
+   "file": "media/apps/01M5Z6CMAFBMFYKYK492N64207/pp079dw5t1semwtc6g-lg-74482e21.webp",
+   "position": 15,
+   "caption": "Category exploration prompt overlay highlighting top service tabs with a Continue to Food button."
+  },
+  {
+   "file": "media/apps/01M5Z6CMAFBMFYKYK492N64207/pp5ezd1876qmztpg21-lg-18030184.webp",
+   "position": 16,
+   "caption": "Food delivery home page featuring category tabs, search bar, promotional banners, and food cards."
+  },
+  {
+   "file": "media/apps/01M5Z6CMAFBMFYKYK492N64207/pphfm9ckg9kvwvk85h-lg-927f2e05.webp",
+   "position": 17,
+   "caption": "Feature tooltip overlay highlighting food subcategories tab bar with an acknowledgement button."
+  },
+  {
+   "file": "media/apps/01M5Z6CMAFBMFYKYK492N64207/pps6f5m0jws5106424-lg-c686efa1.webp",
+   "position": 18,
+   "caption": "Food delivery offer zone showcasing top restaurant discounts, search bar, and service categories."
+  },
+  {
+   "file": "media/apps/01M5Z6CMAFBMFYKYK492N64207/ppryrwctzzkq9x5j53-lg-1af02211.webp",
+   "position": 19,
+   "caption": "Street food category view with mood-based food choices, deal filter chips, and search bar."
+  },
+  {
+   "file": "media/apps/01M5Z6CMAFBMFYKYK492N64207/ppxy1qfsk1wr2xdy0b-lg-c0fe2847.webp",
+   "position": 20,
+   "caption": "Search screen with search input, recent searches, and an onscreen keyboard."
+  }
+ ]
+}

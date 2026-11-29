@@ -1,0 +1,115 @@
+{
+ "id": "01M677MH4D2RPWEZEJ0GJPG6EP",
+ "slug": "affirm",
+ "name": "Affirm",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "payment method",
+  "checkout",
+  "billing"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/affirm",
+ "screens": [
+  {
+   "file": "media/apps/01M677MH4D2RPWEZEJ0GJPG6EP/ppkgd0s0wwfyfwp8y4-lg-df165bc6.webp",
+   "position": 1,
+   "caption": "Onboarding carousel slide with auto-pay graphic, country selection, and log in button."
+  },
+  {
+   "file": "media/apps/01M677MH4D2RPWEZEJ0GJPG6EP/ppd0kwj0fhxzsrjkc0-lg-9b8f1c89.webp",
+   "position": 2,
+   "caption": "Onboarding carousel slide showing a virtual debit card with country selector and log in button."
+  },
+  {
+   "file": "media/apps/01M677MH4D2RPWEZEJ0GJPG6EP/pp6t6ay64zsps3jm5f-lg-16c347fb.webp",
+   "position": 3,
+   "caption": "Log in form with a mobile number input field and passkey login option."
+  },
+  {
+   "file": "media/apps/01M677MH4D2RPWEZEJ0GJPG6EP/pp4a8whdsj3ewnnt2b-lg-11926c25.webp",
+   "position": 4,
+   "caption": "Account registration page prompting for a mobile phone number."
+  },
+  {
+   "file": "media/apps/01M677MH4D2RPWEZEJ0GJPG6EP/pprb0kyev1ky2pff4v-lg-e1374629.webp",
+   "position": 5,
+   "caption": "Account registration form with a masked mobile phone number entered."
+  },
+  {
+   "file": "media/apps/01M677MH4D2RPWEZEJ0GJPG6EP/ppdhvd25s724939fj6-lg-1ab6022c.webp",
+   "position": 6,
+   "caption": "Modal dialog displaying an animated loading spinner while processing information."
+  },
+  {
+   "file": "media/apps/01M677MH4D2RPWEZEJ0GJPG6EP/ppg0bda8pddw0k05w0-lg-a3a98b83.webp",
+   "position": 7,
+   "caption": "Verification code entry modal popup over a blurred registration background."
+  },
+  {
+   "file": "media/apps/01M677MH4D2RPWEZEJ0GJPG6EP/pph6ttpcx26hh78vde-lg-e9da8b74.webp",
+   "position": 8,
+   "caption": "Verification dialog with a 5-digit security code typed into the input field."
+  },
+  {
+   "file": "media/apps/01M677MH4D2RPWEZEJ0GJPG6EP/ppbgrm7r09chm9h170-lg-a5b50c7e.webp",
+   "position": 9,
+   "caption": "Social Security number verification form with an input field and a continue button."
+  },
+  {
+   "file": "media/apps/01M677MH4D2RPWEZEJ0GJPG6EP/ppkqv6cmshervp24vs-lg-4be8478f.webp",
+   "position": 10,
+   "caption": "SSN verification field filled with masked input above a continue button."
+  },
+  {
+   "file": "media/apps/01M677MH4D2RPWEZEJ0GJPG6EP/ppc9f1f4kzd07bh218-lg-9abcb3f6.webp",
+   "position": 11,
+   "caption": "Passcode creation screen displaying four empty dot indicators."
+  },
+  {
+   "file": "media/apps/01M677MH4D2RPWEZEJ0GJPG6EP/ppd14vj14nwea0jztk-lg-af208221.webp",
+   "position": 12,
+   "caption": "Passcode entry screen showing three of four dots filled."
+  },
+  {
+   "file": "media/apps/01M677MH4D2RPWEZEJ0GJPG6EP/pp4ygv1gt959ba5ar2-lg-113838f3.webp",
+   "position": 13,
+   "caption": "Passcode confirmation screen with four empty dot indicators and a back arrow."
+  },
+  {
+   "file": "media/apps/01M677MH4D2RPWEZEJ0GJPG6EP/ppzdze992tn6hkqqx2-lg-254e7e5c.webp",
+   "position": 14,
+   "caption": "Face ID prompt dialog modal asking permission with accept and decline options."
+  },
+  {
+   "file": "media/apps/01M677MH4D2RPWEZEJ0GJPG6EP/ppgybd3kmmqhxfn1ee-lg-38b1515c.webp",
+   "position": 15,
+   "caption": "Notification permission explainer listing benefits with an illustration and continue button."
+  },
+  {
+   "file": "media/apps/01M677MH4D2RPWEZEJ0GJPG6EP/ppmw04p9dbpnayqh3k-lg-aa30297a.webp",
+   "position": 16,
+   "caption": "App tracking permission explainer with bullet points and a continue button."
+  },
+  {
+   "file": "media/apps/01M677MH4D2RPWEZEJ0GJPG6EP/ppzekhg2gm4zhsskjh-lg-7f627cfd.webp",
+   "position": 17,
+   "caption": "Home dashboard displaying purchasing power amount, search bar, and recent merchant visits."
+  },
+  {
+   "file": "media/apps/01M677MH4D2RPWEZEJ0GJPG6EP/pprvw4s9f1vee1eg3k-lg-318f2219.webp",
+   "position": 18,
+   "caption": "Region selection sheet over a dark login intro, showing country options with flag icons."
+  },
+  {
+   "file": "media/apps/01M677MH4D2RPWEZEJ0GJPG6EP/pp60py4zhfbfmj16c9-lg-2926f113.webp",
+   "position": 19,
+   "caption": "Onboarding intro screen with value proposition, selected region button, and sign in action."
+  },
+  {
+   "file": "media/apps/01M677MH4D2RPWEZEJ0GJPG6EP/ppjma1gczyy78rx7wx-lg-edcab827.webp",
+   "position": 20,
+   "caption": "Educational modal explaining purchasing power with an illustration and expandable question items."
+  }
+ ]
+}

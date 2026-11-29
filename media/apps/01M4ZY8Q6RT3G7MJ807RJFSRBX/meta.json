@@ -1,0 +1,115 @@
+{
+ "id": "01M4ZY8Q6RT3G7MJ807RJFSRBX",
+ "slug": "starling",
+ "name": "Starling",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "verification",
+  "dashboard",
+  "account setup"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/starling",
+ "screens": [
+  {
+   "file": "media/apps/01M4ZY8Q6RT3G7MJ807RJFSRBX/pp461q7zer6fq45ht8-lg-dc5401d0.webp",
+   "position": 1,
+   "caption": "Minimal splash screen with purple brand name centered on a plain white background."
+  },
+  {
+   "file": "media/apps/01M4ZY8Q6RT3G7MJ807RJFSRBX/ppgy2nv7q6vv5pzjy1-lg-234f8318.webp",
+   "position": 2,
+   "caption": "Welcome screen showcasing an interactive mockup preview of the app dashboard."
+  },
+  {
+   "file": "media/apps/01M4ZY8Q6RT3G7MJ807RJFSRBX/pp2tqkbq0ap6ce05ed-lg-6c091aaa.webp",
+   "position": 3,
+   "caption": "Account type selection list for opening a new account or logging in."
+  },
+  {
+   "file": "media/apps/01M4ZY8Q6RT3G7MJ807RJFSRBX/ppqd2beqbapa1xajys-lg-879ba4eb.webp",
+   "position": 4,
+   "caption": "Personal account type selection list offering adult and teen options."
+  },
+  {
+   "file": "media/apps/01M4ZY8Q6RT3G7MJ807RJFSRBX/pprvej6s6c16ycrxfm-lg-2b8f136d.webp",
+   "position": 5,
+   "caption": "Intro modal with three debit cards previewing personal bank account benefits."
+  },
+  {
+   "file": "media/apps/01M4ZY8Q6RT3G7MJ807RJFSRBX/pp2842gzprmp1ppkam-lg-8f5a78a7.webp",
+   "position": 6,
+   "caption": "Information sheet explaining current account features, protection, and support."
+  },
+  {
+   "file": "media/apps/01M4ZY8Q6RT3G7MJ807RJFSRBX/ppxv777kk6jbdhgknd-lg-b8786d37.webp",
+   "position": 7,
+   "caption": "Account limits summary showing daily spending, cash withdrawal, and deposit caps."
+  },
+  {
+   "file": "media/apps/01M4ZY8Q6RT3G7MJ807RJFSRBX/ppm1qs3yrt3drg3hw3-lg-c3660e48.webp",
+   "position": 8,
+   "caption": "Checklist of eligibility requirements and required documents before applying."
+  },
+  {
+   "file": "media/apps/01M4ZY8Q6RT3G7MJ807RJFSRBX/ppp74q5yn1vdkqhrk3-lg-ad3bca65.webp",
+   "position": 9,
+   "caption": "Mobile number entry form with country code selector and numeric keypad."
+  },
+  {
+   "file": "media/apps/01M4ZY8Q6RT3G7MJ807RJFSRBX/ppx5b9dd61r7jqb57f-lg-9b5c961a.webp",
+   "position": 10,
+   "caption": "Filled mobile number input with clear button and active continue CTA."
+  },
+  {
+   "file": "media/apps/01M4ZY8Q6RT3G7MJ807RJFSRBX/ppgegvywyng49fv56w-lg-ccc4a3bc.webp",
+   "position": 11,
+   "caption": "SMS verification code entry prompt with a countdown timer and keypad."
+  },
+  {
+   "file": "media/apps/01M4ZY8Q6RT3G7MJ807RJFSRBX/pp81z14532b7gank26-lg-a4da4df9.webp",
+   "position": 12,
+   "caption": "SMS 6-digit code entered in field with submit button enabled."
+  },
+  {
+   "file": "media/apps/01M4ZY8Q6RT3G7MJ807RJFSRBX/pp36hbg7n5hv1fvc6y-lg-1f7fb3ba.webp",
+   "position": 13,
+   "caption": "Existing account notice directing user to return and log in."
+  },
+  {
+   "file": "media/apps/01M4ZY8Q6RT3G7MJ807RJFSRBX/pphpsdnrhe25ah0yrh-lg-7939a3a7.webp",
+   "position": 14,
+   "caption": "Banking home screen showing personal balance and bottom sheet peek for transactions."
+  },
+  {
+   "file": "media/apps/01M4ZY8Q6RT3G7MJ807RJFSRBX/ppzdztmb0xzqt9g863-lg-dceded81.webp",
+   "position": 15,
+   "caption": "Banking dashboard with partially expanded transaction history bottom sheet."
+  },
+  {
+   "file": "media/apps/01M4ZY8Q6RT3G7MJ807RJFSRBX/ppc2cr25fyq264ssz1-lg-dd2d4707.webp",
+   "position": 16,
+   "caption": "Full transactions feed grouped by date with search and filter options."
+  },
+  {
+   "file": "media/apps/01M4ZY8Q6RT3G7MJ807RJFSRBX/ppy6cdc9wtpkxv4gnc-lg-3bc27179.webp",
+   "position": 17,
+   "caption": "Account switcher list showing Personal and Euro current accounts with balances."
+  },
+  {
+   "file": "media/apps/01M4ZY8Q6RT3G7MJ807RJFSRBX/ppmkrwwsrp6ack5q1w-lg-7f479779.webp",
+   "position": 18,
+   "caption": "Bottom sheet menu to add an existing account or open a new personal, joint, or business account."
+  },
+  {
+   "file": "media/apps/01M4ZY8Q6RT3G7MJ807RJFSRBX/pp78zkd1e29jhtpeb2-lg-25b89d81.webp",
+   "position": 19,
+   "caption": "Scrolled list of new account options including sole trader account and team access invite."
+  },
+  {
+   "file": "media/apps/01M4ZY8Q6RT3G7MJ807RJFSRBX/ppd1433q6sf279pem8-lg-ea6387e3.webp",
+   "position": 20,
+   "caption": "List of available new personal accounts featuring Personal euro account option with search."
+  }
+ ]
+}

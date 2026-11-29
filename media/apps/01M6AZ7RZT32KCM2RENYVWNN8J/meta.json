@@ -1,0 +1,115 @@
+{
+ "id": "01M6AZ7RZT32KCM2RENYVWNN8J",
+ "slug": "height-web",
+ "name": "Height",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "invite teammates",
+  "chat detail",
+  "Multi-Column layout"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/height-web",
+ "screens": [
+  {
+   "file": "media/apps/01M6AZ7RZT32KCM2RENYVWNN8J/ppen8gpqgkrc06q3v8-lg-53fd4ea4.webp",
+   "position": 1,
+   "caption": "Dark landing page presenting autonomous project management with product preview elements and navigation."
+  },
+  {
+   "file": "media/apps/01M6AZ7RZT32KCM2RENYVWNN8J/pp76n0726y8q8fn2g0-lg-b55516e8.webp",
+   "position": 2,
+   "caption": "Modal dialog with options to continue with Google, Apple, or email address."
+  },
+  {
+   "file": "media/apps/01M6AZ7RZT32KCM2RENYVWNN8J/pp4n4b57qtypxvwq87-lg-9b7ef773.webp",
+   "position": 3,
+   "caption": "Modal dialog with an email address entered into the input field."
+  },
+  {
+   "file": "media/apps/01M6AZ7RZT32KCM2RENYVWNN8J/pp4f1rcbfptz83jkrp-lg-860bb95b.webp",
+   "position": 4,
+   "caption": "Sign-up card with empty fields to enter password, first name, and last name."
+  },
+  {
+   "file": "media/apps/01M6AZ7RZT32KCM2RENYVWNN8J/pp4kvhjqsyk19zd3t7-lg-7bc08b2f.webp",
+   "position": 5,
+   "caption": "Sign-up card with password and full name filled into the form fields."
+  },
+  {
+   "file": "media/apps/01M6AZ7RZT32KCM2RENYVWNN8J/pp74att4p5v4zjj0ze-lg-b04163a5.webp",
+   "position": 6,
+   "caption": "Verification card asking for a unique confirmation code sent via email."
+  },
+  {
+   "file": "media/apps/01M6AZ7RZT32KCM2RENYVWNN8J/ppttar1ykhw9142ffk-lg-90bd4c72.webp",
+   "position": 7,
+   "caption": "Email code verification card with a six-digit code entered in the input field."
+  },
+  {
+   "file": "media/apps/01M6AZ7RZT32KCM2RENYVWNN8J/ppbj39n50gv6r4bbnp-lg-3d7d0d59.webp",
+   "position": 8,
+   "caption": "Minimal loading screen displaying a colorful brand logo centered on a white canvas."
+  },
+  {
+   "file": "media/apps/01M6AZ7RZT32KCM2RENYVWNN8J/pp5pcg9nyg1y1j181s-lg-328a7536.webp",
+   "position": 9,
+   "caption": "Minimal welcome screen with a colorful greeting and a Get started button."
+  },
+  {
+   "file": "media/apps/01M6AZ7RZT32KCM2RENYVWNN8J/ppe83btj9qzm6vnktb-lg-ea32a813.webp",
+   "position": 10,
+   "caption": "Project document editor with an interactive tutorial video and chat assistant panel."
+  },
+  {
+   "file": "media/apps/01M6AZ7RZT32KCM2RENYVWNN8J/pp9dr6m3nb12sx5g3z-lg-f68e375b.webp",
+   "position": 11,
+   "caption": "Multi-column workspace with a sidebar, project document with subtasks, and a chat activity panel."
+  },
+  {
+   "file": "media/apps/01M6AZ7RZT32KCM2RENYVWNN8J/pppgffaqg6p31smj1y-lg-def26836.webp",
+   "position": 12,
+   "caption": "Backlog view with filter bar, empty task table, navigation sidebar, and collapsed chat sidebar."
+  },
+  {
+   "file": "media/apps/01M6AZ7RZT32KCM2RENYVWNN8J/ppandnbg88jzvrygk7-lg-ae6bfa4f.webp",
+   "position": 13,
+   "caption": "Empty task backlog with a create menu open in the sidebar listing new team, list, view, project and task."
+  },
+  {
+   "file": "media/apps/01M6AZ7RZT32KCM2RENYVWNN8J/ppk5m6cs4bk76af160-lg-a24c2786.webp",
+   "position": 14,
+   "caption": "Centered input for naming a new team over a dimmed workspace, with a disabled Next button."
+  },
+  {
+   "file": "media/apps/01M6AZ7RZT32KCM2RENYVWNN8J/pp46t6hbmy8vxp1zjn-lg-e4f1c5b2.webp",
+   "position": 15,
+   "caption": "Team name filled in a centered input over a dimmed workspace, with an active Next button."
+  },
+  {
+   "file": "media/apps/01M6AZ7RZT32KCM2RENYVWNN8J/pp300nwaw37jja1cpy-lg-bc82d72c.webp",
+   "position": 16,
+   "caption": "New team dialog with a members field and visibility options for all workspace members or private."
+  },
+  {
+   "file": "media/apps/01M6AZ7RZT32KCM2RENYVWNN8J/ppv8ns4me71fm43pzd-lg-3a63627f.webp",
+   "position": 17,
+   "caption": "Team members field with a suggestion dropdown showing a member and an invite option."
+  },
+  {
+   "file": "media/apps/01M6AZ7RZT32KCM2RENYVWNN8J/ppebk4bw2gpsxa5dfz-lg-5f4a031e.webp",
+   "position": 18,
+   "caption": "Members dropdown offering to invite a typed email address to the team via email."
+  },
+  {
+   "file": "media/apps/01M6AZ7RZT32KCM2RENYVWNN8J/ppsds62ac9k3khpdce-lg-eaa3ed09.webp",
+   "position": 19,
+   "caption": "Confirmation prompt asking to invite a person to the workspace as a member, above the team dialog."
+  },
+  {
+   "file": "media/apps/01M6AZ7RZT32KCM2RENYVWNN8J/ppvzd79r6r9bgdtcwh-lg-87df2d7d.webp",
+   "position": 20,
+   "caption": "Team dialog with an invited member added and a toast saying the user was successfully invited."
+  }
+ ]
+}

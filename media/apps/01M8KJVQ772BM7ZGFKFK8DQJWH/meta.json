@@ -1,0 +1,115 @@
+{
+ "id": "01M8KJVQ772BM7ZGFKFK8DQJWH",
+ "slug": "headspace-web",
+ "name": "Headspace",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "account setup",
+  "audio player",
+  "signup"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/headspace-web",
+ "screens": [
+  {
+   "file": "media/apps/01M8KJVQ772BM7ZGFKFK8DQJWH/ppzkb12g7wrzh8athw-lg-94384891.webp",
+   "position": 1,
+   "caption": "Landing page introducing meditation and online therapy features with links to try for free."
+  },
+  {
+   "file": "media/apps/01M8KJVQ772BM7ZGFKFK8DQJWH/ppmn6e7fg1p78v3gq6-lg-c48ddfb9.webp",
+   "position": 2,
+   "caption": "Promo dialog offering a discount overlaying the goal selection onboarding screen."
+  },
+  {
+   "file": "media/apps/01M8KJVQ772BM7ZGFKFK8DQJWH/ppd3dte57pbvrw5vb7-lg-746e6f85.webp",
+   "position": 3,
+   "caption": "Goal selection screen with options to improve sleep, stress, anxiety, and mindfulness."
+  },
+  {
+   "file": "media/apps/01M8KJVQ772BM7ZGFKFK8DQJWH/ppgp4ppb7q6x92kfv2-lg-5b66be1f.webp",
+   "position": 4,
+   "caption": "Goal selection screen with multiple mental health and wellness goals checked."
+  },
+  {
+   "file": "media/apps/01M8KJVQ772BM7ZGFKFK8DQJWH/ppdmwj1gzc14tvfryg-lg-6ef21a23.webp",
+   "position": 5,
+   "caption": "Value proposition screen highlighting benefits and features with an option to start a free trial."
+  },
+  {
+   "file": "media/apps/01M8KJVQ772BM7ZGFKFK8DQJWH/pp5ga9varb90akfw69-lg-6c578936.webp",
+   "position": 6,
+   "caption": "Subscription trial plan overview paired with an account registration form."
+  },
+  {
+   "file": "media/apps/01M8KJVQ772BM7ZGFKFK8DQJWH/pp5yw3dgzc75p8kj75-lg-4d96a37f.webp",
+   "position": 7,
+   "caption": "Monthly trial subscription details displayed alongside the user sign-up form."
+  },
+  {
+   "file": "media/apps/01M8KJVQ772BM7ZGFKFK8DQJWH/ppkxnh39x6z0a1s73e-lg-766d8706.webp",
+   "position": 8,
+   "caption": "Sign-up form with user details entered alongside monthly subscription trial details."
+  },
+  {
+   "file": "media/apps/01M8KJVQ772BM7ZGFKFK8DQJWH/ppbse0vtbzfq3akzba-lg-86c0c90e.webp",
+   "position": 9,
+   "caption": "Account registration form alongside free trial details and timeline."
+  },
+  {
+   "file": "media/apps/01M8KJVQ772BM7ZGFKFK8DQJWH/pp13qnvy3hhzym2qzd-lg-6c63e3e9.webp",
+   "position": 10,
+   "caption": "Filled sign up form displaying an opt-out warning banner and checked agreement."
+  },
+  {
+   "file": "media/apps/01M8KJVQ772BM7ZGFKFK8DQJWH/ppnr944j9fbrxebv1b-lg-92e1d896.webp",
+   "position": 11,
+   "caption": "Checkout screen with payment method options including digital wallets and credit card entry."
+  },
+  {
+   "file": "media/apps/01M8KJVQ772BM7ZGFKFK8DQJWH/ppcamgt5p6wnhspt1q-lg-477b70c5.webp",
+   "position": 12,
+   "caption": "Welcome card presenting a QR code to download the mobile app or continue on web."
+  },
+  {
+   "file": "media/apps/01M8KJVQ772BM7ZGFKFK8DQJWH/ppqptrrjez9zv23nf2-lg-60e450eb.webp",
+   "position": 13,
+   "caption": "Loading screen displaying placeholder skeleton blocks for upcoming content."
+  },
+  {
+   "file": "media/apps/01M8KJVQ772BM7ZGFKFK8DQJWH/ppjpgt2qp8g8d7zx7g-lg-a8a2b30d.webp",
+   "position": 14,
+   "caption": "Meditation browse page featuring a spotlight session and a list of meditation tracks."
+  },
+  {
+   "file": "media/apps/01M8KJVQ772BM7ZGFKFK8DQJWH/ppt5wrhp4cn1qzdqsb-lg-5125bfbf.webp",
+   "position": 15,
+   "caption": "Paywall screen offering a discounted annual subscription with promotional pricing."
+  },
+  {
+   "file": "media/apps/01M8KJVQ772BM7ZGFKFK8DQJWH/ppqb146jwce84x6p9x-lg-dc819f68.webp",
+   "position": 16,
+   "caption": "404 error page with an illustration and a button to return to the previous page."
+  },
+  {
+   "file": "media/apps/01M8KJVQ772BM7ZGFKFK8DQJWH/ppj6nmggm85gfqe97w-lg-01f5dcce.webp",
+   "position": 17,
+   "caption": "Subscription checkout page with plan benefits on the left and a credit card payment form on the right."
+  },
+  {
+   "file": "media/apps/01M8KJVQ772BM7ZGFKFK8DQJWH/ppn145x9awb9kypkv4-lg-d017e4b4.webp",
+   "position": 18,
+   "caption": "Payment form displaying an invalid card type error message below the card number field."
+  },
+  {
+   "file": "media/apps/01M8KJVQ772BM7ZGFKFK8DQJWH/pp5sax7zjpx0nmj2v4-lg-7118c36d.webp",
+   "position": 19,
+   "caption": "Checkout form showing validation error messages with empty card detail inputs."
+  },
+  {
+   "file": "media/apps/01M8KJVQ772BM7ZGFKFK8DQJWH/ppana1w9wasrd10bh6-lg-79db0ab3.webp",
+   "position": 20,
+   "caption": "Meditation browse page featuring a top session card, an empty recents section, and daily session links."
+  }
+ ]
+}

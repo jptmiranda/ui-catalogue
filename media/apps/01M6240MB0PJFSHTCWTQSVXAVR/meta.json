@@ -1,0 +1,115 @@
+{
+ "id": "01M6240MB0PJFSHTCWTQSVXAVR",
+ "slug": "lyft",
+ "name": "Lyft",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "map",
+  "order detail",
+  "payment method"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/lyft",
+ "screens": [
+  {
+   "file": "media/apps/01M6240MB0PJFSHTCWTQSVXAVR/pptzmfq7a238fqb0jc-lg-006a1a71.webp",
+   "position": 1,
+   "caption": "Pink brand wordmark centered on a plain white background during app launch."
+  },
+  {
+   "file": "media/apps/01M6240MB0PJFSHTCWTQSVXAVR/ppqh6gjxc2s83ana90-lg-de8a92ac.webp",
+   "position": 2,
+   "caption": "Full-bleed photo of a traveler with luggage, headline, Get started button and language picker."
+  },
+  {
+   "file": "media/apps/01M6240MB0PJFSHTCWTQSVXAVR/ppysexyq5wj55g4n6a-lg-ce319f9c.webp",
+   "position": 3,
+   "caption": "Phone number entry with country code picker, Continue with Phone and Continue with Apple buttons."
+  },
+  {
+   "file": "media/apps/01M6240MB0PJFSHTCWTQSVXAVR/pp4rdase8rq865erjt-lg-879d49e8.webp",
+   "position": 4,
+   "caption": "Phone number field filled in with an active continue button and numeric keypad open."
+  },
+  {
+   "file": "media/apps/01M6240MB0PJFSHTCWTQSVXAVR/pp5tqj2b839xa7bnrs-lg-b7574753.webp",
+   "position": 5,
+   "caption": "Empty six-digit code field for confirming a phone number by text message, with number pad."
+  },
+  {
+   "file": "media/apps/01M6240MB0PJFSHTCWTQSVXAVR/ppf1rm00gd40b6dvp3-lg-5b9bab08.webp",
+   "position": 6,
+   "caption": "Six-digit SMS code entered with a help link for code problems and an enabled Next button."
+  },
+  {
+   "file": "media/apps/01M6240MB0PJFSHTCWTQSVXAVR/ppj5gk5y1grkmtcse1-lg-b171d588.webp",
+   "position": 7,
+   "caption": "Name form with empty first and last name fields and the keyboard open."
+  },
+  {
+   "file": "media/apps/01M6240MB0PJFSHTCWTQSVXAVR/ppqz83q2sz13r0zyx6-lg-f48e70a2.webp",
+   "position": 8,
+   "caption": "Name form with first and last name filled in and an enabled Next button."
+  },
+  {
+   "file": "media/apps/01M6240MB0PJFSHTCWTQSVXAVR/ppwyfw3j0cw1jd30tj-lg-6f355f50.webp",
+   "position": 9,
+   "caption": "Email entry step with a personalized greeting, empty email field, disabled Next button and keyboard."
+  },
+  {
+   "file": "media/apps/01M6240MB0PJFSHTCWTQSVXAVR/ppbs46rnxqnf3yq3qm-lg-4634272f.webp",
+   "position": 10,
+   "caption": "Email field filled in with a clear icon and an active Next button above the keyboard."
+  },
+  {
+   "file": "media/apps/01M6240MB0PJFSHTCWTQSVXAVR/pp10ztad89r8xtgf87-lg-d7545278.webp",
+   "position": 11,
+   "caption": "Terms of Service agreement with an English and Spanish language toggle and an I agree button."
+  },
+  {
+   "file": "media/apps/01M6240MB0PJFSHTCWTQSVXAVR/pp0g5dzkzwbzbebmbs-lg-b9460f9d.webp",
+   "position": 12,
+   "caption": "Scrolled Terms of Service text on privacy and contact sections with an I agree button."
+  },
+  {
+   "file": "media/apps/01M6240MB0PJFSHTCWTQSVXAVR/ppfm6x0fxmk6shc9tg-lg-7d889607.webp",
+   "position": 13,
+   "caption": "Notification permission primer with a car and phone illustration and a Next button."
+  },
+  {
+   "file": "media/apps/01M6240MB0PJFSHTCWTQSVXAVR/pp6yactanxb475a46q-lg-c118ce1b.webp",
+   "position": 14,
+   "caption": "Payment method choice listing PayPal, Lyft Cash, Apple Pay and card, with a green new-rider discount banner."
+  },
+  {
+   "file": "media/apps/01M6240MB0PJFSHTCWTQSVXAVR/pp47692m0mgjdfc045-lg-5ad6ddc9.webp",
+   "position": 15,
+   "caption": "Card scanner with a camera frame, flash tip and an option to type card details instead."
+  },
+  {
+   "file": "media/apps/01M6240MB0PJFSHTCWTQSVXAVR/ppxcra3xb1mpnw09hg-lg-a3fac46f.webp",
+   "position": 16,
+   "caption": "Add new card form with card number, expiry, CVV, country and ZIP fields above a number pad."
+  },
+  {
+   "file": "media/apps/01M6240MB0PJFSHTCWTQSVXAVR/ppxpn9f3jzw8kwd3fg-lg-1c89a16e.webp",
+   "position": 17,
+   "caption": "Filled card form with blurred card number, expiry, CVV and ZIP, and an active Save button."
+  },
+  {
+   "file": "media/apps/01M6240MB0PJFSHTCWTQSVXAVR/ppdk7385xsvkj125pz-lg-436a9c0c.webp",
+   "position": 18,
+   "caption": "Profile photo prompt with an illustrated portrait and choose, take or skip photo buttons."
+  },
+  {
+   "file": "media/apps/01M6240MB0PJFSHTCWTQSVXAVR/ppzs0m9n13mt6cpyvb-lg-7e2c7789.webp",
+   "position": 19,
+   "caption": "Selfie camera with a circular viewfinder, flash toggle, shutter button and camera flip."
+  },
+  {
+   "file": "media/apps/01M6240MB0PJFSHTCWTQSVXAVR/pp4e9krmya15fqjpcg-lg-aa2b1bd9.webp",
+   "position": 20,
+   "caption": "Selfie preview in a circle with Try again and Use photo buttons."
+  }
+ ]
+}

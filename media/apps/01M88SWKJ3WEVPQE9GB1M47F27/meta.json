@@ -1,0 +1,115 @@
+{
+ "id": "01M88SWKJ3WEVPQE9GB1M47F27",
+ "slug": "aave-hde9",
+ "name": "Aave",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "verification",
+  "account setup",
+  "payment method"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/aave-hde9",
+ "screens": [
+  {
+   "file": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppgxda810p6nd5t6cc-lg-652dbae2.webp",
+   "position": 1,
+   "caption": "Onboarding carousel slide with a 3D coin illustration, interest rate promotion, and Get Started button."
+  },
+  {
+   "file": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppqqrz15v4387pfh8t-lg-44b6cb0a.webp",
+   "position": 2,
+   "caption": "Onboarding carousel slide with a 3D padlock illustration explaining account protection."
+  },
+  {
+   "file": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppjy3aj54gac3nx29r-lg-3799a6b0.webp",
+   "position": 3,
+   "caption": "Onboarding carousel slide showing a 3D clock illustration highlighting anytime withdrawals."
+  },
+  {
+   "file": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppstxknm71wtqmzknv-lg-96e01d77.webp",
+   "position": 4,
+   "caption": "Email input form with an active software keyboard and option to switch to phone number."
+  },
+  {
+   "file": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppf28wd9d6e5e21y1j-lg-423931b7.webp",
+   "position": 5,
+   "caption": "Empty six-digit verification code input screen with a custom number pad."
+  },
+  {
+   "file": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp0psda5f2v6b6k9ar-lg-70f02487.webp",
+   "position": 6,
+   "caption": "Verification code screen filled with digits and showing a loading indicator on the continue button."
+  },
+  {
+   "file": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pph7dg18g8kz0jkj9f-lg-c4114d6e.webp",
+   "position": 7,
+   "caption": "Empty password entry screen displaying password strength guidelines and a continue button."
+  },
+  {
+   "file": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp3kjpxx9btrptkeez-lg-a29720dd.webp",
+   "position": 8,
+   "caption": "Password creation screen with a weak password indicator showing red alert text."
+  },
+  {
+   "file": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp4xcweze9dhqy2a4s-lg-7552d83a.webp",
+   "position": 9,
+   "caption": "Password creation input with masked characters and strength indicator."
+  },
+  {
+   "file": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppx3hqq2dpzw4xeqhn-lg-a1f00c1b.webp",
+   "position": 10,
+   "caption": "Confirm password step with masked text field and validation hint."
+  },
+  {
+   "file": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppmyne32yy6cenayv4-lg-5f069248.webp",
+   "position": 11,
+   "caption": "Phone number entry screen with country code picker and numeric keypad."
+  },
+  {
+   "file": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppkgwp0fr3q80g4881-lg-dd4092bc.webp",
+   "position": 12,
+   "caption": "Completed phone number field with consent notice and continue button."
+  },
+  {
+   "file": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppe2xq4d1s86tw1vzt-lg-bed6bf67.webp",
+   "position": 13,
+   "caption": "Country selection list with search input and national flags."
+  },
+  {
+   "file": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppxygqf0age34fa4xn-lg-f7162168.webp",
+   "position": 14,
+   "caption": "Invite code entry input with paste option and on-screen keyboard."
+  },
+  {
+   "file": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppsfhqahatgytt9jhm-lg-1affa30e.webp",
+   "position": 15,
+   "caption": "First name input field with legal name instructions and keyboard visible."
+  },
+  {
+   "file": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppbpztvthb4wbfyc07-lg-a3820230.webp",
+   "position": 16,
+   "caption": "First name entered in text box with active continue button."
+  },
+  {
+   "file": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppy9z8n15a0x8acbf7-lg-62273a67.webp",
+   "position": 17,
+   "caption": "Text field for middle name entry with skip and continue buttons above an on-screen keyboard."
+  },
+  {
+   "file": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppn908atvd8k10bt90-lg-336dd102.webp",
+   "position": 18,
+   "caption": "Text field for entering last name matching ID, with a continue button and on-screen keyboard."
+  },
+  {
+   "file": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp0vfq0e79cpjg03ww-lg-df4d3ae7.webp",
+   "position": 19,
+   "caption": "Last name entry with text filled in, an active continue button, and keyboard visible."
+  },
+  {
+   "file": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppb7748cfw04xj2tgf-lg-1b20c636.webp",
+   "position": 20,
+   "caption": "Profile avatar selection screen showing a default placeholder and a continue button."
+  }
+ ]
+}

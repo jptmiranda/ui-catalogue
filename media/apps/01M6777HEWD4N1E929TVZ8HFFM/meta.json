@@ -1,0 +1,115 @@
+{
+ "id": "01M6777HEWD4N1E929TVZ8HFFM",
+ "slug": "cleo",
+ "name": "Cleo",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "chat bot",
+  "account setup",
+  "dashboard"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/cleo",
+ "screens": [
+  {
+   "file": "media/apps/01M6777HEWD4N1E929TVZ8HFFM/pph0f7xq4sqpjz58p5-lg-408b1462.webp",
+   "position": 1,
+   "caption": "Bright blue splash with a white speech-bubble logo and three loading dots below it."
+  },
+  {
+   "file": "media/apps/01M6777HEWD4N1E929TVZ8HFFM/ppnd2s3jchxxqwfhdr-lg-77657461.webp",
+   "position": 2,
+   "caption": "Intro slide promoting cash advances up to $500 with a winged money bag, page dots and sign up buttons."
+  },
+  {
+   "file": "media/apps/01M6777HEWD4N1E929TVZ8HFFM/pp7rs40krvjxb7qa5v-lg-f08e1250.webp",
+   "position": 3,
+   "caption": "Intro slide about spending better with budget tips, a green money heart illustration and sign up buttons."
+  },
+  {
+   "file": "media/apps/01M6777HEWD4N1E929TVZ8HFFM/pphp4w0akb6wg92jst-lg-006749c0.webp",
+   "position": 4,
+   "caption": "Intro slide for a credit builder card showing a blue payment card, page dots and sign up buttons."
+  },
+  {
+   "file": "media/apps/01M6777HEWD4N1E929TVZ8HFFM/ppr2b6gh9jcx7sf4gd-lg-b370b5a2.webp",
+   "position": 5,
+   "caption": "Intro slide on automatic savings transfers with a green peace-sign hand drawing and sign up buttons."
+  },
+  {
+   "file": "media/apps/01M6777HEWD4N1E929TVZ8HFFM/pp968tjxftdf75pwnb-lg-6bce7aa3.webp",
+   "position": 6,
+   "caption": "Empty legal name form with first and last name fields, a step progress bar and a disabled Next button."
+  },
+  {
+   "file": "media/apps/01M6777HEWD4N1E929TVZ8HFFM/ppa9108682rnce2tpm-lg-2760ebd0.webp",
+   "position": 7,
+   "caption": "Legal name form filled in with floating labels, a step progress bar and an active Next button."
+  },
+  {
+   "file": "media/apps/01M6777HEWD4N1E929TVZ8HFFM/ppmm16wqbf1qje04d6-lg-8a2162c8.webp",
+   "position": 8,
+   "caption": "Email entry step with one email address field, a segmented progress bar and a disabled Next button."
+  },
+  {
+   "file": "media/apps/01M6777HEWD4N1E929TVZ8HFFM/pp2bbg1f1qq7tmbtj1-lg-9f1e1abf.webp",
+   "position": 9,
+   "caption": "Email address entry step with a segmented progress bar, data info link and a Next button."
+  },
+  {
+   "file": "media/apps/01M6777HEWD4N1E929TVZ8HFFM/pp2zkyad5q4m7at0th-lg-2993b9d7.webp",
+   "position": 10,
+   "caption": "Date of birth field with a calendar icon, age requirement note and a disabled Next button."
+  },
+  {
+   "file": "media/apps/01M6777HEWD4N1E929TVZ8HFFM/ppkcqay7kkyt4v5fbm-lg-339a96dc.webp",
+   "position": 11,
+   "caption": "Dark wheel date picker overlay with month, day and year columns, Confirm and Cancel buttons."
+  },
+  {
+   "file": "media/apps/01M6777HEWD4N1E929TVZ8HFFM/ppcabwbtm52n0ggwgj-lg-2898dce1.webp",
+   "position": 12,
+   "caption": "State selection dropdown with an iOS picker wheel listing US states and a Done button."
+  },
+  {
+   "file": "media/apps/01M6777HEWD4N1E929TVZ8HFFM/pph3h6nswatzxg2k46-lg-bdf9eed3.webp",
+   "position": 13,
+   "caption": "State of residence form with Alabama selected in a dropdown field and a Next button."
+  },
+  {
+   "file": "media/apps/01M6777HEWD4N1E929TVZ8HFFM/ppryp4seb2afq6ycyg-lg-95a03c47.webp",
+   "position": 14,
+   "caption": "Referral source question with a picker wheel listing App Store, Facebook and Friend options."
+  },
+  {
+   "file": "media/apps/01M6777HEWD4N1E929TVZ8HFFM/pp5sk1ctqq3fx7g5tk-lg-d9294684.webp",
+   "position": 15,
+   "caption": "Where did you hear about us question with App Store selected and a Next button."
+  },
+  {
+   "file": "media/apps/01M6777HEWD4N1E929TVZ8HFFM/pp5zmkzgf0b9sxwbhy-lg-d6bf4420.webp",
+   "position": 16,
+   "caption": "Email verification code entry with six dot placeholders, resend link and a numeric keypad."
+  },
+  {
+   "file": "media/apps/01M6777HEWD4N1E929TVZ8HFFM/pp47gqxhpjx55kaw11-lg-54115a1a.webp",
+   "position": 17,
+   "caption": "Celebration message in bold type with 3D party poppers spilling coins and a Next button."
+  },
+  {
+   "file": "media/apps/01M6777HEWD4N1E929TVZ8HFFM/ppwzj0gpg9s6x95q2k-lg-c7d34487.webp",
+   "position": 18,
+   "caption": "Heads-up notice that cash advances and some plans aren't available in the user's state, with an eye illustration."
+  },
+  {
+   "file": "media/apps/01M6777HEWD4N1E929TVZ8HFFM/pptmapma3dnv1yed7h-lg-a7bd831b.webp",
+   "position": 19,
+   "caption": "Notification permission prompt with a sample notification preview, benefit bullets and Not now option."
+  },
+  {
+   "file": "media/apps/01M6777HEWD4N1E929TVZ8HFFM/ppjmmygv7x8b0x78ps-lg-3fefac54.webp",
+   "position": 20,
+   "caption": "Bank account linking intro explaining Plaid security in chat bubbles, with Connect me and security info buttons."
+  }
+ ]
+}

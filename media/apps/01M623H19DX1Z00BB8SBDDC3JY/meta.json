@@ -1,0 +1,115 @@
+{
+ "id": "01M623H19DX1Z00BB8SBDDC3JY",
+ "slug": "expedia",
+ "name": "Expedia",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "checkout",
+  "product detail",
+  "order detail"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/expedia",
+ "screens": [
+  {
+   "file": "media/apps/01M623H19DX1Z00BB8SBDDC3JY/ppz6zzqk0vm1g1w4j3-lg-c580f19f.webp",
+   "position": 1,
+   "caption": "Splash with a yellow arrow logo and wordmark centered on a dark navy background."
+  },
+  {
+   "file": "media/apps/01M623H19DX1Z00BB8SBDDC3JY/ppbhbffry0rgtnm0qx-lg-74a97e57.webp",
+   "position": 2,
+   "caption": "Notification opt-in prompt with a phone mockup showing a flight gate alert and Allow button."
+  },
+  {
+   "file": "media/apps/01M623H19DX1Z00BB8SBDDC3JY/pprfp93a3j4jj7411c-lg-3bdd7125.webp",
+   "position": 3,
+   "caption": "System dialog asking to allow notifications over a travel alerts opt-in prompt."
+  },
+  {
+   "file": "media/apps/01M623H19DX1Z00BB8SBDDC3JY/pp4ansbs4f6geppszx-lg-95c2c751.webp",
+   "position": 4,
+   "caption": "Sign-in promo with a mountain hiking photo offering member price savings on hotels."
+  },
+  {
+   "file": "media/apps/01M623H19DX1Z00BB8SBDDC3JY/pp6zxhfw2yzhjr0n05-lg-445c4fd7.webp",
+   "position": 5,
+   "caption": "Sign in or create account form with Google button, email field, and Apple and Facebook options."
+  },
+  {
+   "file": "media/apps/01M623H19DX1Z00BB8SBDDC3JY/ppykp3tf3ayazsfg2e-lg-e8d09a20.webp",
+   "position": 6,
+   "caption": "Sign-in form with an email typed into the field and the keyboard open."
+  },
+  {
+   "file": "media/apps/01M623H19DX1Z00BB8SBDDC3JY/ppppwts0x6n1xgw7av-lg-df69293a.webp",
+   "position": 7,
+   "caption": "Sign-in form dimmed with a spinner while the entered email is being checked."
+  },
+  {
+   "file": "media/apps/01M623H19DX1Z00BB8SBDDC3JY/pp8ygwp3f1vtftews2-lg-e6401103.webp",
+   "position": 8,
+   "caption": "Email confirmation step with a 6-digit code field, resend timer, and number pad."
+  },
+  {
+   "file": "media/apps/01M623H19DX1Z00BB8SBDDC3JY/pp6gtvwx4dvhrjs5t6-lg-8f8c7675.webp",
+   "position": 9,
+   "caption": "Email confirmation step with a filled 6-digit code field, Continue button and numeric keypad."
+  },
+  {
+   "file": "media/apps/01M623H19DX1Z00BB8SBDDC3JY/ppjjhcft1qggh5zw1x-lg-96f543e1.webp",
+   "position": 10,
+   "caption": "Intro to a single account shared across three travel brands, with brand logos and a Get started button."
+  },
+  {
+   "file": "media/apps/01M623H19DX1Z00BB8SBDDC3JY/pp75mbrazt3hrg4gtk-lg-aeb727c4.webp",
+   "position": 11,
+   "caption": "One-account intro with brand logos and a loading spinner in place of the Get started button."
+  },
+  {
+   "file": "media/apps/01M623H19DX1Z00BB8SBDDC3JY/ppg9ajnzbv87enqspj-lg-952541ac.webp",
+   "position": 12,
+   "caption": "Name entry form asking for first and last name as on travel ID, with a Continue button."
+  },
+  {
+   "file": "media/apps/01M623H19DX1Z00BB8SBDDC3JY/pp9gercecrg0mstfq3-lg-dc2a7762.webp",
+   "position": 13,
+   "caption": "Travel ID name form filled in with first and last name, ready to continue."
+  },
+  {
+   "file": "media/apps/01M623H19DX1Z00BB8SBDDC3JY/ppar0tgzq3zf6zvc3k-lg-8bf07989.webp",
+   "position": 14,
+   "caption": "Travel ID name form with disabled fields and a loading spinner while the name is saved."
+  },
+  {
+   "file": "media/apps/01M623H19DX1Z00BB8SBDDC3JY/ppz0q50bnqtzefn8qp-lg-3644a1eb.webp",
+   "position": 15,
+   "caption": "Password creation form with the email shown, a password field with visibility toggle, and a button."
+  },
+  {
+   "file": "media/apps/01M623H19DX1Z00BB8SBDDC3JY/ppspsfcbryy72wzrg1-lg-0f3eb26c.webp",
+   "position": 16,
+   "caption": "Password creation with a strength meter showing Strong and a checklist of met password requirements."
+  },
+  {
+   "file": "media/apps/01M623H19DX1Z00BB8SBDDC3JY/ppdfchr4wpt5x99n1x-lg-ae63bc63.webp",
+   "position": 17,
+   "caption": "Rewards program intro with a large wordmark, partner brand logos and a one-line tagline on white."
+  },
+  {
+   "file": "media/apps/01M623H19DX1Z00BB8SBDDC3JY/ppys9d98gmjfwj7v72-lg-fd52a6d8.webp",
+   "position": 18,
+   "caption": "Loyalty tier welcome with a rewards icon card, greeting message, rewards link and a Let's go button."
+  },
+  {
+   "file": "media/apps/01M623H19DX1Z00BB8SBDDC3JY/pp2c2n9nm02dssrghr-lg-e2fa1de7.webp",
+   "position": 19,
+   "caption": "Travel home with a greeting, member tier badge, category tiles, savings banner and a stay type carousel."
+  },
+  {
+   "file": "media/apps/01M623H19DX1Z00BB8SBDDC3JY/ppe9v1kwkrmvwsa8t7-lg-cbde71a7.webp",
+   "position": 20,
+   "caption": "Home feed section with swipeable hotel deal cards showing ratings and discounts, plus popular destinations."
+  }
+ ]
+}

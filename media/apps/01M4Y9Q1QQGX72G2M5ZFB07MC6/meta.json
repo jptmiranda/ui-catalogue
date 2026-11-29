@@ -1,0 +1,115 @@
+{
+ "id": "01M4Y9Q1QQGX72G2M5ZFB07MC6",
+ "slug": "wise-gi8s",
+ "name": "Wise",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "verification",
+  "account setup",
+  "payment method"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/wise-gi8s",
+ "screens": [
+  {
+   "file": "media/apps/01M4Y9Q1QQGX72G2M5ZFB07MC6/pp9zg88v59400d4034-lg-1c308688.webp",
+   "position": 1,
+   "caption": "Lime green splash screen displaying a centered black brand logo."
+  },
+  {
+   "file": "media/apps/01M4Y9Q1QQGX72G2M5ZFB07MC6/pp7b1qapp15znq5q9r-lg-585c4ace.webp",
+   "position": 2,
+   "caption": "Green splash screen with an animated card sliding up from the bottom."
+  },
+  {
+   "file": "media/apps/01M4Y9Q1QQGX72G2M5ZFB07MC6/ppbrvjvyc5j0nzmp8c-lg-c586d4f5.webp",
+   "position": 3,
+   "caption": "Vertical colorful patterned strip expanding upwards with an arrow icon."
+  },
+  {
+   "file": "media/apps/01M4Y9Q1QQGX72G2M5ZFB07MC6/pp68mh5pn4vajtnye7-lg-fca86fa9.webp",
+   "position": 4,
+   "caption": "Full screen abstract textured pink, purple, and blue background."
+  },
+  {
+   "file": "media/apps/01M4Y9Q1QQGX72G2M5ZFB07MC6/pp7xn28tx194xzh1af-lg-fe6f42df.webp",
+   "position": 5,
+   "caption": "Onboarding screen introducing multi-currency accounts with 3D vase art and a progress bar."
+  },
+  {
+   "file": "media/apps/01M4Y9Q1QQGX72G2M5ZFB07MC6/ppxcgh1m707y1pnatf-lg-6de49ce6.webp",
+   "position": 6,
+   "caption": "Security onboarding screen featuring a 3D painted padlock and progress indicator."
+  },
+  {
+   "file": "media/apps/01M4Y9Q1QQGX72G2M5ZFB07MC6/pp22t60wv4wm2wkj0w-lg-276fbd56.webp",
+   "position": 7,
+   "caption": "Final onboarding screen with global money artwork, login, register, and Apple sign-in buttons."
+  },
+  {
+   "file": "media/apps/01M4Y9Q1QQGX72G2M5ZFB07MC6/pp95zw44c3y8h1jce9-lg-e8d3ac63.webp",
+   "position": 8,
+   "caption": "Empty email address input field with terms of service agreement and a continue button."
+  },
+  {
+   "file": "media/apps/01M4Y9Q1QQGX72G2M5ZFB07MC6/pp4jvn4at5dgydntyf-lg-27b01cbf.webp",
+   "position": 9,
+   "caption": "Email address input field filled with an address and the on-screen keyboard open."
+  },
+  {
+   "file": "media/apps/01M4Y9Q1QQGX72G2M5ZFB07MC6/pprf73fremg3pmws8s-lg-3308f5a3.webp",
+   "position": 10,
+   "caption": "Email verification prompt with a mail envelope graphic and action buttons."
+  },
+  {
+   "file": "media/apps/01M4Y9Q1QQGX72G2M5ZFB07MC6/pphrzm1mwn3hk1sd3j-lg-432605d3.webp",
+   "position": 11,
+   "caption": "Minimal loading state with a centered euro currency symbol icon."
+  },
+  {
+   "file": "media/apps/01M4Y9Q1QQGX72G2M5ZFB07MC6/ppczfqkce0b1x0d4ag-lg-83e0efdc.webp",
+   "position": 12,
+   "caption": "Account type selection between personal and business account options."
+  },
+  {
+   "file": "media/apps/01M4Y9Q1QQGX72G2M5ZFB07MC6/pp1a5geb50n71ggbmw-lg-2546b35d.webp",
+   "position": 13,
+   "caption": "Country of residence selector showing Singapore with a continue button."
+  },
+  {
+   "file": "media/apps/01M4Y9Q1QQGX72G2M5ZFB07MC6/ppk3rb6xavn0pnas6b-lg-98dd451f.webp",
+   "position": 14,
+   "caption": "Feature overview list detailing available services for users in Singapore."
+  },
+  {
+   "file": "media/apps/01M4Y9Q1QQGX72G2M5ZFB07MC6/ppmsq503cw568bbye5-lg-46793942.webp",
+   "position": 15,
+   "caption": "Extended feature list showing international transfers, cards, and earnings."
+  },
+  {
+   "file": "media/apps/01M4Y9Q1QQGX72G2M5ZFB07MC6/pp4k9y20hz7tge6599-lg-618d40c1.webp",
+   "position": 16,
+   "caption": "Phone number entry form with country code selector and send code button."
+  },
+  {
+   "file": "media/apps/01M4Y9Q1QQGX72G2M5ZFB07MC6/ppta574hvbr76v396v-lg-3ed06283.webp",
+   "position": 17,
+   "caption": "Phone number input field with numeric keyboard visible below."
+  },
+  {
+   "file": "media/apps/01M4Y9Q1QQGX72G2M5ZFB07MC6/ppm48qgctcmxnq4c0v-lg-7f84213a.webp",
+   "position": 18,
+   "caption": "Six-digit SMS verification code entry boxes with a numeric keypad."
+  },
+  {
+   "file": "media/apps/01M4Y9Q1QQGX72G2M5ZFB07MC6/pptt7pcs545ttn511v-lg-7fdcf6de.webp",
+   "position": 19,
+   "caption": "Partially filled six-digit security code input screen with keypad."
+  },
+  {
+   "file": "media/apps/01M4Y9Q1QQGX72G2M5ZFB07MC6/ppdst6kn8jvexc95zf-lg-aa03dffa.webp",
+   "position": 20,
+   "caption": "Password creation input field with requirement instructions and Done button."
+  }
+ ]
+}

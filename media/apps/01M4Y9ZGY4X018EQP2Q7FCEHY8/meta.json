@@ -1,0 +1,115 @@
+{
+ "id": "01M4Y9ZGY4X018EQP2Q7FCEHY8",
+ "slug": "instagram-446v",
+ "name": "Instagram",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "media editor",
+  "stories",
+  "account setup"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/instagram-446v",
+ "screens": [
+  {
+   "file": "media/apps/01M4Y9ZGY4X018EQP2Q7FCEHY8/pptv9v611zgz5gvde0-lg-2133696e.webp",
+   "position": 1,
+   "caption": "Splash screen with app logo and Meta branding centered on a white background."
+  },
+  {
+   "file": "media/apps/01M4Y9ZGY4X018EQP2Q7FCEHY8/ppwh6v994ryx7ze2mw-lg-ea9916ba.webp",
+   "position": 2,
+   "caption": "Blank screen displaying a minimalist circular loading indicator in the center."
+  },
+  {
+   "file": "media/apps/01M4Y9ZGY4X018EQP2Q7FCEHY8/pp53vb8xj88v6wmar5-lg-26f34c84.webp",
+   "position": 3,
+   "caption": "Welcome screen showcasing photo collages, a call to join, and sign up or log in buttons."
+  },
+  {
+   "file": "media/apps/01M4Y9ZGY4X018EQP2Q7FCEHY8/pp9zqm0w0cey0jsxh9-lg-443531cd.webp",
+   "position": 4,
+   "caption": "Mobile number entry form with country selector and options to sign up with email."
+  },
+  {
+   "file": "media/apps/01M4Y9ZGY4X018EQP2Q7FCEHY8/ppz4z92h1snv5eyc11-lg-cfe79617.webp",
+   "position": 5,
+   "caption": "Empty email address input screen with option to register using a phone number instead."
+  },
+  {
+   "file": "media/apps/01M4Y9ZGY4X018EQP2Q7FCEHY8/pprt9dbsemymeenz9a-lg-944151bd.webp",
+   "position": 6,
+   "caption": "Email address field filled in with domain suggestion chips and an active keyboard."
+  },
+  {
+   "file": "media/apps/01M4Y9ZGY4X018EQP2Q7FCEHY8/ppdkr66syfk66h5f37-lg-33c94261.webp",
+   "position": 7,
+   "caption": "Email input screen showing a loading spinner on the submit button after tapping next."
+  },
+  {
+   "file": "media/apps/01M4Y9ZGY4X018EQP2Q7FCEHY8/ppvybc426kxgngd9fc-lg-6576b029.webp",
+   "position": 8,
+   "caption": "Six-digit verification code input screen with a numeric keypad."
+  },
+  {
+   "file": "media/apps/01M4Y9ZGY4X018EQP2Q7FCEHY8/ppxajjm9vzv7hc1gym-lg-d15c64d9.webp",
+   "position": 9,
+   "caption": "Six-digit code verification input with numeric keypad."
+  },
+  {
+   "file": "media/apps/01M4Y9ZGY4X018EQP2Q7FCEHY8/ppa189mqcj4h5brd5v-lg-cd8f681e.webp",
+   "position": 10,
+   "caption": "Password creation input with a checkbox to remember login info."
+  },
+  {
+   "file": "media/apps/01M4Y9ZGY4X018EQP2Q7FCEHY8/ppcv2wezndfm5qf1gj-lg-6de9df5f.webp",
+   "position": 11,
+   "caption": "Birthday selection input with a wheel date picker."
+  },
+  {
+   "file": "media/apps/01M4Y9ZGY4X018EQP2Q7FCEHY8/ppf52e8wz9jrhg9txr-lg-cb4bf500.webp",
+   "position": 12,
+   "caption": "Birthday field showing calculated age with date picker active."
+  },
+  {
+   "file": "media/apps/01M4Y9ZGY4X018EQP2Q7FCEHY8/pp0v3v69edf2fp7pv7-lg-66ba7860.webp",
+   "position": 13,
+   "caption": "Full name input field with software keyboard open."
+  },
+  {
+   "file": "media/apps/01M4Y9ZGY4X018EQP2Q7FCEHY8/pps0r6d078mtvkyrx1-lg-85c2a861.webp",
+   "position": 14,
+   "caption": "Full name field filled with name text and clear button."
+  },
+  {
+   "file": "media/apps/01M4Y9ZGY4X018EQP2Q7FCEHY8/pp08t8dr5ngp7f3dkb-lg-edca6dad.webp",
+   "position": 15,
+   "caption": "Username entry field with a green checkmark indicating availability."
+  },
+  {
+   "file": "media/apps/01M4Y9ZGY4X018EQP2Q7FCEHY8/pp1kyp467xg95z31w0-lg-45fb0cd6.webp",
+   "position": 16,
+   "caption": "Terms and policies agreement step with agree button."
+  },
+  {
+   "file": "media/apps/01M4Y9ZGY4X018EQP2Q7FCEHY8/ppw5nmbgyk78tz6s41-lg-0db347d6.webp",
+   "position": 17,
+   "caption": "Profile picture setup prompt with an empty placeholder avatar and action buttons."
+  },
+  {
+   "file": "media/apps/01M4Y9ZGY4X018EQP2Q7FCEHY8/ppv4xkscmx9qxb641f-lg-5d08ddf3.webp",
+   "position": 18,
+   "caption": "Bottom sheet options for selecting a profile picture from camera roll or taking a photo."
+  },
+  {
+   "file": "media/apps/01M4Y9ZGY4X018EQP2Q7FCEHY8/ppwpwyvc9rzvte5tn6-lg-29a4869b.webp",
+   "position": 19,
+   "caption": "Profile picture confirmation screen with an option toggle to share as a post."
+  },
+  {
+   "file": "media/apps/01M4Y9ZGY4X018EQP2Q7FCEHY8/ppjmdzsgcxmqxzetv2-lg-3e63b2a5.webp",
+   "position": 20,
+   "caption": "Welcome screen displaying the user's selected profile picture and username."
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "id": "01M4Y9NAG08B1EX406Y344APTH",
+ "slug": "duolingo-sk95",
+ "name": "Duolingo",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "quiz",
+  "progress",
+  "home"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/duolingo-sk95",
+ "screens": [
+  {
+   "file": "media/apps/01M4Y9NAG08B1EX406Y344APTH/ppandavxdnx3q607za-lg-fbcc6913.webp",
+   "position": 1,
+   "caption": "Green splash screen displaying the owl mascot face and brand name."
+  },
+  {
+   "file": "media/apps/01M4Y9NAG08B1EX406Y344APTH/ppj1zt4v5dr1k2rg97-lg-873409cb.webp",
+   "position": 2,
+   "caption": "Welcome screen with mascot illustration and buttons to get started or log in."
+  },
+  {
+   "file": "media/apps/01M4Y9NAG08B1EX406Y344APTH/ppssbm6bv9ywmtp36x-lg-73f4245c.webp",
+   "position": 3,
+   "caption": "Introductory onboarding screen featuring mascot greeting the user."
+  },
+  {
+   "file": "media/apps/01M4Y9NAG08B1EX406Y344APTH/ppefrn6d5hx8sf3t60-lg-b6ab5d65.webp",
+   "position": 4,
+   "caption": "Information screen explaining upcoming questions with mascot illustration."
+  },
+  {
+   "file": "media/apps/01M4Y9NAG08B1EX406Y344APTH/pp0b35xccsezsy09ky-lg-061e1461.webp",
+   "position": 5,
+   "caption": "Language selection list with country flags and a progress indicator."
+  },
+  {
+   "file": "media/apps/01M4Y9NAG08B1EX406Y344APTH/ppwmjz90m2a4rvy3mq-lg-d0a12b55.webp",
+   "position": 6,
+   "caption": "Language selection list with French highlighted and active continue button."
+  },
+  {
+   "file": "media/apps/01M4Y9NAG08B1EX406Y344APTH/pppe407jc26vh4891x-lg-b73a37be.webp",
+   "position": 7,
+   "caption": "Course building loading state screen with mascot reading a book."
+  },
+  {
+   "file": "media/apps/01M4Y9NAG08B1EX406Y344APTH/pp4ap6156rcy9e9m76-lg-aa1093cf.webp",
+   "position": 8,
+   "caption": "Language proficiency level selection with radio-style list options."
+  },
+  {
+   "file": "media/apps/01M4Y9NAG08B1EX406Y344APTH/pp8jywkym764cx4gc0-lg-49a48889.webp",
+   "position": 9,
+   "caption": "Multi-choice list asking reasons for learning a language with an owl character at the top."
+  },
+  {
+   "file": "media/apps/01M4Y9NAG08B1EX406Y344APTH/ppvcwfsbwq5dsarem2-lg-9e00c0f1.webp",
+   "position": 10,
+   "caption": "Multiple selected motivation options with green continue button active."
+  },
+  {
+   "file": "media/apps/01M4Y9NAG08B1EX406Y344APTH/pp38v5ede0ggv811rf-lg-537f810a.webp",
+   "position": 11,
+   "caption": "Mascot speaking via speech bubble introducing learning routine setup."
+  },
+  {
+   "file": "media/apps/01M4Y9NAG08B1EX406Y344APTH/ppkdpgy5gxfh7hmqrh-lg-7dc8115a.webp",
+   "position": 12,
+   "caption": "Selection list for choosing daily learning goal commitment in minutes per day."
+  },
+  {
+   "file": "media/apps/01M4Y9NAG08B1EX406Y344APTH/pprqenpf22t4zwp276-lg-fd65eefe.webp",
+   "position": 13,
+   "caption": "Motivational screen showing estimated weekly vocabulary words learned."
+  },
+  {
+   "file": "media/apps/01M4Y9NAG08B1EX406Y344APTH/pp2wa80mt0tgq9eryk-lg-59f8a0bb.webp",
+   "position": 14,
+   "caption": "System dialog prompting for notification permissions with a prompt to remind practice."
+  },
+  {
+   "file": "media/apps/01M4Y9NAG08B1EX406Y344APTH/ppfnmf1w4jxxjsgmbz-lg-15df8c80.webp",
+   "position": 15,
+   "caption": "Home screen widget prompt featuring an illustration of a phone previewing the widget."
+  },
+  {
+   "file": "media/apps/01M4Y9NAG08B1EX406Y344APTH/pp6fttqzbd8dr956vh-lg-75ed9d0e.webp",
+   "position": 16,
+   "caption": "List of expected three-month learning milestones and outcomes with icons."
+  },
+  {
+   "file": "media/apps/01M4Y9NAG08B1EX406Y344APTH/pp9v8wddgeb4rfvdhp-lg-5f937e9e.webp",
+   "position": 17,
+   "caption": "Plan selection screen with Super Duolingo and free options."
+  },
+  {
+   "file": "media/apps/01M4Y9NAG08B1EX406Y344APTH/pps56afps74kpnshw5-lg-6b2f8163.webp",
+   "position": 18,
+   "caption": "Plan selection screen with the free tier chosen and an upgrade note."
+  },
+  {
+   "file": "media/apps/01M4Y9NAG08B1EX406Y344APTH/ppvt4p78wzzvf4znrz-lg-4fd14f6b.webp",
+   "position": 19,
+   "caption": "Choice between starting from scratch or finding proficiency level."
+  },
+  {
+   "file": "media/apps/01M4Y9NAG08B1EX406Y344APTH/ppt7m380mm56e4v7qa-lg-fced15df.webp",
+   "position": 20,
+   "caption": "Mascot announcing the recommended starting score with a Continue button."
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "id": "01M6E55GPA69231WDTH3QAE6AY",
+ "slug": "airtable-web",
+ "name": "Airtable",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "dashboard",
+  "home",
+  "chat bot"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/airtable-web",
+ "screens": [
+  {
+   "file": "media/apps/01M6E55GPA69231WDTH3QAE6AY/pp6es0y79akrj6gqw8-lg-2976843d.webp",
+   "position": 1,
+   "caption": "Product landing page featuring a value proposition, call-to-action buttons, and a preview of a data table."
+  },
+  {
+   "file": "media/apps/01M6E55GPA69231WDTH3QAE6AY/pphs41c1dhxmh16dgr-lg-29e78dd8.webp",
+   "position": 2,
+   "caption": "Sign up page with a work email input field and single sign-on options for Google and Apple."
+  },
+  {
+   "file": "media/apps/01M6E55GPA69231WDTH3QAE6AY/ppmpa95ejs2j6asxgb-lg-16d3f467.webp",
+   "position": 3,
+   "caption": "Sign up form with an entered work email address and an active continue button."
+  },
+  {
+   "file": "media/apps/01M6E55GPA69231WDTH3QAE6AY/ppcmapyczbt8wndhya-lg-4e89c9c2.webp",
+   "position": 4,
+   "caption": "Profile setup form prompting for full name with a pre-filled password field."
+  },
+  {
+   "file": "media/apps/01M6E55GPA69231WDTH3QAE6AY/pphz9fja1y21pb4d1z-lg-9791b5a6.webp",
+   "position": 5,
+   "caption": "Completed profile setup form with full name and password filled before submission."
+  },
+  {
+   "file": "media/apps/01M6E55GPA69231WDTH3QAE6AY/ppphxkxfq1t4njwfh9-lg-435165df.webp",
+   "position": 6,
+   "caption": "AI prompt recommendation screen displaying suggested workflows and templates for marketing."
+  },
+  {
+   "file": "media/apps/01M6E55GPA69231WDTH3QAE6AY/pp3wym8635th2y1c4d-lg-58504cbb.webp",
+   "position": 7,
+   "caption": "Workspace home dashboard with a trial upgrade banner and cards to start building apps."
+  },
+  {
+   "file": "media/apps/01M6E55GPA69231WDTH3QAE6AY/pp034gaptppyed2syd-lg-2309419b.webp",
+   "position": 8,
+   "caption": "Modal prompt offering options to build an app with AI or start from scratch in a workspace."
+  },
+  {
+   "file": "media/apps/01M6E55GPA69231WDTH3QAE6AY/ppxqt1gn0senxfd1ej-lg-4dcb08da.webp",
+   "position": 9,
+   "caption": "AI prompt builder screen displaying an editable starter prompt and suggested template cards."
+  },
+  {
+   "file": "media/apps/01M6E55GPA69231WDTH3QAE6AY/pp66whx5wqhdrqp0j0-lg-283c0773.webp",
+   "position": 10,
+   "caption": "Settings popover open on top of the prompt builder to configure company name, industry, and team."
+  },
+  {
+   "file": "media/apps/01M6E55GPA69231WDTH3QAE6AY/pp0hxenydm4m7zyv3m-lg-b45634b6.webp",
+   "position": 11,
+   "caption": "Settings popover with updated team and industry inputs to tailor subsequent AI prompt suggestions."
+  },
+  {
+   "file": "media/apps/01M6E55GPA69231WDTH3QAE6AY/pp32xxnwr3m5rqghgv-lg-4db859de.webp",
+   "position": 12,
+   "caption": "AI prompt builder screen updated with prompt copy and template cards tailored to a product design team."
+  },
+  {
+   "file": "media/apps/01M6E55GPA69231WDTH3QAE6AY/ppwn7ejzjzg0kmcax5-lg-9974078f.webp",
+   "position": 13,
+   "caption": "AI prompt builder with custom detailed text describing requirements for a project tracking app."
+  },
+  {
+   "file": "media/apps/01M6E55GPA69231WDTH3QAE6AY/ppfexs8821t9er59ab-lg-55ac96d9.webp",
+   "position": 14,
+   "caption": "Prompt builder showing an attached CSV file badge above the custom prompt text."
+  },
+  {
+   "file": "media/apps/01M6E55GPA69231WDTH3QAE6AY/ppraktntwhxpshe902-lg-3c35ad1d.webp",
+   "position": 15,
+   "caption": "Split view showing an AI assistant generating the app while skeleton UI previews the interface."
+  },
+  {
+   "file": "media/apps/01M6E55GPA69231WDTH3QAE6AY/pphzzx2vs5gv5c5wkx-lg-7f3b1a84.webp",
+   "position": 16,
+   "caption": "App builder workspace with an AI assistant panel, data table, and a 14-day team trial modal dialog."
+  },
+  {
+   "file": "media/apps/01M6E55GPA69231WDTH3QAE6AY/ppxzrfj65cn6eahq35-lg-153a3179.webp",
+   "position": 17,
+   "caption": "App interface preview with an AI assistant sidebar, project overview table, and an informative tooltip banner."
+  },
+  {
+   "file": "media/apps/01M6E55GPA69231WDTH3QAE6AY/ppbnfvm2yapyjx2scy-lg-81e8b276.webp",
+   "position": 18,
+   "caption": "App workspace showing an AI chat sidebar on the left and a structured project overview table on the right."
+  },
+  {
+   "file": "media/apps/01M6E55GPA69231WDTH3QAE6AY/ppxs45vnewdz1c6arf-lg-0f68cc11.webp",
+   "position": 19,
+   "caption": "Onboarding app creation screen with an Import data dialog offering CSV, Excel, or Google Sheets options."
+  },
+  {
+   "file": "media/apps/01M6E55GPA69231WDTH3QAE6AY/ppebah5a7w97nx1yrq-lg-20d87401.webp",
+   "position": 20,
+   "caption": "File upload modal with a drag-and-drop zone and source options including Google Drive, Box, and Dropbox."
+  }
+ ]
+}

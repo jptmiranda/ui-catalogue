@@ -1,0 +1,115 @@
+{
+ "id": "01M5Z71W7W3J7CGGCMPMK52ZM9",
+ "slug": "tesla",
+ "name": "Tesla",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "dashboard",
+  "account setup",
+  "product detail"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/tesla",
+ "screens": [
+  {
+   "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pp5wd0w4acg30sjpjy-lg-a17d6835.webp",
+   "position": 1,
+   "caption": "Welcome screen with vehicle imagery and buttons to sign in, create an account, or continue as guest."
+  },
+  {
+   "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pp6xmvyk2thwqj0jbz-lg-8e9dd113.webp",
+   "position": 2,
+   "caption": "Account creation form showing region, language, name inputs, and a captcha verification box."
+  },
+  {
+   "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pp87kkh0t11zxmryd2-lg-f5950213.webp",
+   "position": 3,
+   "caption": "Country selection dropdown with an active search field and software keyboard."
+  },
+  {
+   "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppwchm04rtff1d7882-lg-8685e837.webp",
+   "position": 4,
+   "caption": "Region search field filtered by country query with an on-screen keyboard displayed."
+  },
+  {
+   "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppgmjs8s2mrr4318p5-lg-03847e7f.webp",
+   "position": 5,
+   "caption": "Account registration step displaying selected region, language, and personal name fields."
+  },
+  {
+   "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pp7qpk3aad4kszrah1-lg-873c56be.webp",
+   "position": 6,
+   "caption": "Registration form with filled name fields, completed captcha verification, and a Next button."
+  },
+  {
+   "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppa8p10b3bknqhvkq9-lg-c1c72a90.webp",
+   "position": 7,
+   "caption": "Account creation step with empty fields for email, password, and password confirmation."
+  },
+  {
+   "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppg93ns7xwt5san3y8-lg-298023f2.webp",
+   "position": 8,
+   "caption": "Account credentials screen with filled email, masked passwords, and an active Next button."
+  },
+  {
+   "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppvhs4avr3c5ynm25g-lg-bda3f5d7.webp",
+   "position": 9,
+   "caption": "Email verification form with a six-digit code entry and resend code button."
+  },
+  {
+   "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppy88spmzzs6mkgt5s-lg-169c083d.webp",
+   "position": 10,
+   "caption": "Vehicle status dashboard showing remaining charge time, battery percentage, and quick actions."
+  },
+  {
+   "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppnhx2zdtft04nnnty-lg-70862b36.webp",
+   "position": 11,
+   "caption": "Vehicle charging settings card with slider and list of controls, climate, and location."
+  },
+  {
+   "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pp916yhmceqh4h7yn9-lg-019778db.webp",
+   "position": 12,
+   "caption": "Vehicle management list showing options for roadside service, upgrades, dashcam, and specs."
+  },
+  {
+   "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppmwcbdwz01c3fngpz-lg-89b31d56.webp",
+   "position": 13,
+   "caption": "Top-down view of vehicle with buttons to open the trunk, frunk, and trigger vehicle actions."
+  },
+  {
+   "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppcpve7n4y51ezdpsk-lg-6c6e4de7.webp",
+   "position": 14,
+   "caption": "Tire pressure monitoring display showing cold pressure recommendation and individual tire PSI."
+  },
+  {
+   "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppg9stxvxmaach2p3v-lg-871cf048.webp",
+   "position": 15,
+   "caption": "Vehicle climate control settings with car interior diagram, temperature controls, and defrost toggle."
+  },
+  {
+   "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppwkmbawq9bamvz6jc-lg-465a20c6.webp",
+   "position": 16,
+   "caption": "Expanded climate controls list showing Camp Mode, Dog Mode, and Cabin Overheat Protection options."
+  },
+  {
+   "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pp61y269qdtheq6s6c-lg-f3b42222.webp",
+   "position": 17,
+   "caption": "Climate settings with Dog Mode activated and interior camera view option."
+  },
+  {
+   "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppvm6nskrw1bc52b5y-lg-e61196a5.webp",
+   "position": 18,
+   "caption": "Map view with vehicle location indicator and navigation search bar sheet."
+  },
+  {
+   "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppekk1yxcphwydk4nq-lg-0783a826.webp",
+   "position": 19,
+   "caption": "Map displaying supercharger stations with a bottom sheet showing nearby charger details."
+  },
+  {
+   "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppdxxq1j9r535ayk0m-lg-650adedf.webp",
+   "position": 20,
+   "caption": "List of nearby Superchargers showing distance, price per kWh, and charging speed."
+  }
+ ]
+}

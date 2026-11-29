@@ -1,0 +1,115 @@
+{
+ "id": "01M4YA0R489947TR5VAPTRRSAM",
+ "slug": "shop-3rt9",
+ "name": "Shop",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "chat bot",
+  "checkout",
+  "order detail"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/shop-3rt9",
+ "screens": [
+  {
+   "file": "media/apps/01M4YA0R489947TR5VAPTRRSAM/pps2xycttvtsqmm1tk-lg-dc4d3c05.webp",
+   "position": 1,
+   "caption": "Purple splash screen displaying the brand logo centered on the page."
+  },
+  {
+   "file": "media/apps/01M4YA0R489947TR5VAPTRRSAM/ppgse12kjm12kkyf45-lg-ffdbe4e6.webp",
+   "position": 2,
+   "caption": "Welcome screen featuring floating product items, a Get Started button, and terms agreement text."
+  },
+  {
+   "file": "media/apps/01M4YA0R489947TR5VAPTRRSAM/pp3zprw1swqf90edjq-lg-93360174.webp",
+   "position": 3,
+   "caption": "Welcome screen showing animated product items, a tagline, and a loading indicator inside the button."
+  },
+  {
+   "file": "media/apps/01M4YA0R489947TR5VAPTRRSAM/ppg5hk9fh94hk8615f-lg-0568be15.webp",
+   "position": 4,
+   "caption": "Sign-in sheet prompting for an email address with a keyboard displayed below."
+  },
+  {
+   "file": "media/apps/01M4YA0R489947TR5VAPTRRSAM/ppkdnd7t9t8xvs9ydq-lg-56d8e4cf.webp",
+   "position": 5,
+   "caption": "Sign-in sheet with a filled email address and an active keyboard."
+  },
+  {
+   "file": "media/apps/01M4YA0R489947TR5VAPTRRSAM/ppjhend1tdc0rr3qxf-lg-695a8bff.webp",
+   "position": 6,
+   "caption": "Email verification sheet displaying six empty code input boxes."
+  },
+  {
+   "file": "media/apps/01M4YA0R489947TR5VAPTRRSAM/pp1b04b7b7kvd4mt5b-lg-8da9f9f9.webp",
+   "position": 7,
+   "caption": "Email verification sheet with a six-digit code entered."
+  },
+  {
+   "file": "media/apps/01M4YA0R489947TR5VAPTRRSAM/pp2kfmjy0p2gxh8c9f-lg-eced42c2.webp",
+   "position": 8,
+   "caption": "Email verification sheet showing entered digits highlighted in purple outline boxes."
+  },
+  {
+   "file": "media/apps/01M4YA0R489947TR5VAPTRRSAM/ppsx2v5rknn5bffyrk-lg-4dd42088.webp",
+   "position": 9,
+   "caption": "Loading state during sign-in verification inside an in-app web view."
+  },
+  {
+   "file": "media/apps/01M4YA0R489947TR5VAPTRRSAM/ppvvb82p9q4dyh81fa-lg-dbc65749.webp",
+   "position": 10,
+   "caption": "Order tracking prompt requesting Google email connection with illustrative package graphics."
+  },
+  {
+   "file": "media/apps/01M4YA0R489947TR5VAPTRRSAM/pp5rjmereqq4hwvj9q-lg-3a7e2269.webp",
+   "position": 11,
+   "caption": "Notification prompt screen explaining delivery tracking updates with a sample order card."
+  },
+  {
+   "file": "media/apps/01M4YA0R489947TR5VAPTRRSAM/pp2seeg12wy15f6jn0-lg-42910cda.webp",
+   "position": 12,
+   "caption": "Category preference selection screen with image tiles and gender category buttons."
+  },
+  {
+   "file": "media/apps/01M4YA0R489947TR5VAPTRRSAM/pps1cs85hzmc2hyyk1-lg-a26a7311.webp",
+   "position": 13,
+   "caption": "Category preference screen with Everything selected and a Next button."
+  },
+  {
+   "file": "media/apps/01M4YA0R489947TR5VAPTRRSAM/ppafhbw21aym88mxrs-lg-885fba80.webp",
+   "position": 14,
+   "caption": "Loading feed placeholder with skeleton blocks and a floating tab bar."
+  },
+  {
+   "file": "media/apps/01M4YA0R489947TR5VAPTRRSAM/ppq85wmj5ey4s2ravv-lg-32bc6b3d.webp",
+   "position": 15,
+   "caption": "Shopping home feed featuring brand cards, product carousels, and filter chips."
+  },
+  {
+   "file": "media/apps/01M4YA0R489947TR5VAPTRRSAM/ppt8j1p4fxgk3q2ezt-lg-c29a68d7.webp",
+   "position": 16,
+   "caption": "Shopping home screen featuring personalized brand cards and deal shortcuts."
+  },
+  {
+   "file": "media/apps/01M4YA0R489947TR5VAPTRRSAM/ppg2d4eq5cvmrqb5ck-lg-edfbbd1b.webp",
+   "position": 17,
+   "caption": "Shopping feed displaying jump back in cards and recently viewed items."
+  },
+  {
+   "file": "media/apps/01M4YA0R489947TR5VAPTRRSAM/pp5wydqj3419mgm0en-lg-1b259ede.webp",
+   "position": 18,
+   "caption": "Brand promotion cards with discounts and product carousels."
+  },
+  {
+   "file": "media/apps/01M4YA0R489947TR5VAPTRRSAM/pppr5h7taywrmcjw6z-lg-0fdc6947.webp",
+   "position": 19,
+   "caption": "Brand storefront cards offering order discounts and item carousels."
+  },
+  {
+   "file": "media/apps/01M4YA0R489947TR5VAPTRRSAM/pp7h67hjdhwkfkw73a-lg-b660c08c.webp",
+   "position": 20,
+   "caption": "Featured brand card with full hero photo and horizontal product listing."
+  }
+ ]
+}

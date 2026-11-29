@@ -1,0 +1,115 @@
+{
+ "id": "01M6E4VJ0CWPMQF7JHGRR63WJV",
+ "slug": "origin-web",
+ "name": "Origin",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "dashboard",
+  "charts",
+  "account setup"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/origin-web",
+ "screens": [
+  {
+   "file": "media/apps/01M6E4VJ0CWPMQF7JHGRR63WJV/pp1xfpf86fwdhr6168-lg-b2acec2b.webp",
+   "position": 1,
+   "caption": "Landing page hero with serif headline over a sky photo, get started button and an AI question prompt bar."
+  },
+  {
+   "file": "media/apps/01M6E4VJ0CWPMQF7JHGRR63WJV/pprrfm9d1pybdrsyxd-lg-3815c092.webp",
+   "position": 2,
+   "caption": "Split sign-up page with a $1 for one year offer, Apple and Google buttons and an email field."
+  },
+  {
+   "file": "media/apps/01M6E4VJ0CWPMQF7JHGRR63WJV/pp67qd8pgtf9ex6f66-lg-6db32c30.webp",
+   "position": 3,
+   "caption": "Sign-up page with an email entered, $1 yearly offer, social login buttons and a starry spending chart panel."
+  },
+  {
+   "file": "media/apps/01M6E4VJ0CWPMQF7JHGRR63WJV/ppyfrpkhdejmd2mcyw-lg-38d0d5a2.webp",
+   "position": 4,
+   "caption": "Create account form with email, full legal name and password fields plus a list of password rules."
+  },
+  {
+   "file": "media/apps/01M6E4VJ0CWPMQF7JHGRR63WJV/ppf07qjp27az2e0fpf-lg-5cc78bfc.webp",
+   "position": 5,
+   "caption": "Account form with a very weak password meter and red unmet password requirements."
+  },
+  {
+   "file": "media/apps/01M6E4VJ0CWPMQF7JHGRR63WJV/ppkhpq8ds6aq45sdgs-lg-d3ca5b44.webp",
+   "position": 6,
+   "caption": "Account form with a visible typed password, weak strength meter and unmet rule checklist."
+  },
+  {
+   "file": "media/apps/01M6E4VJ0CWPMQF7JHGRR63WJV/pp4706znx5yqs64xy0-lg-ae54704b.webp",
+   "position": 7,
+   "caption": "Account form with a strong password meter and all password requirements checked in green."
+  },
+  {
+   "file": "media/apps/01M6E4VJ0CWPMQF7JHGRR63WJV/ppztcxqrw1q9n0b7c3-lg-a95c919f.webp",
+   "position": 8,
+   "caption": "Referral offer card to refer 3 friends and renew for $1, with how-it-works steps and copy link button."
+  },
+  {
+   "file": "media/apps/01M6E4VJ0CWPMQF7JHGRR63WJV/pptrm0czzkk7nzer42-lg-5dc8af2c.webp",
+   "position": 9,
+   "caption": "Onboarding question asking where to start, with five goal options and a disabled Next button."
+  },
+  {
+   "file": "media/apps/01M6E4VJ0CWPMQF7JHGRR63WJV/pp7e1n5jscdy96s7kq-lg-b7991985.webp",
+   "position": 10,
+   "caption": "Onboarding goal question with Track my spending selected and the Next button now active."
+  },
+  {
+   "file": "media/apps/01M6E4VJ0CWPMQF7JHGRR63WJV/pp87pd672czge6dyq0-lg-5647653b.webp",
+   "position": 11,
+   "caption": "Prompt to connect bank accounts, with a grid of bank logos over a photo of Earth from space."
+  },
+  {
+   "file": "media/apps/01M6E4VJ0CWPMQF7JHGRR63WJV/pppga6dcddfaqp81z1-lg-65d43936.webp",
+   "position": 12,
+   "caption": "Message confirming a Wise account was linked, with the account card and a Link another account button."
+  },
+  {
+   "file": "media/apps/01M6E4VJ0CWPMQF7JHGRR63WJV/ppvhh4gf66dfesvqkv-lg-991c8231.webp",
+   "position": 13,
+   "caption": "Survey asking how the user heard about the service, with eight source options and a disabled Next."
+  },
+  {
+   "file": "media/apps/01M6E4VJ0CWPMQF7JHGRR63WJV/ppy2mhpvmat94zvmjx-lg-2600da10.webp",
+   "position": 14,
+   "caption": "Survey asking how the user heard about the service, with Friends & Family selected and Next active."
+  },
+  {
+   "file": "media/apps/01M6E4VJ0CWPMQF7JHGRR63WJV/pp36y6a2m8m0c36v50-lg-e1844a6a.webp",
+   "position": 15,
+   "caption": "Limited-time $1 for one year offer in a starry dialog over a faded finance dashboard."
+  },
+  {
+   "file": "media/apps/01M6E4VJ0CWPMQF7JHGRR63WJV/pp51g7by5kaerapwbp-lg-c8975576.webp",
+   "position": 16,
+   "caption": "Finance dashboard with net worth chart, monthly spending calendar, transactions and onboarding progress card."
+  },
+  {
+   "file": "media/apps/01M6E4VJ0CWPMQF7JHGRR63WJV/ppf3ydyfg083dmkhqa-lg-83b2ebac.webp",
+   "position": 17,
+   "caption": "Referral offer card with a three-step how-it-works timeline and buttons to refer friends or copy a link."
+  },
+  {
+   "file": "media/apps/01M6E4VJ0CWPMQF7JHGRR63WJV/ppee1qq6vdyyv5sxa7-lg-3d32428e.webp",
+   "position": 18,
+   "caption": "Add account modal with an institution search field, a grid of popular bank logos and category cards."
+  },
+  {
+   "file": "media/apps/01M6E4VJ0CWPMQF7JHGRR63WJV/pppxgdzq1mte4jwpm7-lg-5d8674c3.webp",
+   "position": 19,
+   "caption": "Add account modal showing search results for \"wise\" as a list of institutions with providers and URLs."
+  },
+  {
+   "file": "media/apps/01M6E4VJ0CWPMQF7JHGRR63WJV/ppkzthej05b9bw5b1r-lg-3bb66a8d.webp",
+   "position": 20,
+   "caption": "Scrolled list of matching institutions in a modal, ending with an option to add an account manually."
+  }
+ ]
+}

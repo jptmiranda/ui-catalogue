@@ -1,0 +1,115 @@
+{
+ "id": "01M5Z5V10KBF0YX6A6WWJVASJN",
+ "slug": "hims-ccuf",
+ "name": "Hims",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "account setup",
+  "checkout",
+  "order detail"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/hims-ccuf",
+ "screens": [
+  {
+   "file": "media/apps/01M5Z5V10KBF0YX6A6WWJVASJN/ppf3bj932rkqmas6t1-lg-cd4165a8.webp",
+   "position": 1,
+   "caption": "Minimal splash screen displaying the brand name logo centered on a white background."
+  },
+  {
+   "file": "media/apps/01M5Z5V10KBF0YX6A6WWJVASJN/pp6ehes8z0qg888tz2-lg-4589c399.webp",
+   "position": 2,
+   "caption": "Welcome screen introducing personalized treatment options with buttons to get started or log in."
+  },
+  {
+   "file": "media/apps/01M5Z5V10KBF0YX6A6WWJVASJN/ppz4tkaytwwarkfnv7-lg-612bc636.webp",
+   "position": 3,
+   "caption": "Welcome screen showcasing treatment category cards with buttons to get started or log in."
+  },
+  {
+   "file": "media/apps/01M5Z5V10KBF0YX6A6WWJVASJN/pp4vzr4pdnwmxdyrrk-lg-9e1f403b.webp",
+   "position": 4,
+   "caption": "Location selection step with a state picker dropdown and telehealth consent checkbox."
+  },
+  {
+   "file": "media/apps/01M5Z5V10KBF0YX6A6WWJVASJN/pp8zsrmwc6bbx3dcpe-lg-2e2201d9.webp",
+   "position": 5,
+   "caption": "Location selection screen with an open wheel picker at the bottom to choose a state."
+  },
+  {
+   "file": "media/apps/01M5Z5V10KBF0YX6A6WWJVASJN/pp0mb3wvt78zb4maaf-lg-a0037fe0.webp",
+   "position": 6,
+   "caption": "Location setup screen with a wheel picker scrolled to New York."
+  },
+  {
+   "file": "media/apps/01M5Z5V10KBF0YX6A6WWJVASJN/ppnzck9dhamz1znr1q-lg-d6c42bbe.webp",
+   "position": 7,
+   "caption": "Location setup screen with New York selected in the dropdown and an unchecked consent box."
+  },
+  {
+   "file": "media/apps/01M5Z5V10KBF0YX6A6WWJVASJN/pp2nd2nz6qdretqgmm-lg-b2a11083.webp",
+   "position": 8,
+   "caption": "Location screen with state chosen, telehealth consent checked, and an active Next button."
+  },
+  {
+   "file": "media/apps/01M5Z5V10KBF0YX6A6WWJVASJN/ppgtmgx50w0zayeamn-lg-e39b4bbc.webp",
+   "position": 9,
+   "caption": "Date of birth entry field with an on-screen numeric keypad."
+  },
+  {
+   "file": "media/apps/01M5Z5V10KBF0YX6A6WWJVASJN/pp51jybwkvg7ygyc5s-lg-e59a558c.webp",
+   "position": 10,
+   "caption": "Date of birth input completed with an active next button."
+  },
+  {
+   "file": "media/apps/01M5Z5V10KBF0YX6A6WWJVASJN/pp00t86wyqkk86pgr4-lg-1491f4bc.webp",
+   "position": 11,
+   "caption": "Sign up form with an email text field and social login options."
+  },
+  {
+   "file": "media/apps/01M5Z5V10KBF0YX6A6WWJVASJN/ppyafth6hhxp9bz2s8-lg-ec7e8dbf.webp",
+   "position": 12,
+   "caption": "Sign up form with entered email address and a continue button."
+  },
+  {
+   "file": "media/apps/01M5Z5V10KBF0YX6A6WWJVASJN/ppzhr2fd1ftgvr7s1d-lg-3d5e65ee.webp",
+   "position": 13,
+   "caption": "Sign up form showing email and password input fields."
+  },
+  {
+   "file": "media/apps/01M5Z5V10KBF0YX6A6WWJVASJN/pp20mwd6gw3pndbg9z-lg-95b80f86.webp",
+   "position": 14,
+   "caption": "Sign up form with focused password field."
+  },
+  {
+   "file": "media/apps/01M5Z5V10KBF0YX6A6WWJVASJN/pp54c9z7kbxjmcqcmr-lg-8939c143.webp",
+   "position": 15,
+   "caption": "Sign up form with email, password, and confirm password fields."
+  },
+  {
+   "file": "media/apps/01M5Z5V10KBF0YX6A6WWJVASJN/pp6b4720xksgdaaq9g-lg-ceadcd84.webp",
+   "position": 16,
+   "caption": "Push notification permission request with an order status preview card."
+  },
+  {
+   "file": "media/apps/01M5Z5V10KBF0YX6A6WWJVASJN/ppwbze0kbkxt9rcf5w-lg-ade3e682.webp",
+   "position": 17,
+   "caption": "Home screen greeting new users with subscription setup prompts and a weight loss survey banner."
+  },
+  {
+   "file": "media/apps/01M5Z5V10KBF0YX6A6WWJVASJN/ppc0bp6zds30sc20x1-lg-f0ad1b09.webp",
+   "position": 18,
+   "caption": "Dashboard showing prescription request review status and an option to add treatments."
+  },
+  {
+   "file": "media/apps/01M5Z5V10KBF0YX6A6WWJVASJN/pp334d2scrch79hs27-lg-68975b03.webp",
+   "position": 19,
+   "caption": "Home dashboard displaying prescription fulfillment progress and active subscription management options."
+  },
+  {
+   "file": "media/apps/01M5Z5V10KBF0YX6A6WWJVASJN/pphny4x0pt7cmav6b1-lg-abdddffc.webp",
+   "position": 20,
+   "caption": "Featured treatment promotion with a hero photo and informational treatment cards."
+  }
+ ]
+}

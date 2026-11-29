@@ -1,0 +1,115 @@
+{
+ "id": "01M6E4QJJSG1X4ZJRRKCM1S4WN",
+ "slug": "linear-web",
+ "name": "Linear",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "chat bot",
+  "comments",
+  "note detail"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/linear-web",
+ "screens": [
+  {
+   "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppc7dg0qkhfsw4w95a-lg-4f582ffb.webp",
+   "position": 1,
+   "caption": "Dark marketing landing page with a large headline, sign up button and a product preview of an issue tracker."
+  },
+  {
+   "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppb5mst6g54cb6prw5-lg-bf31d0da.webp",
+   "position": 2,
+   "caption": "Workspace signup with Google, email and SAML SSO options plus a log in link."
+  },
+  {
+   "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppghkbdeg7w8c8ba64-lg-5042a76c.webp",
+   "position": 3,
+   "caption": "Email address entry with an empty field, continue button and back to login link."
+  },
+  {
+   "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp7v29w013by5xh0c8-lg-6b07d5e5.webp",
+   "position": 4,
+   "caption": "Email address field filled in with a hidden address above a continue with email button."
+  },
+  {
+   "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppvxyapgzepqn6fm4g-lg-d480df25.webp",
+   "position": 5,
+   "caption": "Check your email message saying a temporary login link was sent, with an enter code manually button."
+  },
+  {
+   "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppvfw5azfc2p1ck24b-lg-d9613a43.webp",
+   "position": 6,
+   "caption": "Login code entry with an empty code field and a continue with login code button."
+  },
+  {
+   "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp7pa9d7kdqg2rvdpj-lg-bbd8c9b7.webp",
+   "position": 7,
+   "caption": "Login code field filled with a ten-character code above a continue with login code button."
+  },
+  {
+   "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppa28pgqck2k5btzaf-lg-7e36eb01.webp",
+   "position": 8,
+   "caption": "Create a new workspace form with name and URL fields, hosting region dropdown and a required error."
+  },
+  {
+   "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppy5dm8cspnj89v1c2-lg-451dbb38.webp",
+   "position": 9,
+   "caption": "Workspace creation form with name and URL fields, a hosting region dropdown and a create button."
+  },
+  {
+   "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppgs2bjgcnw2fw2c0h-lg-cb719d61.webp",
+   "position": 10,
+   "caption": "Welcome message with the app icon, short product tagline, get started button and step dots."
+  },
+  {
+   "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppqd2nkkxf3j890pkx-lg-ff32b294.webp",
+   "position": 11,
+   "caption": "Theme choice between light and dark previews with a continue button and step dots."
+  },
+  {
+   "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppjw056k0b0mwgnjd0-lg-85d39958.webp",
+   "position": 12,
+   "caption": "Command menu intro prompting a Command plus K shortcut shown as keyboard keys."
+  },
+  {
+   "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp61fxa7j8dfszxzfq-lg-a004b72e.webp",
+   "position": 13,
+   "caption": "GitHub integration prompt listing three benefits with an authenticate button and skip link."
+  },
+  {
+   "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pptz3nke34k7sayayn-lg-fe9189fd.webp",
+   "position": 14,
+   "caption": "Invite co-workers form with an email field, send invites button and skip options."
+  },
+  {
+   "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppgm0vpzezbsjd14zk-lg-7123c4f6.webp",
+   "position": 15,
+   "caption": "Subscribe to updates step with changelog and marketing email toggles off and a follow on X button."
+  },
+  {
+   "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp70xb9e6tpz47zv2x-lg-04d9c384.webp",
+   "position": 16,
+   "caption": "Subscribe to updates step with both email toggles switched on and an active continue button."
+  },
+  {
+   "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pprw2b9gk13sh3w76e-lg-790de91e.webp",
+   "position": 17,
+   "caption": "Onboarding completion message with three tip cards for inviting the team, integrations and keyboard shortcuts."
+  },
+  {
+   "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp4k71c6xcrj446pty-lg-006d7954.webp",
+   "position": 18,
+   "caption": "AI assistant start page with an empty prompt box, skills menu and example prompt cards beside a sidebar."
+  },
+  {
+   "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppgecwyvzadrn91qw8-lg-ef387c37.webp",
+   "position": 19,
+   "caption": "AI prompt box filled with a question asking which tasks need to be completed, ready to send."
+  },
+  {
+   "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppppd0qwfxdxw08vjn-lg-31b5d703.webp",
+   "position": 20,
+   "caption": "AI chat thread showing the user's question and a thinking status while the assistant checks assigned issues."
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "id": "01M6AZCQADPTJ898DKN7PDR5VV",
+ "slug": "plane",
+ "name": "Plane",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "note detail",
+  "dashboard",
+  "charts"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/plane",
+ "screens": [
+  {
+   "file": "media/apps/01M6AZCQADPTJ898DKN7PDR5VV/pp1bj8nhzy7kgqq98b-lg-77d65b3e.webp",
+   "position": 1,
+   "caption": "Marketing landing page with a project management headline, two call-to-action buttons and a product preview."
+  },
+  {
+   "file": "media/apps/01M6AZCQADPTJ898DKN7PDR5VV/ppqpjam89xa5sz96xk-lg-a69aa3d4.webp",
+   "position": 2,
+   "caption": "Sign-up form with Google, GitHub and single sign-on options plus an empty email field."
+  },
+  {
+   "file": "media/apps/01M6AZCQADPTJ898DKN7PDR5VV/pp00jhpjx03p9a40pg-lg-2714759f.webp",
+   "position": 3,
+   "caption": "Sign-up form with a filled email field and the Continue button now enabled."
+  },
+  {
+   "file": "media/apps/01M6AZCQADPTJ898DKN7PDR5VV/pp1ehmnw2k45f8p3fp-lg-27933ac5.webp",
+   "position": 4,
+   "caption": "Sign-up form asking for a unique code sent by email, with a resend link and disabled Continue button."
+  },
+  {
+   "file": "media/apps/01M6AZCQADPTJ898DKN7PDR5VV/ppepz94vpsy8nyfm1h-lg-0b68555a.webp",
+   "position": 5,
+   "caption": "Email verification step with a six-digit code entered and the Continue button active."
+  },
+  {
+   "file": "media/apps/01M6AZCQADPTJ898DKN7PDR5VV/pppg4qgtyczwantdrf-lg-cccd0048.webp",
+   "position": 6,
+   "caption": "Profile creation form with an avatar upload, full name field and optional password section."
+  },
+  {
+   "file": "media/apps/01M6AZCQADPTJ898DKN7PDR5VV/ppsmtf3davbnqa3h84-lg-08f4b6ba.webp",
+   "position": 7,
+   "caption": "Profile form completed with a photo, name and expanded password fields showing a match confirmation."
+  },
+  {
+   "file": "media/apps/01M6AZCQADPTJ898DKN7PDR5VV/ppvdsfmembab48f4xr-lg-b563dd9f.webp",
+   "position": 8,
+   "caption": "Role selection list with options like Product Manager, Designer and Developer, plus Skip."
+  },
+  {
+   "file": "media/apps/01M6AZCQADPTJ898DKN7PDR5VV/pppqrnb51ma1ay3frt-lg-eea7808a.webp",
+   "position": 9,
+   "caption": "Role selection step listing job titles with icons, one checked, and a progress bar at the top."
+  },
+  {
+   "file": "media/apps/01M6AZCQADPTJ898DKN7PDR5VV/ppcrk7qt13x311zxq1-lg-48a0a986.webp",
+   "position": 10,
+   "caption": "Goals questionnaire with unchecked checkbox options and a profile setup success toast."
+  },
+  {
+   "file": "media/apps/01M6AZCQADPTJ898DKN7PDR5VV/ppxt5psm197bf84mj8-lg-6095b3f2.webp",
+   "position": 11,
+   "caption": "Goals questionnaire with two checked options and an enabled Continue button."
+  },
+  {
+   "file": "media/apps/01M6AZCQADPTJ898DKN7PDR5VV/ppgyxcvea0s4bp7ab5-lg-fd99b3c8.webp",
+   "position": 12,
+   "caption": "Workspace creation form showing required field errors, team size chips and a success toast."
+  },
+  {
+   "file": "media/apps/01M6AZCQADPTJ898DKN7PDR5VV/ppf4ayhtwrdh26nz51-lg-9fab674f.webp",
+   "position": 13,
+   "caption": "Workspace creation form with name and URL filled in and team size chips not yet chosen."
+  },
+  {
+   "file": "media/apps/01M6AZCQADPTJ898DKN7PDR5VV/pps0bm80ss8sq6w3r3-lg-bd9236c3.webp",
+   "position": 14,
+   "caption": "Completed workspace form with 2-10 team size selected and an active Create workspace button."
+  },
+  {
+   "file": "media/apps/01M6AZCQADPTJ898DKN7PDR5VV/ppbc726z379s3wj5je-lg-982a78b8.webp",
+   "position": 15,
+   "caption": "Teammate invite form with email fields, role dropdowns and a workspace created toast."
+  },
+  {
+   "file": "media/apps/01M6AZCQADPTJ898DKN7PDR5VV/ppx28bahvakgm4r2dk-lg-0315d997.webp",
+   "position": 16,
+   "caption": "Teammate invite form with two emails assigned Member and Guest roles and an active Continue button."
+  },
+  {
+   "file": "media/apps/01M6AZCQADPTJ898DKN7PDR5VV/ppzpx7evkn5efjdhw5-lg-05e45e76.webp",
+   "position": 17,
+   "caption": "Teammate invite form with email fields, role dropdowns and a success toast confirming invitations were sent."
+  },
+  {
+   "file": "media/apps/01M6AZCQADPTJ898DKN7PDR5VV/pp9yw3p6nhbtkwbb4m-lg-e10189b6.webp",
+   "position": 18,
+   "caption": "Plain grey loading page with the black brand mark centered."
+  },
+  {
+   "file": "media/apps/01M6AZCQADPTJ898DKN7PDR5VV/pp6712v7drfdqgmvpe-lg-242bd663.webp",
+   "position": 19,
+   "caption": "Welcome page with a 14-day business trial banner and a get started checklist of setup tasks."
+  },
+  {
+   "file": "media/apps/01M6AZCQADPTJ898DKN7PDR5VV/ppna37qkjcpae5wkgm-lg-ec4f4ad3.webp",
+   "position": 20,
+   "caption": "Get started page scrolled to team invite, integration connect buttons, help links and tool comparisons."
+  }
+ ]
+}

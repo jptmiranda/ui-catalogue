@@ -1,0 +1,115 @@
+{
+ "id": "01M7Z7D1WZ2F83HTHYPFSPC9RW",
+ "slug": "grok-bot-98w4",
+ "name": "Grok Bot",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "chat bot",
+  "chat detail",
+  "browser"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/grok-bot-98w4",
+ "screens": [
+  {
+   "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppkg8bsz0av8cryre0-lg-0156958f.webp",
+   "position": 1,
+   "caption": "Welcome screen with colorful abstract character blobs and a sign-in button."
+  },
+  {
+   "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppb3j7tdqdkpx9gc64-lg-066127e2.webp",
+   "position": 2,
+   "caption": "Web authentication loading page with a progress spinner."
+  },
+  {
+   "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pphbm51gpghdwt9qnb-lg-15bdbb69.webp",
+   "position": 3,
+   "caption": "Sign-in screen featuring social authentication buttons and an email address text field."
+  },
+  {
+   "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppacp7s7fqfjsmk734-lg-a8389bf3.webp",
+   "position": 4,
+   "caption": "Sign-up form with input fields for first name, last name, and email address."
+  },
+  {
+   "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppehenner11hxnv50w-lg-988c45bb.webp",
+   "position": 5,
+   "caption": "Completed account registration form showing filled name and email fields."
+  },
+  {
+   "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp2c1hqqqb9q15xcxn-lg-4550da79.webp",
+   "position": 6,
+   "caption": "Password creation screen with option to continue with email code."
+  },
+  {
+   "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppvxankwnw6fhkqg0w-lg-3ebc7e16.webp",
+   "position": 7,
+   "caption": "Password creation screen with masked password entered and a continue button."
+  },
+  {
+   "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pprpy83vf8qg05kw2s-lg-02830e37.webp",
+   "position": 8,
+   "caption": "Six-digit verification code entry screen with a countdown resend link."
+  },
+  {
+   "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppbstzh0g76nrwaz6w-lg-9d5d590f.webp",
+   "position": 9,
+   "caption": "Phone number entry form within an in-app browser view."
+  },
+  {
+   "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppf7afheh1c69dghbv-lg-1e3aa423.webp",
+   "position": 10,
+   "caption": "Filled phone number entry form with a verification code button."
+  },
+  {
+   "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppzsh68m4k84wdq30a-lg-36e0b664.webp",
+   "position": 11,
+   "caption": "Data sharing consent screen with a toggle switch and continue button."
+  },
+  {
+   "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp5105ppsq75x5q89q-lg-5c129f90.webp",
+   "position": 12,
+   "caption": "Account authorization prompt showing selected user profile."
+  },
+  {
+   "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppasx7774azz9q5rz1-lg-291e1d5a.webp",
+   "position": 13,
+   "caption": "Success message indicating sign-in completion in browser."
+  },
+  {
+   "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp5p00jhb2jaz16gte-lg-715ff78f.webp",
+   "position": 14,
+   "caption": "Subscription requirement screen with a Get Ultra button."
+  },
+  {
+   "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppc18n7xx2hhmc651x-lg-18a536de.webp",
+   "position": 15,
+   "caption": "Modal sheet presenting a monthly Ultra plan subscription with feature checklist and pricing."
+  },
+  {
+   "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppsssk425vaj519rqa-lg-feb1b280.webp",
+   "position": 16,
+   "caption": "Subscription sheet with an active loading indicator inside the purchase button."
+  },
+  {
+   "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pperwb1rys4fea9a4z-lg-79a42d77.webp",
+   "position": 17,
+   "caption": "Centered loading spinner with status text for bot setup."
+  },
+  {
+   "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppq24zb1ykfanzp0za-lg-a134ec86.webp",
+   "position": 18,
+   "caption": "Onboarding walkthrough slide introducing the bot with a prompt input example and page dots."
+  },
+  {
+   "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppazdwzv7c8zssje6h-lg-83128292.webp",
+   "position": 19,
+   "caption": "Introductory onboarding screen with a mascot graphic, page dots, and a continue button."
+  },
+  {
+   "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp76kz3eqfvt58a6wz-lg-b766c232.webp",
+   "position": 20,
+   "caption": "Onboarding intro explaining bot capabilities with an illustration of stacked desktop windows."
+  }
+ ]
+}

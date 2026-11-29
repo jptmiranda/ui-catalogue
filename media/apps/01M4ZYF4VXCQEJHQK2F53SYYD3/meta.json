@@ -1,0 +1,115 @@
+{
+ "id": "01M4ZYF4VXCQEJHQK2F53SYYD3",
+ "slug": "open-6wnf",
+ "name": "Open",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "account setup",
+  "progress",
+  "home"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/open-6wnf",
+ "screens": [
+  {
+   "file": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppz9mgsxmvwsyk8d0m-lg-610d0c60.webp",
+   "position": 1,
+   "caption": "App welcome screen with logo title, Create account button, and Sign in link on a solid black background."
+  },
+  {
+   "file": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppt6cdsa42m9da6d7t-lg-10a4a016.webp",
+   "position": 2,
+   "caption": "Welcome screen displaying the app logo over a peaceful background video or image with login buttons."
+  },
+  {
+   "file": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppxftfjy4trakbw94q-lg-9856244f.webp",
+   "position": 3,
+   "caption": "Signup options screen with buttons to create an account via Apple or Email over a background portrait."
+  },
+  {
+   "file": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppjc27qr4pqtaqt8g0-lg-9a97d38d.webp",
+   "position": 4,
+   "caption": "Email address input field with an open software keyboard."
+  },
+  {
+   "file": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppvjs40jfgjy0aryc7-lg-22f4154c.webp",
+   "position": 5,
+   "caption": "Email input step with an email address filled in and a next arrow button active."
+  },
+  {
+   "file": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppafy1t40909qhmcj8-lg-fd8e788c.webp",
+   "position": 6,
+   "caption": "Password creation screen with input line, minimum character requirement, and show password toggle."
+  },
+  {
+   "file": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pprmb90cr22f8x3pmb-lg-9a59d94b.webp",
+   "position": 7,
+   "caption": "Password creation screen with password entered, checkmark validation, and next step button."
+  },
+  {
+   "file": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppa0m0ypeyt51cr5cd-lg-f52e22f8.webp",
+   "position": 8,
+   "caption": "Name entry screen with fields for first name and last name above an active keyboard."
+  },
+  {
+   "file": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppaee6hk1amcbs5ke9-lg-e946e59b.webp",
+   "position": 9,
+   "caption": "First and last name input fields with an on-screen keyboard during onboarding."
+  },
+  {
+   "file": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppfdaz3nmf303ta4qr-lg-3325bdc2.webp",
+   "position": 10,
+   "caption": "Username input field with keyboard open during onboarding setup."
+  },
+  {
+   "file": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppr1spccgppfjjz5xm-lg-a8ccb7db.webp",
+   "position": 11,
+   "caption": "Username field filled with a checkmark and an active continue button."
+  },
+  {
+   "file": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp833dwmqr391zxvwd-lg-81a4b139.webp",
+   "position": 12,
+   "caption": "Location entry text field asking where the user lives."
+  },
+  {
+   "file": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppk3wmscq8dt1deg2h-lg-1097189f.webp",
+   "position": 13,
+   "caption": "Profile photo upload screen with circular avatar placeholder and user name."
+  },
+  {
+   "file": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppg1v5m76a7j8j1m5s-lg-87326c6b.webp",
+   "position": 14,
+   "caption": "Date of birth picker screen with empty month, day, and year slots."
+  },
+  {
+   "file": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp734rz5mh90363s0t-lg-005915a4.webp",
+   "position": 15,
+   "caption": "Date of birth selection wheel with January 1, 2000 selected."
+  },
+  {
+   "file": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppg0ktg0ca75kfjrya-lg-f7f9213e.webp",
+   "position": 16,
+   "caption": "Notification permission prompt showing a lock screen notification preview."
+  },
+  {
+   "file": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp7g4qr11vfphw6srj-lg-ad92245b.webp",
+   "position": 17,
+   "caption": "Permission screen prompting to connect Apple Health for personal insights."
+  },
+  {
+   "file": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp9vn6bjhj1atnyf2t-lg-f20f56ff.webp",
+   "position": 18,
+   "caption": "Paywall offering a 7-day free trial with list of features and start button."
+  },
+  {
+   "file": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppr1ek7v42b83280cm-lg-ac112b2b.webp",
+   "position": 19,
+   "caption": "Survey asking how the user heard about the app with pill-shaped options."
+  },
+  {
+   "file": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppgm70pajbg5vrj48q-lg-a57b1524.webp",
+   "position": 20,
+   "caption": "Survey question with the Ads option selected and an enabled next button."
+  }
+ ]
+}

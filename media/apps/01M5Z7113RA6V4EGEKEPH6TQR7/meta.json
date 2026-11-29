@@ -1,0 +1,115 @@
+{
+ "id": "01M5Z7113RA6V4EGEKEPH6TQR7",
+ "slug": "binance",
+ "name": "Binance",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "charts",
+  "dashboard",
+  "verification"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/binance",
+ "screens": [
+  {
+   "file": "media/apps/01M5Z7113RA6V4EGEKEPH6TQR7/ppwz3qb8sz5zz9s3j9-lg-d83728f8.webp",
+   "position": 1,
+   "caption": "Splash screen with the gold logo and wordmark centered on a plain white background."
+  },
+  {
+   "file": "media/apps/01M5Z7113RA6V4EGEKEPH6TQR7/pp93qhz4mc2dmar6f6-lg-eab19cc4.webp",
+   "position": 2,
+   "caption": "Experience level selection with options for new or familiar crypto traders."
+  },
+  {
+   "file": "media/apps/01M5Z7113RA6V4EGEKEPH6TQR7/pptrtpwe7bnzc44rr3-lg-2f089993.webp",
+   "position": 3,
+   "caption": "Experience level selection with two cards to choose trading familiarity."
+  },
+  {
+   "file": "media/apps/01M5Z7113RA6V4EGEKEPH6TQR7/ppn37gw3v6j16tm2zy-lg-67c77adb.webp",
+   "position": 4,
+   "caption": "Registration form with email or phone input, terms checkbox, and social signup buttons."
+  },
+  {
+   "file": "media/apps/01M5Z7113RA6V4EGEKEPH6TQR7/ppfxpw2pj6kdw8xqb6-lg-486ebe6e.webp",
+   "position": 5,
+   "caption": "Email entry field with an active keyboard and autofill suggestions."
+  },
+  {
+   "file": "media/apps/01M5Z7113RA6V4EGEKEPH6TQR7/ppwajjjmvsmk58eygp-lg-ea0ab4b4.webp",
+   "position": 6,
+   "caption": "Signup form displaying an entered email address and unchecked terms agreement."
+  },
+  {
+   "file": "media/apps/01M5Z7113RA6V4EGEKEPH6TQR7/pp566q5fg1hhs00yqr-lg-00de3cc5.webp",
+   "position": 7,
+   "caption": "Signup form with entered email and checked agreement box enabling continuation."
+  },
+  {
+   "file": "media/apps/01M5Z7113RA6V4EGEKEPH6TQR7/ppydqsxym4xhvqmgf6-lg-010499bd.webp",
+   "position": 8,
+   "caption": "Email verification form with a verification code input field and countdown notice."
+  },
+  {
+   "file": "media/apps/01M5Z7113RA6V4EGEKEPH6TQR7/ppdc6qdenbgckjje99-lg-ba93c286.webp",
+   "position": 9,
+   "caption": "Email verification input screen with a 6-digit code entered and a continue button."
+  },
+  {
+   "file": "media/apps/01M5Z7113RA6V4EGEKEPH6TQR7/pp58wy0jgxzh4f19ag-lg-81d6c16b.webp",
+   "position": 10,
+   "caption": "Password creation screen with an empty password field and rule validation requirements."
+  },
+  {
+   "file": "media/apps/01M5Z7113RA6V4EGEKEPH6TQR7/ppvrd7jgtka736p7gn-lg-fe0948b5.webp",
+   "position": 11,
+   "caption": "Password creation screen with filled password and satisfied requirement indicators."
+  },
+  {
+   "file": "media/apps/01M5Z7113RA6V4EGEKEPH6TQR7/ppvhd7ypz8hk5ratqp-lg-86de0d3b.webp",
+   "position": 12,
+   "caption": "Welcome confirmation screen with a success checkmark badge and referral invitation prompt."
+  },
+  {
+   "file": "media/apps/01M5Z7113RA6V4EGEKEPH6TQR7/pph36z6sje4y01m27a-lg-15d2db23.webp",
+   "position": 13,
+   "caption": "Welcome screen showing selection of 'No' inviter and an animated loading state on the button."
+  },
+  {
+   "file": "media/apps/01M5Z7113RA6V4EGEKEPH6TQR7/ppawvv31hhdk53j45y-lg-f247f9cf.webp",
+   "position": 14,
+   "caption": "Identity verification setup page showing residence dropdowns and document type selection options."
+  },
+  {
+   "file": "media/apps/01M5Z7113RA6V4EGEKEPH6TQR7/ppah4b2xzkfn059qm4-lg-af13cb3f.webp",
+   "position": 15,
+   "caption": "Document type selection screen with residence, issuing country, and document type options."
+  },
+  {
+   "file": "media/apps/01M5Z7113RA6V4EGEKEPH6TQR7/pps2tr1fgmj7qrte50-lg-0cd7df2d.webp",
+   "position": 16,
+   "caption": "Document verification method selection screen with photo capture and upload options."
+  },
+  {
+   "file": "media/apps/01M5Z7113RA6V4EGEKEPH6TQR7/ppx83mbrpng1xf1ffc-lg-3ab6ce3d.webp",
+   "position": 17,
+   "caption": "Liveness check guidelines screen displaying an illustrated sun icon and instruction checklist."
+  },
+  {
+   "file": "media/apps/01M5Z7113RA6V4EGEKEPH6TQR7/ppfdcgnwq8k28nxzsg-lg-51719843.webp",
+   "position": 18,
+   "caption": "Camera viewfinder screen with an oval cutout overlay for facial scanning."
+  },
+  {
+   "file": "media/apps/01M5Z7113RA6V4EGEKEPH6TQR7/pp63r2xdvgmz33zyme-lg-35db3cb0.webp",
+   "position": 19,
+   "caption": "Loading screen showing a processing liveness check message."
+  },
+  {
+   "file": "media/apps/01M5Z7113RA6V4EGEKEPH6TQR7/pp30p59s1b5gnhh8ma-lg-ffd57f08.webp",
+   "position": 20,
+   "caption": "Form screen to confirm extracted personal information including nationality, name, and address."
+  }
+ ]
+}

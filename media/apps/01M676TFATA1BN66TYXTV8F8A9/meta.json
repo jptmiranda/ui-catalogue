@@ -1,0 +1,115 @@
+{
+ "id": "01M676TFATA1BN66TYXTV8F8A9",
+ "slug": "revolut-business",
+ "name": "Revolut Business",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "account setup",
+  "billing",
+  "order detail"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/revolut-business",
+ "screens": [
+  {
+   "file": "media/apps/01M676TFATA1BN66TYXTV8F8A9/ppybn2af9tafxxvzzc-lg-773e873a.webp",
+   "position": 1,
+   "caption": "Black splash with a centered white wordmark logo."
+  },
+  {
+   "file": "media/apps/01M676TFATA1BN66TYXTV8F8A9/pp4q13n0d2vfgj5fkq-lg-c670acc0.webp",
+   "position": 2,
+   "caption": "Welcome carousel slide with a 3D silver coin over light streaks and create account and log in buttons."
+  },
+  {
+   "file": "media/apps/01M676TFATA1BN66TYXTV8F8A9/pp63e3ktccbbkjs26h-lg-e8a2f740.webp",
+   "position": 3,
+   "caption": "Intro slide about managing 30+ currencies with a 3D globe ringed by orange orbits."
+  },
+  {
+   "file": "media/apps/01M676TFATA1BN66TYXTV8F8A9/pp31f59td84j90hpty-lg-a28cd11a.webp",
+   "position": 4,
+   "caption": "Intro slide about controlling spend showing stacked 3D business payment cards."
+  },
+  {
+   "file": "media/apps/01M676TFATA1BN66TYXTV8F8A9/ppmyjx8m4fh1w6nvc0-lg-ae8aca8c.webp",
+   "position": 5,
+   "caption": "Intro slide about linking and syncing tools with 3D metallic and orange blocks on navy."
+  },
+  {
+   "file": "media/apps/01M676TFATA1BN66TYXTV8F8A9/ppzkyqer711m8snhgk-lg-1561443f.webp",
+   "position": 6,
+   "caption": "Intro slide about security with layered 3D glass and metal chip illustration."
+  },
+  {
+   "file": "media/apps/01M676TFATA1BN66TYXTV8F8A9/pp5kejb6jr4s757bmb-lg-0fbed321.webp",
+   "position": 7,
+   "caption": "Country of incorporation picker set to Singapore, with terms notice and a continue button."
+  },
+  {
+   "file": "media/apps/01M676TFATA1BN66TYXTV8F8A9/pp8xazg52ycabq4jtp-lg-9356ccbe.webp",
+   "position": 8,
+   "caption": "Legal business type selector with a marketing opt-in checkbox and a disabled continue button."
+  },
+  {
+   "file": "media/apps/01M676TFATA1BN66TYXTV8F8A9/ppt9p1r8029qkcppma-lg-f3990361.webp",
+   "position": 9,
+   "caption": "Bottom sheet listing legal business types such as private company, partnership and public company."
+  },
+  {
+   "file": "media/apps/01M676TFATA1BN66TYXTV8F8A9/ppgb83cx4vjshyx4h6-lg-10c1d3a9.webp",
+   "position": 10,
+   "caption": "Legal business type form with a selected dropdown value, unchecked marketing opt-in box and Continue button."
+  },
+  {
+   "file": "media/apps/01M676TFATA1BN66TYXTV8F8A9/ppkdhhgd3fwr7tb9g7-lg-0612cd8a.webp",
+   "position": 11,
+   "caption": "Legal business type form with the marketing updates checkbox ticked above a Continue button."
+  },
+  {
+   "file": "media/apps/01M676TFATA1BN66TYXTV8F8A9/ppfmz5webrphmt335y-lg-e897d34a.webp",
+   "position": 12,
+   "caption": "Account creation form with an empty email field and Google and Apple sign-up options."
+  },
+  {
+   "file": "media/apps/01M676TFATA1BN66TYXTV8F8A9/ppr2ga0fcmnd40pq9d-lg-13824730.webp",
+   "position": 13,
+   "caption": "Account creation form with an entered email, active Continue button and social sign-up options."
+  },
+  {
+   "file": "media/apps/01M676TFATA1BN66TYXTV8F8A9/pp5jn2jxsks1pp1m27-lg-2394260f.webp",
+   "position": 14,
+   "caption": "Dialog asking whether the entered email is correct, with Confirm and Go back buttons."
+  },
+  {
+   "file": "media/apps/01M676TFATA1BN66TYXTV8F8A9/pp7c5zjxs8ztpq1sp4-lg-4a51204b.webp",
+   "position": 15,
+   "caption": "Prompt to check the inbox for a verification email, with an envelope icon and Go to inbox button."
+  },
+  {
+   "file": "media/apps/01M676TFATA1BN66TYXTV8F8A9/ppa4e8hzm20cp00dg8-lg-550dc326.webp",
+   "position": 16,
+   "caption": "Phone number entry with a country code picker and a number pad."
+  },
+  {
+   "file": "media/apps/01M676TFATA1BN66TYXTV8F8A9/ppekwss11wd77hxf4y-lg-013b7140.webp",
+   "position": 17,
+   "caption": "Phone number entry with a Singapore country code selector, Continue button and numeric keypad."
+  },
+  {
+   "file": "media/apps/01M676TFATA1BN66TYXTV8F8A9/ppdsgyfmfh9z7deshf-lg-4d86fc46.webp",
+   "position": 18,
+   "caption": "Dialog asking to confirm the entered phone number, with Confirm and Go back buttons."
+  },
+  {
+   "file": "media/apps/01M676TFATA1BN66TYXTV8F8A9/pp8e7h47qt0a996d9n-lg-54e96490.webp",
+   "position": 19,
+   "caption": "Empty 6-digit code entry boxes for a code sent by SMS to a masked phone number."
+  },
+  {
+   "file": "media/apps/01M676TFATA1BN66TYXTV8F8A9/ppb9negmqa064b3sc0-lg-35d3162e.webp",
+   "position": 20,
+   "caption": "6-digit verification code being typed, with five boxes filled and one remaining."
+  }
+ ]
+}

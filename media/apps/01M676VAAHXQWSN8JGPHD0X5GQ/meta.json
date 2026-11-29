@@ -1,0 +1,115 @@
+{
+ "id": "01M676VAAHXQWSN8JGPHD0X5GQ",
+ "slug": "booking-com",
+ "name": "Booking.com",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "checkout",
+  "home",
+  "order detail"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/booking-com",
+ "screens": [
+  {
+   "file": "media/apps/01M676VAAHXQWSN8JGPHD0X5GQ/ppsx7wkqn87ssq69k9-lg-5c021550.webp",
+   "position": 1,
+   "caption": "Splash with a white wordmark logo centered on a solid deep blue background."
+  },
+  {
+   "file": "media/apps/01M676VAAHXQWSN8JGPHD0X5GQ/ppx1kvcmaq2kbaxjq6-lg-e9fb230e.webp",
+   "position": 2,
+   "caption": "Tracking pre-prompt with an illustration of a person relaxing in a chair with a laptop and a Continue button."
+  },
+  {
+   "file": "media/apps/01M676VAAHXQWSN8JGPHD0X5GQ/ppq8990a3412txcngt-lg-66b58e17.webp",
+   "position": 3,
+   "caption": "Notification opt-in request explaining trip and marketing alerts with Yes, opt in and Not now buttons."
+  },
+  {
+   "file": "media/apps/01M676VAAHXQWSN8JGPHD0X5GQ/ppp7tfvnvgbv45bajc-lg-b893ea8f.webp",
+   "position": 4,
+   "caption": "Sign-in options with Google, Apple, Facebook and email buttons plus terms and privacy links."
+  },
+  {
+   "file": "media/apps/01M676VAAHXQWSN8JGPHD0X5GQ/pp3553dsf6d4f82jxd-lg-3c058f70.webp",
+   "position": 5,
+   "caption": "Email address entry with an empty focused field and a Continue button."
+  },
+  {
+   "file": "media/apps/01M676VAAHXQWSN8JGPHD0X5GQ/pp7p5yrbwxkd4kdpgp-lg-8dd495c5.webp",
+   "position": 6,
+   "caption": "Email field with a dropdown of autofill email suggestions shown below it."
+  },
+  {
+   "file": "media/apps/01M676VAAHXQWSN8JGPHD0X5GQ/ppkjxzamfcf5wmna18-lg-0782d36a.webp",
+   "position": 7,
+   "caption": "Email address field filled in, ready to submit with a Continue button."
+  },
+  {
+   "file": "media/apps/01M676VAAHXQWSN8JGPHD0X5GQ/pppn2xr2dbvp5zmxr9-lg-b4395f8d.webp",
+   "position": 8,
+   "caption": "Email entry form with a spinner inside the Continue button while the address is checked."
+  },
+  {
+   "file": "media/apps/01M676VAAHXQWSN8JGPHD0X5GQ/pp57fdzn0dnkjpprm7-lg-2165f60d.webp",
+   "position": 9,
+   "caption": "Email verification with six empty code boxes, a disabled Verify email button and a resend countdown."
+  },
+  {
+   "file": "media/apps/01M676VAAHXQWSN8JGPHD0X5GQ/ppzc052qdmrjjxqhe4-lg-0fd0fda6.webp",
+   "position": 10,
+   "caption": "Email verification with a six-character code filled in and an active Verify email button."
+  },
+  {
+   "file": "media/apps/01M676VAAHXQWSN8JGPHD0X5GQ/ppxw7xvtk5w9v29rxd-lg-05cd88e7.webp",
+   "position": 11,
+   "caption": "Loyalty program consent page explaining automatic enrollment and how to opt out."
+  },
+  {
+   "file": "media/apps/01M676VAAHXQWSN8JGPHD0X5GQ/ppe9n5cspg451nvxje-lg-7a769683.webp",
+   "position": 12,
+   "caption": "Loyalty program legal disclosure with an unchecked consent checkbox and disabled Continue button."
+  },
+  {
+   "file": "media/apps/01M676VAAHXQWSN8JGPHD0X5GQ/pp51j4jfrsahyf3z06-lg-ed167dea.webp",
+   "position": 13,
+   "caption": "Loyalty program legal disclosure with the consent checkbox ticked and an active Continue button."
+  },
+  {
+   "file": "media/apps/01M676VAAHXQWSN8JGPHD0X5GQ/ppvgvry5snzshcwc0c-lg-99b06c43.webp",
+   "position": 14,
+   "caption": "Travel home with stays, flights and car rental tabs, a destination search form and a credit card promo."
+  },
+  {
+   "file": "media/apps/01M676VAAHXQWSN8JGPHD0X5GQ/pp85renbesnkq3w6ec-lg-9e0348c6.webp",
+   "position": 15,
+   "caption": "Loyalty welcome page announcing Genius Level 1 unlocked with a list of travel discount perks."
+  },
+  {
+   "file": "media/apps/01M676VAAHXQWSN8JGPHD0X5GQ/pp80qf3mn1ym3bpfsz-lg-21acfdb5.webp",
+   "position": 16,
+   "caption": "Flight search form with trip type radio buttons, origin and destination, dates, passengers and a search button."
+  },
+  {
+   "file": "media/apps/01M676VAAHXQWSN8JGPHD0X5GQ/pp78mg76azmajjpc3d-lg-c6bf579f.webp",
+   "position": 17,
+   "caption": "Car rental search form with same-location toggle, pickup, dates, driver age and popular rental company logos."
+  },
+  {
+   "file": "media/apps/01M676VAAHXQWSN8JGPHD0X5GQ/ppbhaqadg6j332m0j6-lg-79fae111.webp",
+   "position": 18,
+   "caption": "Cruise search box with an AI itinerary prompt card and loyalty discount cards below."
+  },
+  {
+   "file": "media/apps/01M676VAAHXQWSN8JGPHD0X5GQ/ppasmype420a7sx8yn-lg-cf1eea5d.webp",
+   "position": 19,
+   "caption": "First intro slide for taxi service describing trusted local drivers, with page dots and a skip link."
+  },
+  {
+   "file": "media/apps/01M676VAAHXQWSN8JGPHD0X5GQ/ppxbwkr7003m379x6m-lg-c55f0a72.webp",
+   "position": 20,
+   "caption": "Final taxi intro slide about live flight tracking for airport pick-ups with a Got it button."
+  }
+ ]
+}

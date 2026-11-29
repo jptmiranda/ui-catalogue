@@ -1,0 +1,115 @@
+{
+ "id": "01M676PHYTFJT1F84E9NCGWAQ6",
+ "slug": "macrofactor",
+ "name": "MacroFactor",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "progress",
+  "charts",
+  "dashboard"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/macrofactor",
+ "screens": [
+  {
+   "file": "media/apps/01M676PHYTFJT1F84E9NCGWAQ6/ppwrqdkqwjrztmtfnv-lg-37bc332a.webp",
+   "position": 1,
+   "caption": "Welcome page with a bold headline, phone mockup of AI food photo logging, and Get Started and Log In buttons."
+  },
+  {
+   "file": "media/apps/01M676PHYTFJT1F84E9NCGWAQ6/pptrdd6ydba4vsd0mg-lg-e97d0e34.webp",
+   "position": 2,
+   "caption": "Getting started overview listing three numbered setup steps: Basics, Goal and Program."
+  },
+  {
+   "file": "media/apps/01M676PHYTFJT1F84E9NCGWAQ6/pp1cg7y8wnrh1srt31-lg-df8fa27b.webp",
+   "position": 3,
+   "caption": "Optional Apple Health sync card with a toggle switch and a progress bar at the top."
+  },
+  {
+   "file": "media/apps/01M676PHYTFJT1F84E9NCGWAQ6/pp560913ezxhm1rz0j-lg-cb18dc28.webp",
+   "position": 4,
+   "caption": "Sex selection question with Female and Male options as radio buttons in bordered cards."
+  },
+  {
+   "file": "media/apps/01M676PHYTFJT1F84E9NCGWAQ6/ppa75kq5nh7e3ysrv6-lg-52deefc0.webp",
+   "position": 5,
+   "caption": "Birth date question with a scrolling month, day and year wheel picker set to June 15, 1996."
+  },
+  {
+   "file": "media/apps/01M676PHYTFJT1F84E9NCGWAQ6/ppfzecx2atm518qshg-lg-f2eaa453.webp",
+   "position": 6,
+   "caption": "Birth date wheel picker scrolled to February 18, 1996 with a Next button below."
+  },
+  {
+   "file": "media/apps/01M676PHYTFJT1F84E9NCGWAQ6/ppev35bcmmf8hhc75e-lg-1a484094.webp",
+   "position": 7,
+   "caption": "Height question with a feet and inches wheel picker and a units toggle for imperial or metric."
+  },
+  {
+   "file": "media/apps/01M676PHYTFJT1F84E9NCGWAQ6/ppbdwk5ke6674y9nj4-lg-7987b906.webp",
+   "position": 8,
+   "caption": "Height question switched to centimeters with a wheel picker set to 164 cm."
+  },
+  {
+   "file": "media/apps/01M676PHYTFJT1F84E9NCGWAQ6/ppzd0077pr2wtxh6x3-lg-b1e94ced.webp",
+   "position": 9,
+   "caption": "Weight entry step with a pounds/kilograms toggle and a horizontal ruler slider set to 183 lbs."
+  },
+  {
+   "file": "media/apps/01M676PHYTFJT1F84E9NCGWAQ6/ppff1ng63f2wjbct44-lg-1e1b1cc0.webp",
+   "position": 10,
+   "caption": "Weight entry step with a ruler slider adjusted to 180.5 lbs and a pounds/kilograms toggle."
+  },
+  {
+   "file": "media/apps/01M676PHYTFJT1F84E9NCGWAQ6/ppyjp7sf6q4k31wmk6-lg-c7a54ff9.webp",
+   "position": 11,
+   "caption": "Weight history question with Yes, No and Not sure options, an info note and a disabled Next button."
+  },
+  {
+   "file": "media/apps/01M676PHYTFJT1F84E9NCGWAQ6/pp08dzdmd4jpk2haaf-lg-c3e450a4.webp",
+   "position": 12,
+   "caption": "Weight history question with the No option selected and an enabled Next button."
+  },
+  {
+   "file": "media/apps/01M676PHYTFJT1F84E9NCGWAQ6/ppf1dc554c1the0m33-lg-5ed9c53e.webp",
+   "position": 13,
+   "caption": "Body fat level question with a grid of illustrated body shapes labeled by percentage ranges."
+  },
+  {
+   "file": "media/apps/01M676PHYTFJT1F84E9NCGWAQ6/ppxpbkdmtn1kpe49t4-lg-8387c7e6.webp",
+   "position": 14,
+   "caption": "Body fat grid with the 18–23% illustrated body tile selected and Next enabled."
+  },
+  {
+   "file": "media/apps/01M676PHYTFJT1F84E9NCGWAQ6/ppdbgkbzgmbxmh4mdy-lg-c04be545.webp",
+   "position": 15,
+   "caption": "Chat-style message showing an estimated 2720 kcal daily burn with a typing indicator and loading replies."
+  },
+  {
+   "file": "media/apps/01M676PHYTFJT1F84E9NCGWAQ6/pp5m9s8jqpzaw4eafz-lg-92c142f2.webp",
+   "position": 16,
+   "caption": "Conversational estimate of 2720 kcal expenditure with reply chips Got it and How did you calculate that."
+  },
+  {
+   "file": "media/apps/01M676PHYTFJT1F84E9NCGWAQ6/ppj0f7wfrfr7518dmr-lg-a859c013.webp",
+   "position": 17,
+   "caption": "Chat-style onboarding message showing a 2720 kcal daily expenditure estimate with reply choices."
+  },
+  {
+   "file": "media/apps/01M676PHYTFJT1F84E9NCGWAQ6/ppxgy2xn95v5p7sv9b-lg-8bc0ea4b.webp",
+   "position": 18,
+   "caption": "Testimonials list with user photos, five-star ratings and quotes, plus a Next button."
+  },
+  {
+   "file": "media/apps/01M676PHYTFJT1F84E9NCGWAQ6/ppe684q59cnx7r5xka-lg-62ddc85b.webp",
+   "position": 19,
+   "caption": "Survey question asking how the user heard about the app, with source options and an affiliate code field."
+  },
+  {
+   "file": "media/apps/01M676PHYTFJT1F84E9NCGWAQ6/ppk8p3vtcv256m1ynk-lg-f622f945.webp",
+   "position": 20,
+   "caption": "Referral source survey with the YouTube option selected and highlighted."
+  }
+ ]
+}

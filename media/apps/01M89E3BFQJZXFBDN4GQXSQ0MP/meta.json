@@ -1,0 +1,115 @@
+{
+ "id": "01M89E3BFQJZXFBDN4GQXSQ0MP",
+ "slug": "apple-books",
+ "name": "Apple Books",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "product detail",
+  "article detail",
+  "home"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/apple-books",
+ "screens": [
+  {
+   "file": "media/apps/01M89E3BFQJZXFBDN4GQXSQ0MP/ppnaevf8qb6w72c36g-lg-721c380c.webp",
+   "position": 1,
+   "caption": "Welcome screen introducing features and privacy details with a Get Started button."
+  },
+  {
+   "file": "media/apps/01M89E3BFQJZXFBDN4GQXSQ0MP/pphrhc1net6pe63e8w-lg-8f1facc1.webp",
+   "position": 2,
+   "caption": "Pre-permission screen prompting notification access with an illustration and action buttons."
+  },
+  {
+   "file": "media/apps/01M89E3BFQJZXFBDN4GQXSQ0MP/ppzyp4hs2mvs6p3kkk-lg-260dc572.webp",
+   "position": 3,
+   "caption": "System dialog requesting permission to send push notifications with Allow and Don't Allow options."
+  },
+  {
+   "file": "media/apps/01M89E3BFQJZXFBDN4GQXSQ0MP/ppz1s17qj8ery3b7wh-lg-d2c8b181.webp",
+   "position": 4,
+   "caption": "Home screen showing featured book categories, bestsellers carousel, and a floating tab bar."
+  },
+  {
+   "file": "media/apps/01M89E3BFQJZXFBDN4GQXSQ0MP/ppv5vvaphmg8ajj57e-lg-28b27e0d.webp",
+   "position": 5,
+   "caption": "Home screen featuring bestsellers and curated book collections with a floating bottom navigation bar."
+  },
+  {
+   "file": "media/apps/01M89E3BFQJZXFBDN4GQXSQ0MP/ppznjb11zy0g2bh42z-lg-69e798e1.webp",
+   "position": 6,
+   "caption": "Home screen showing Continue reading cards and an active audio player bar above the navigation bar."
+  },
+  {
+   "file": "media/apps/01M89E3BFQJZXFBDN4GQXSQ0MP/ppnxw7vptt7jh602k7-lg-5df2663e.webp",
+   "position": 7,
+   "caption": "Home feed with Continue reading row and Top Picks curated book collections carousel."
+  },
+  {
+   "file": "media/apps/01M89E3BFQJZXFBDN4GQXSQ0MP/ppexh2yaba2kr3arhd-lg-c4ee2f80.webp",
+   "position": 8,
+   "caption": "Home screen displaying Top Picks recommendations carousel including New in September editorial card."
+  },
+  {
+   "file": "media/apps/01M89E3BFQJZXFBDN4GQXSQ0MP/ppev9zj3tsee3btsb8-lg-19be1640.webp",
+   "position": 9,
+   "caption": "Home screen showing Top Picks carousel featuring Reese's Book Club selection."
+  },
+  {
+   "file": "media/apps/01M89E3BFQJZXFBDN4GQXSQ0MP/pptbvsvpzy1855ckwb-lg-c11b7466.webp",
+   "position": 10,
+   "caption": "Home screen section displaying curated collections including cheap deals and free books."
+  },
+  {
+   "file": "media/apps/01M89E3BFQJZXFBDN4GQXSQ0MP/ppb1dz0bnzzy9jav4c-lg-6fa3ff63.webp",
+   "position": 11,
+   "caption": "Home screen featuring free books by genre and Customer Favorites book covers."
+  },
+  {
+   "file": "media/apps/01M89E3BFQJZXFBDN4GQXSQ0MP/ppmzxmv3ez90tb4vna-lg-5b8c7d97.webp",
+   "position": 12,
+   "caption": "Reading goals section at the bottom of the home screen with a progress tracker and explore button."
+  },
+  {
+   "file": "media/apps/01M89E3BFQJZXFBDN4GQXSQ0MP/pp4s1e9y85y17fhc4s-lg-8118d5a8.webp",
+   "position": 13,
+   "caption": "Reading goals tracker with an arc progress indicator showing daily reading minutes and a keep reading button."
+  },
+  {
+   "file": "media/apps/01M89E3BFQJZXFBDN4GQXSQ0MP/pph4e6ef5vx1148wmq-lg-05fdb9cf.webp",
+   "position": 14,
+   "caption": "Current bestsellers page displaying horizontal carousels of charting books with covers and pricing."
+  },
+  {
+   "file": "media/apps/01M89E3BFQJZXFBDN4GQXSQ0MP/pps5rytevpf48egqd4-lg-9ef39fd7.webp",
+   "position": 15,
+   "caption": "Bestsellers section showing horizontal carousels for charting free books and charting audiobooks."
+  },
+  {
+   "file": "media/apps/01M89E3BFQJZXFBDN4GQXSQ0MP/ppkjtdm6wwa7tft7w5-lg-618b7fb6.webp",
+   "position": 16,
+   "caption": "Book details modal showing cover art, title, author, price, and pre-order button."
+  },
+  {
+   "file": "media/apps/01M89E3BFQJZXFBDN4GQXSQ0MP/pp7fbyn4ezx83h21p1-lg-55af7851.webp",
+   "position": 17,
+   "caption": "Book details page showing cover artwork, ratings, page count, and download options."
+  },
+  {
+   "file": "media/apps/01M89E3BFQJZXFBDN4GQXSQ0MP/ppk18aatbxzpxb69w7-lg-8ec5cad9.webp",
+   "position": 18,
+   "caption": "Book details screen with a read button after downloading."
+  },
+  {
+   "file": "media/apps/01M89E3BFQJZXFBDN4GQXSQ0MP/ppfnyea20s57j60w57-lg-17e85bb1.webp",
+   "position": 19,
+   "caption": "Book details view displaying book info along with an audiobook recommendation banner."
+  },
+  {
+   "file": "media/apps/01M89E3BFQJZXFBDN4GQXSQ0MP/ppq7wj3sqq7z1k3t9n-lg-da6177eb.webp",
+   "position": 20,
+   "caption": "Scrolled book detail view showing publisher notes, customer reviews, and other books in series."
+  }
+ ]
+}

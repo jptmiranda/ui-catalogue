@@ -1,0 +1,115 @@
+{
+ "id": "01M6E4Y0GY2P7Z8KHSA5R7Y3VF",
+ "slug": "openai-platform",
+ "name": "OpenAI Platform",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "chat bot",
+  "dashboard",
+  "canvas"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/openai-platform",
+ "screens": [
+  {
+   "file": "media/apps/01M6E4Y0GY2P7Z8KHSA5R7Y3VF/ppb95z1xnh56d5rnc3-lg-71c60f5c.webp",
+   "position": 1,
+   "caption": "Homepage with a prompt input box and suggestion pills."
+  },
+  {
+   "file": "media/apps/01M6E4Y0GY2P7Z8KHSA5R7Y3VF/ppmcnaja1xfhym463v-lg-591d8ecd.webp",
+   "position": 2,
+   "caption": "Homepage displaying an open login dropdown menu with product options."
+  },
+  {
+   "file": "media/apps/01M6E4Y0GY2P7Z8KHSA5R7Y3VF/ppgb7ep9nbje94e3b7-lg-eb30fa28.webp",
+   "position": 3,
+   "caption": "Login page with an email address field and third-party login options."
+  },
+  {
+   "file": "media/apps/01M6E4Y0GY2P7Z8KHSA5R7Y3VF/ppd4663nhacq53hmsw-lg-4d71b8ac.webp",
+   "position": 4,
+   "caption": "Account registration page with an email field and social signup options."
+  },
+  {
+   "file": "media/apps/01M6E4Y0GY2P7Z8KHSA5R7Y3VF/ppbha6qnabm5fay9rj-lg-3907d175.webp",
+   "position": 5,
+   "caption": "Account registration page with an entered email address."
+  },
+  {
+   "file": "media/apps/01M6E4Y0GY2P7Z8KHSA5R7Y3VF/ppjvbhzwdjpa9a54pc-lg-b9e3417d.webp",
+   "position": 6,
+   "caption": "Password creation step with the email address and an empty password input."
+  },
+  {
+   "file": "media/apps/01M6E4Y0GY2P7Z8KHSA5R7Y3VF/pph4h2yf6y65x301h6-lg-1f26d9c1.webp",
+   "position": 7,
+   "caption": "Password creation step showing character requirements below masked input."
+  },
+  {
+   "file": "media/apps/01M6E4Y0GY2P7Z8KHSA5R7Y3VF/ppnhqweffw8a0g8yn5-lg-3157a27a.webp",
+   "position": 8,
+   "caption": "Password setup step showing an unmasked password and a satisfied requirement."
+  },
+  {
+   "file": "media/apps/01M6E4Y0GY2P7Z8KHSA5R7Y3VF/pp6bc88v50rtfnnptm-lg-c97d51fb.webp",
+   "position": 9,
+   "caption": "Email verification step with an input field for a one-time code."
+  },
+  {
+   "file": "media/apps/01M6E4Y0GY2P7Z8KHSA5R7Y3VF/ppqsqr7mfse0918cef-lg-0c487f8f.webp",
+   "position": 10,
+   "caption": "Email verification step with a six-digit code filled into the input field."
+  },
+  {
+   "file": "media/apps/01M6E4Y0GY2P7Z8KHSA5R7Y3VF/ppwkbbvcfzj6tg19t2-lg-b8b20b72.webp",
+   "position": 11,
+   "caption": "Age confirmation form with text fields for full name and birthday."
+  },
+  {
+   "file": "media/apps/01M6E4Y0GY2P7Z8KHSA5R7Y3VF/ppv506j4t4wb8ekqmh-lg-746c50f4.webp",
+   "position": 12,
+   "caption": "Age verification form with name entered and birthday field being edited."
+  },
+  {
+   "file": "media/apps/01M6E4Y0GY2P7Z8KHSA5R7Y3VF/ppbxcq9y1tdw021csz-lg-1f006719.webp",
+   "position": 13,
+   "caption": "Completed age confirmation form displaying full name and birth date."
+  },
+  {
+   "file": "media/apps/01M6E4Y0GY2P7Z8KHSA5R7Y3VF/pp4y92jxfz9m0xbqjj-lg-cc246cad.webp",
+   "position": 14,
+   "caption": "Organization creation form with organization name field and role selector."
+  },
+  {
+   "file": "media/apps/01M6E4Y0GY2P7Z8KHSA5R7Y3VF/pp4g1btxa2a0m9p22n-lg-faad3343.webp",
+   "position": 15,
+   "caption": "Organization setup screen with an open dropdown menu listing user roles."
+  },
+  {
+   "file": "media/apps/01M6E4Y0GY2P7Z8KHSA5R7Y3VF/ppy1qy6xandk320xkr-lg-a0500efc.webp",
+   "position": 16,
+   "caption": "Organization creation form with completed name and selected engineer role."
+  },
+  {
+   "file": "media/apps/01M6E4Y0GY2P7Z8KHSA5R7Y3VF/ppdqhaejfk8mejnxnj-lg-3846f54a.webp",
+   "position": 17,
+   "caption": "Organization creation form with fields for organization name and role dropdown."
+  },
+  {
+   "file": "media/apps/01M6E4Y0GY2P7Z8KHSA5R7Y3VF/ppvsbffphcjypt3hwv-lg-e2eadee7.webp",
+   "position": 18,
+   "caption": "Form to configure and generate an initial API key and project name."
+  },
+  {
+   "file": "media/apps/01M6E4Y0GY2P7Z8KHSA5R7Y3VF/ppzqnpnr3qz0j8qvkp-lg-4371b51d.webp",
+   "position": 19,
+   "caption": "API credit selection screen with selectable pricing tier options."
+  },
+  {
+   "file": "media/apps/01M6E4Y0GY2P7Z8KHSA5R7Y3VF/ppagwa3y9ryrc7agf9-lg-c92df88e.webp",
+   "position": 20,
+   "caption": "Chat prompts empty state with a text prompt bar and suggestion chips."
+  }
+ ]
+}

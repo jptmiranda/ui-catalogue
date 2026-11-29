@@ -1,0 +1,115 @@
+{
+ "id": "01M623D8ZQJ1XSCTCF1QR66560",
+ "slug": "wealthsimple",
+ "name": "Wealthsimple",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "account setup",
+  "product detail",
+  "verification"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/wealthsimple",
+ "screens": [
+  {
+   "file": "media/apps/01M623D8ZQJ1XSCTCF1QR66560/ppmrv85hqbqgxyfg7w-lg-20416eb4.webp",
+   "position": 1,
+   "caption": "Serif wordmark logo centered on a plain white launch screen."
+  },
+  {
+   "file": "media/apps/01M623D8ZQJ1XSCTCF1QR66560/ppwzy0dgvk8yd8wefw-lg-54272b3e.webp",
+   "position": 2,
+   "caption": "Intro slide titled Grow your money with floating 3D coins, page dots, and sign up and log in buttons."
+  },
+  {
+   "file": "media/apps/01M623D8ZQJ1XSCTCF1QR66560/ppzv3aftypzw8xa963-lg-5f07aa2d.webp",
+   "position": 3,
+   "caption": "Intro slide promoting 4% interest on cash with a 3D coin stack, page dots, and sign up buttons."
+  },
+  {
+   "file": "media/apps/01M623D8ZQJ1XSCTCF1QR66560/ppxx3v88y0xp182k3b-lg-64806bc8.webp",
+   "position": 4,
+   "caption": "Intro slide about expert-built portfolios with a 3D infinity loop of coins and sign up buttons."
+  },
+  {
+   "file": "media/apps/01M623D8ZQJ1XSCTCF1QR66560/pph4wn3cw0103mfe1a-lg-369cc396.webp",
+   "position": 5,
+   "caption": "Intro slide about building your own low-fee portfolio with a 3D chart and coins, plus sign up buttons."
+  },
+  {
+   "file": "media/apps/01M623D8ZQJ1XSCTCF1QR66560/pptcpbrnhwfr5y601w-lg-cba8f641.webp",
+   "position": 6,
+   "caption": "Empty sign up form with email and password fields, terms notice, and a disabled Next button."
+  },
+  {
+   "file": "media/apps/01M623D8ZQJ1XSCTCF1QR66560/pp7xrmefmarckm51pw-lg-6d307815.webp",
+   "position": 7,
+   "caption": "Sign up form with an email entered, empty password field, and an active Next button."
+  },
+  {
+   "file": "media/apps/01M623D8ZQJ1XSCTCF1QR66560/pp77thj32m3ctdh89m-lg-eb76b687.webp",
+   "position": 8,
+   "caption": "Sign up form submitting, with a spinner inside the Next button below the email and password fields."
+  },
+  {
+   "file": "media/apps/01M623D8ZQJ1XSCTCF1QR66560/pp4erpxn3f2jq3ajdn-lg-d6f8d113.webp",
+   "position": 9,
+   "caption": "Sign up form with an empty phone number field, security note and a disabled Continue button."
+  },
+  {
+   "file": "media/apps/01M623D8ZQJ1XSCTCF1QR66560/pp3n479t2e2c7hdzdw-lg-8bc4bea9.webp",
+   "position": 10,
+   "caption": "Sign up form with a filled phone number field and an active Continue button."
+  },
+  {
+   "file": "media/apps/01M623D8ZQJ1XSCTCF1QR66560/ppcnajd51x3f2fy3gs-lg-22928c50.webp",
+   "position": 11,
+   "caption": "Six-digit code entry with paste option, resend and call buttons, and a number pad with SMS autofill."
+  },
+  {
+   "file": "media/apps/01M623D8ZQJ1XSCTCF1QR66560/ppdn90dqf595j3f00r-lg-59038d0e.webp",
+   "position": 12,
+   "caption": "Permission setup with toggles for Face ID login and notifications plus a Continue button."
+  },
+  {
+   "file": "media/apps/01M623D8ZQJ1XSCTCF1QR66560/pph38q88exfnt3zhz6-lg-8a82ded6.webp",
+   "position": 13,
+   "caption": "System dialog asking to allow Face ID use for logging in, with Don't Allow and Allow options."
+  },
+  {
+   "file": "media/apps/01M623D8ZQJ1XSCTCF1QR66560/pprec1n2sh3wrazsj4-lg-5756e3de.webp",
+   "position": 14,
+   "caption": "Question about money to move with an amount slider at $0 and a card listing Core tier benefits."
+  },
+  {
+   "file": "media/apps/01M623D8ZQJ1XSCTCF1QR66560/ppcjya3j9tdpxh26n2-lg-dd7faf25.webp",
+   "position": 15,
+   "caption": "Amount slider set to $100,000 showing a card of Premium tier benefits above a 3D coin graphic."
+  },
+  {
+   "file": "media/apps/01M623D8ZQJ1XSCTCF1QR66560/ppdpfhqnxqrpfzksvz-lg-0ddfc755.webp",
+   "position": 16,
+   "caption": "Amount slider at its $5,000,000+ maximum showing Generation tier benefits and a dark 3D coin."
+  },
+  {
+   "file": "media/apps/01M623D8ZQJ1XSCTCF1QR66560/ppafar65ehds7r0wby-lg-21d7ab21.webp",
+   "position": 17,
+   "caption": "Notification permission prompt with a 3D gold whistle illustration and allow or maybe later buttons."
+  },
+  {
+   "file": "media/apps/01M623D8ZQJ1XSCTCF1QR66560/pp0dxka5yee8yyb6df-lg-7a6db092.webp",
+   "position": 18,
+   "caption": "Get started choices to open a new account or transfer one in, with 3D coin art and a skip link."
+  },
+  {
+   "file": "media/apps/01M623D8ZQJ1XSCTCF1QR66560/pptdygcrwtmrypzd8a-lg-2781812e.webp",
+   "position": 19,
+   "caption": "Account purpose question with a list of options like high interest, trading and automated investing."
+  },
+  {
+   "file": "media/apps/01M623D8ZQJ1XSCTCF1QR66560/pps6mwsngv7n6gbert-lg-2824390a.webp",
+   "position": 20,
+   "caption": "Scrolled list of account purposes ending with a link to move an account over."
+  }
+ ]
+}

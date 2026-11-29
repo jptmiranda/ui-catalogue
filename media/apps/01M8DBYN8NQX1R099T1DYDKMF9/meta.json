@@ -1,0 +1,115 @@
+{
+ "id": "01M8DBYN8NQX1R099T1DYDKMF9",
+ "slug": "bevel-rhct",
+ "name": "Bevel",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "dashboard",
+  "progress",
+  "charts"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/bevel-rhct",
+ "screens": [
+  {
+   "file": "media/apps/01M8DBYN8NQX1R099T1DYDKMF9/ppa38dsz7h291pxs00-lg-15e6e522.webp",
+   "position": 1,
+   "caption": "Minimal splash screen with a black brand logo centered on a white background."
+  },
+  {
+   "file": "media/apps/01M8DBYN8NQX1R099T1DYDKMF9/ppmh7kamvch8tnycta-lg-d40a831f.webp",
+   "position": 2,
+   "caption": "Welcome screen introducing the connected health coach with an embossed logo and a continue button."
+  },
+  {
+   "file": "media/apps/01M8DBYN8NQX1R099T1DYDKMF9/pp27f3yxmz3j7qwty2-lg-20794ea1.webp",
+   "position": 3,
+   "caption": "Sleep tracking overview featuring summary cards for optimized rest, deep sleep, and daily report metrics."
+  },
+  {
+   "file": "media/apps/01M8DBYN8NQX1R099T1DYDKMF9/ppg07ykfbv9jtn0ztg-lg-14f468e7.webp",
+   "position": 4,
+   "caption": "Privacy disclosure screen with a 3D vault illustration and sign-in options."
+  },
+  {
+   "file": "media/apps/01M8DBYN8NQX1R099T1DYDKMF9/ppg119n2yb5xwjtks7-lg-9c79a335.webp",
+   "position": 5,
+   "caption": "Email address entry prompt with an active virtual keyboard and disabled continue button."
+  },
+  {
+   "file": "media/apps/01M8DBYN8NQX1R099T1DYDKMF9/pp514tymcpwwbvp8fk-lg-55c90a34.webp",
+   "position": 6,
+   "caption": "Email address input field populated with an address and an enabled continue button."
+  },
+  {
+   "file": "media/apps/01M8DBYN8NQX1R099T1DYDKMF9/ppxcnz5yd8s46yxt5a-lg-dc3ab7ec.webp",
+   "position": 7,
+   "caption": "Email confirmation screen with a mail icon, instructions, and a resend button with a countdown timer."
+  },
+  {
+   "file": "media/apps/01M8DBYN8NQX1R099T1DYDKMF9/ppne7x8ygsx0e73xn1-lg-62c6df67.webp",
+   "position": 8,
+   "caption": "Email confirmation notice showing an envelope icon and an active resend link button."
+  },
+  {
+   "file": "media/apps/01M8DBYN8NQX1R099T1DYDKMF9/pp2jx6nrcvdkdp8c36-lg-174b4b73.webp",
+   "position": 9,
+   "caption": "Prompt explaining health data permissions required for new features with a Continue button."
+  },
+  {
+   "file": "media/apps/01M8DBYN8NQX1R099T1DYDKMF9/pp8w07fe5fahdxr0p5-lg-10fc2502.webp",
+   "position": 10,
+   "caption": "Dashboard with a syncing pill indicator and an open bottom sheet for logging morning events."
+  },
+  {
+   "file": "media/apps/01M8DBYN8NQX1R099T1DYDKMF9/ppjb1286306r7gg39h-lg-61db56b6.webp",
+   "position": 11,
+   "caption": "Dashboard displaying a sync complete badge and an open bottom sheet for logging sleep habits."
+  },
+  {
+   "file": "media/apps/01M8DBYN8NQX1R099T1DYDKMF9/pp4s8ye0pxsagcqfnv-lg-0b46c3e9.webp",
+   "position": 12,
+   "caption": "Bottom sheet asking what happened last night overlaid on top of the health metrics dashboard."
+  },
+  {
+   "file": "media/apps/01M8DBYN8NQX1R099T1DYDKMF9/ppn5nb8tv6hs48m0n2-lg-4628042b.webp",
+   "position": 13,
+   "caption": "Morning check-in sheet with selected sleep habits over the blurred dashboard."
+  },
+  {
+   "file": "media/apps/01M8DBYN8NQX1R099T1DYDKMF9/ppj4d6pjf0knj5hf9a-lg-f31e8b26.webp",
+   "position": 14,
+   "caption": "Daily health overview with strain, recovery, sleep rings, and stress level tracker."
+  },
+  {
+   "file": "media/apps/01M8DBYN8NQX1R099T1DYDKMF9/ppfy3edwn63nf7jggy-lg-cfcf0efa.webp",
+   "position": 15,
+   "caption": "Grid menu popup over the dashboard showing shortcuts to log food, scan, or log activity."
+  },
+  {
+   "file": "media/apps/01M8DBYN8NQX1R099T1DYDKMF9/ppsmcv1yxbcakn87eg-lg-83b0755b.webp",
+   "position": 16,
+   "caption": "Meal entry screen with a text prompt and buttons to capture or import food photos."
+  },
+  {
+   "file": "media/apps/01M8DBYN8NQX1R099T1DYDKMF9/pp8r93dek3vf8wxe6k-lg-91c602b2.webp",
+   "position": 17,
+   "caption": "Meal entry screen showing a typed food description and an active continue button."
+  },
+  {
+   "file": "media/apps/01M8DBYN8NQX1R099T1DYDKMF9/pp5smj2w41xps5g8xb-lg-2d42c5d6.webp",
+   "position": 18,
+   "caption": "Meal logging screen displaying entered text and an attached food photo thumbnail."
+  },
+  {
+   "file": "media/apps/01M8DBYN8NQX1R099T1DYDKMF9/pp127egadxwpkmqgx9-lg-e5535d75.webp",
+   "position": 19,
+   "caption": "Modal dialog displaying food processing status with an uploaded meal image."
+  },
+  {
+   "file": "media/apps/01M8DBYN8NQX1R099T1DYDKMF9/ppwcasnsf2qh3qx9ze-lg-3602f6cf.webp",
+   "position": 20,
+   "caption": "Modal dialog indicating that submitted foods were not found in the library."
+  }
+ ]
+}

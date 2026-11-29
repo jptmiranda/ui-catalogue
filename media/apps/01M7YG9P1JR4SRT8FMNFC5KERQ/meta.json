@@ -1,0 +1,115 @@
+{
+ "id": "01M7YG9P1JR4SRT8FMNFC5KERQ",
+ "slug": "weavy-web",
+ "name": "Weavy",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "canvas",
+  "media editor",
+  "home"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/weavy-web",
+ "screens": [
+  {
+   "file": "media/apps/01M7YG9P1JR4SRT8FMNFC5KERQ/ppks67dm8z21r6nfvj-lg-6dd1646b.webp",
+   "position": 1,
+   "caption": "Landing page introducing the artistic intelligence platform with node workflow examples."
+  },
+  {
+   "file": "media/apps/01M7YG9P1JR4SRT8FMNFC5KERQ/pp9f848zzv7100gf3z-lg-b5dd2cf2.webp",
+   "position": 2,
+   "caption": "Sign-in dialog with options for Google and Microsoft authentication."
+  },
+  {
+   "file": "media/apps/01M7YG9P1JR4SRT8FMNFC5KERQ/ppgv5wxag7evfdsyer-lg-8ac3c39f.webp",
+   "position": 3,
+   "caption": "Blank dark loading screen with a centered circular progress indicator."
+  },
+  {
+   "file": "media/apps/01M7YG9P1JR4SRT8FMNFC5KERQ/ppdk4ck72pbx8hp2at-lg-50b7518b.webp",
+   "position": 4,
+   "caption": "Workspace dashboard displaying tutorial templates and an empty state for files."
+  },
+  {
+   "file": "media/apps/01M7YG9P1JR4SRT8FMNFC5KERQ/ppj2wb5ymmg5kkyh5m-lg-12f23b9f.webp",
+   "position": 5,
+   "caption": "Workspace home screen with workflow templates carousel and empty files section."
+  },
+  {
+   "file": "media/apps/01M7YG9P1JR4SRT8FMNFC5KERQ/ppq4z2vk1kar9j79yk-lg-c41cf6e9.webp",
+   "position": 6,
+   "caption": "Canvas modal introducing the editor with tutorial options."
+  },
+  {
+   "file": "media/apps/01M7YG9P1JR4SRT8FMNFC5KERQ/ppmtbh44804pxw7sjs-lg-e727fa82.webp",
+   "position": 7,
+   "caption": "Empty canvas editor with side toolbars and zoom controls."
+  },
+  {
+   "file": "media/apps/01M7YG9P1JR4SRT8FMNFC5KERQ/ppdrf6yt72yzj1gryp-lg-8dd3da7e.webp",
+   "position": 8,
+   "caption": "Interactive node canvas displaying connected prompts and generated AI media nodes."
+  },
+  {
+   "file": "media/apps/01M7YG9P1JR4SRT8FMNFC5KERQ/ppa2518q8ptwzdv14q-lg-606702cc.webp",
+   "position": 9,
+   "caption": "Dialog prompt asking whether the user is navigating with a mouse or a trackpad."
+  },
+  {
+   "file": "media/apps/01M7YG9P1JR4SRT8FMNFC5KERQ/ppc9gbe0hg51ddqphx-lg-bfded81b.webp",
+   "position": 10,
+   "caption": "Interactive canvas tutorial step prompting user to pan and center the yellow circles."
+  },
+  {
+   "file": "media/apps/01M7YG9P1JR4SRT8FMNFC5KERQ/pp9n2pzcv3mgrdvhzd-lg-3751d294.webp",
+   "position": 11,
+   "caption": "Canvas view displaying a checkmark confirmation after successfully panning to the center."
+  },
+  {
+   "file": "media/apps/01M7YG9P1JR4SRT8FMNFC5KERQ/ppckapmkm9rjbak5yp-lg-e4fd4bcd.webp",
+   "position": 12,
+   "caption": "Tutorial overlay introducing a prompt node on the workflow canvas."
+  },
+  {
+   "file": "media/apps/01M7YG9P1JR4SRT8FMNFC5KERQ/pp7fcb9gr62wye18x0-lg-36f234a9.webp",
+   "position": 13,
+   "caption": "Tutorial step instructing the user to pinch to zoom and fit the node into the bounding box."
+  },
+  {
+   "file": "media/apps/01M7YG9P1JR4SRT8FMNFC5KERQ/pp9x46mm61des6jv0y-lg-5c95f79e.webp",
+   "position": 14,
+   "caption": "Canvas view displaying a success checkmark over the node after zooming correctly."
+  },
+  {
+   "file": "media/apps/01M7YG9P1JR4SRT8FMNFC5KERQ/ppr4kq3z0x8n54v1va-lg-9435fd5f.webp",
+   "position": 15,
+   "caption": "Tutorial instruction prompting the user to drag and drop a model node into the drop target area."
+  },
+  {
+   "file": "media/apps/01M7YG9P1JR4SRT8FMNFC5KERQ/ppc4scc2x5j87wxzh8-lg-5ae31ef5.webp",
+   "position": 16,
+   "caption": "Open models drawer with a grid of AI image models ready to be dragged onto the canvas."
+  },
+  {
+   "file": "media/apps/01M7YG9P1JR4SRT8FMNFC5KERQ/pp736yhzaggm9z77nx-lg-d7080b07.webp",
+   "position": 17,
+   "caption": "Node-based canvas editor with an image model menu open and an interactive tutorial instruction."
+  },
+  {
+   "file": "media/apps/01M7YG9P1JR4SRT8FMNFC5KERQ/ppr6wmm476hqgc6cfp-lg-6b815a46.webp",
+   "position": 18,
+   "caption": "Canvas editor displaying a dropped model node, settings sidebar, and a tutorial instruction card."
+  },
+  {
+   "file": "media/apps/01M7YG9P1JR4SRT8FMNFC5KERQ/pptx3gkwv3cr411f55-lg-6a6a1bc3.webp",
+   "position": 19,
+   "caption": "Canvas workspace showing prompt and model nodes with a step prompt to connect them."
+  },
+  {
+   "file": "media/apps/01M7YG9P1JR4SRT8FMNFC5KERQ/pppqpxv1xyten1eveg-lg-0b4fdbc2.webp",
+   "position": 20,
+   "caption": "Drawing a connecting wire from the prompt node to the image model node on an infinite canvas."
+  }
+ ]
+}

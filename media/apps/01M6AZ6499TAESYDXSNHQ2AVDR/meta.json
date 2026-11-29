@@ -1,0 +1,115 @@
+{
+ "id": "01M6AZ6499TAESYDXSNHQ2AVDR",
+ "slug": "uxcel-web",
+ "name": "Uxcel",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "dashboard",
+  "charts",
+  "quiz"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/uxcel-web",
+ "screens": [
+  {
+   "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pppmney9gbxs457753-lg-4892f868.webp",
+   "position": 1,
+   "caption": "Landing page hero with headline about learning UX, product and AI skills, sign-up buttons and a quiz preview."
+  },
+  {
+   "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pptjasjevars5vq0pf-lg-1fb98c17.webp",
+   "position": 2,
+   "caption": "Sign-up form with Google sign-in, other options and an empty email field above partner logos."
+  },
+  {
+   "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppvx6321qjjgrmgcwj-lg-899f488a.webp",
+   "position": 3,
+   "caption": "Sign-up form with an email address entered in the field and a Continue button."
+  },
+  {
+   "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppx71e2qngkq4tmgvk-lg-2170549e.webp",
+   "position": 4,
+   "caption": "Sign-up form submitting the email, with a spinner in the disabled Continue button."
+  },
+  {
+   "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppvjbf4638ad5at0vf-lg-d7c067db.webp",
+   "position": 5,
+   "caption": "Password creation step with a show-password toggle and a checklist of unmet password rules."
+  },
+  {
+   "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppmq2aqcpezexx1fex-lg-66a712b5.webp",
+   "position": 6,
+   "caption": "Password field filled in with all four password requirement checks shown in green."
+  },
+  {
+   "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp75eejj46ywz2sk2n-lg-e271554f.webp",
+   "position": 7,
+   "caption": "Onboarding question asking what to learn, with UX design and product management options and a progress bar."
+  },
+  {
+   "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp8h88y0m86p8j75en-lg-ca77e9c2.webp",
+   "position": 8,
+   "caption": "Onboarding question with User Experience Design selected and a friendly welcome message below."
+  },
+  {
+   "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppwhx1yaqgy30zxxkn-lg-28285b30.webp",
+   "position": 9,
+   "caption": "Onboarding step asking for your role, with an empty role dropdown and a progress bar at the top."
+  },
+  {
+   "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppp8d2t0y8v1r3zqc5-lg-ab19904d.webp",
+   "position": 10,
+   "caption": "Role dropdown opened with a search field and a scrollable list of job titles."
+  },
+  {
+   "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp2emdb1pvhgd44vy0-lg-639e0024.webp",
+   "position": 11,
+   "caption": "Role dropdown filtered by the search term \"designer\", listing UI, UX, web and mobile designer roles."
+  },
+  {
+   "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp2ngft15d1y1y3ckv-lg-c0a0d7a7.webp",
+   "position": 12,
+   "caption": "Role question with UX Designer picked in the dropdown and the Continue button now active."
+  },
+  {
+   "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppha5bmwarqp7dvbgk-lg-1b80da7f.webp",
+   "position": 13,
+   "caption": "Goal question offering four emoji option tiles, such as switching careers or training a team."
+  },
+  {
+   "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppnw8tp7xq6etwzj0c-lg-74e4485b.webp",
+   "position": 14,
+   "caption": "Goal question with \"Expand my skills\" tile selected and a short caption shown below the options."
+  },
+  {
+   "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pps2wn1rgcrpsqm0q0-lg-c241a2e1.webp",
+   "position": 15,
+   "caption": "Topic picker with chips for UX subjects, where at least three topics must be chosen."
+  },
+  {
+   "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppf8vmy48apfy1msek-lg-5256e3b7.webp",
+   "position": 16,
+   "caption": "Topic chips with five selected, a playful \"Someone's excited\" message and an active Continue button."
+  },
+  {
+   "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppdxdx3tsfk8keffbr-lg-310b75e4.webp",
+   "position": 17,
+   "caption": "Daily learning goal step with four minutes-per-day options and a progress bar at the top."
+  },
+  {
+   "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppx0hs9p0by9fa680g-lg-44fbfacc.webp",
+   "position": 18,
+   "caption": "Daily learning goal step with 15 min per day selected and an encouraging message below."
+  },
+  {
+   "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppkg0c1rx0qzp35bts-lg-47c96139.webp",
+   "position": 19,
+   "caption": "Starting point choice with two cards: a recommended course or a quick skill assessment."
+  },
+  {
+   "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppjnd3e9dv3ck5ntkv-lg-d8c574e0.webp",
+   "position": 20,
+   "caption": "Starting point choice with the recommended course option selected and a guided path note."
+  }
+ ]
+}

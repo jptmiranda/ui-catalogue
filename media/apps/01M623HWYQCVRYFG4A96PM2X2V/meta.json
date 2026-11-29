@@ -1,0 +1,115 @@
+{
+ "id": "01M623HWYQCVRYFG4A96PM2X2V",
+ "slug": "afterpay",
+ "name": "Afterpay",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "payment method",
+  "checkout",
+  "verification"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/afterpay",
+ "screens": [
+  {
+   "file": "media/apps/01M623HWYQCVRYFG4A96PM2X2V/pppg652j70bwzt5n8s-lg-0776941a.webp",
+   "position": 1,
+   "caption": "Green two-arrow brand mark centered on a plain white background while the app launches."
+  },
+  {
+   "file": "media/apps/01M623HWYQCVRYFG4A96PM2X2V/pppwtjgqr1m9xfe0wh-lg-550d37d3.webp",
+   "position": 2,
+   "caption": "Welcome page with the brand logo, a \"From Cash App\" note and buttons to create an account or log in."
+  },
+  {
+   "file": "media/apps/01M623HWYQCVRYFG4A96PM2X2V/ppqn9p7x0ka8kvcgtz-lg-2924a9c2.webp",
+   "position": 3,
+   "caption": "Empty email or mobile number field under a \"Let's get started\" heading, with a disabled Continue button."
+  },
+  {
+   "file": "media/apps/01M623HWYQCVRYFG4A96PM2X2V/ppjnqewj779ek58yks-lg-a309789e.webp",
+   "position": 4,
+   "caption": "Filled-in email or mobile number field with the green Continue button now enabled."
+  },
+  {
+   "file": "media/apps/01M623HWYQCVRYFG4A96PM2X2V/ppc912kfsevgeb4fhr-lg-eea604f8.webp",
+   "position": 5,
+   "caption": "New account form with email, password and mobile number fields with a country flag picker."
+  },
+  {
+   "file": "media/apps/01M623HWYQCVRYFG4A96PM2X2V/pppjp83c448kn6ycv1-lg-bf5e3fe4.webp",
+   "position": 6,
+   "caption": "Completed account form showing a full green password strength bar rated Great and a phone number."
+  },
+  {
+   "file": "media/apps/01M623HWYQCVRYFG4A96PM2X2V/ppdb7ypedepkxerg4b-lg-d431ecba.webp",
+   "position": 7,
+   "caption": "SMS code entry with six empty boxes, the first highlighted green, and a resend code link."
+  },
+  {
+   "file": "media/apps/01M623HWYQCVRYFG4A96PM2X2V/pppsmbsac7k19myvtn-lg-f9da83df.webp",
+   "position": 8,
+   "caption": "SMS verification code partly entered in six boxes with a numeric keypad open below."
+  },
+  {
+   "file": "media/apps/01M623HWYQCVRYFG4A96PM2X2V/ppak2tzahx42c24ps9-lg-b5fd4947.webp",
+   "position": 9,
+   "caption": "Empty profile form asking for name, date of birth and residential address as shown on a government ID."
+  },
+  {
+   "file": "media/apps/01M623HWYQCVRYFG4A96PM2X2V/ppz1cf7m3gx8eekzwe-lg-2eae31fc.webp",
+   "position": 10,
+   "caption": "Profile form filled in with first and last name, date of birth and a residential address."
+  },
+  {
+   "file": "media/apps/01M623HWYQCVRYFG4A96PM2X2V/ppd6crcftgcjwke8j7-lg-9aaadada.webp",
+   "position": 11,
+   "caption": "Filled-in profile form scrolled to show terms consent text and a green Continue button."
+  },
+  {
+   "file": "media/apps/01M623HWYQCVRYFG4A96PM2X2V/pp7f76a1rtw4ft2k8j-lg-668fea70.webp",
+   "position": 12,
+   "caption": "Social Security Number entry for identity check with an info icon, encryption note and disabled Verify button."
+  },
+  {
+   "file": "media/apps/01M623HWYQCVRYFG4A96PM2X2V/pp8khz20f5ynsc8zna-lg-5b98d6c2.webp",
+   "position": 13,
+   "caption": "Social Security Number field filled in with an enabled green Verify button and encryption note."
+  },
+  {
+   "file": "media/apps/01M623HWYQCVRYFG4A96PM2X2V/ppbrfcvaecfm9wmet4-lg-dfd1e647.webp",
+   "position": 14,
+   "caption": "Toast confirming identity verified above an add payment card form with skip and continue buttons."
+  },
+  {
+   "file": "media/apps/01M623HWYQCVRYFG4A96PM2X2V/ppa5djpv9y5ez1dzc1-lg-ea6a7cc5.webp",
+   "position": 15,
+   "caption": "Empty card form with card number, cardholder name, expiry, CVV and billing address fields."
+  },
+  {
+   "file": "media/apps/01M623HWYQCVRYFG4A96PM2X2V/ppwzz9f8z1tctma398-lg-5de1ac7b.webp",
+   "position": 16,
+   "caption": "Card form filled in with cardholder name and billing address, with skip and green Continue buttons."
+  },
+  {
+   "file": "media/apps/01M623HWYQCVRYFG4A96PM2X2V/pp31f2rvsvge84698n-lg-d18fc62f.webp",
+   "position": 17,
+   "caption": "Notification permission prompt with a phone mockup showing a sample deal alert and enable or skip buttons."
+  },
+  {
+   "file": "media/apps/01M623HWYQCVRYFG4A96PM2X2V/ppknntrxtas6bg6ag1-lg-2af04944.webp",
+   "position": 18,
+   "caption": "Loading spinner with a message that the available-to-spend amount is being estimated."
+  },
+  {
+   "file": "media/apps/01M623HWYQCVRYFG4A96PM2X2V/ppng4m6g7g1jszpem0-lg-4b2711ec.webp",
+   "position": 19,
+   "caption": "Success message showing a $300 available-to-spend amount with notes on how the limit is set."
+  },
+  {
+   "file": "media/apps/01M623HWYQCVRYFG4A96PM2X2V/ppgsef65mggy0rntf5-lg-7b5d7063.webp",
+   "position": 20,
+   "caption": "Shopping home with search, category chips, a promo banner, featured brand logos and popular stores."
+  }
+ ]
+}

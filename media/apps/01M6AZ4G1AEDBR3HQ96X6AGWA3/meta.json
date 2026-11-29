@@ -1,0 +1,115 @@
+{
+ "id": "01M6AZ4G1AEDBR3HQ96X6AGWA3",
+ "slug": "shop-web",
+ "name": "Shop",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "checkout",
+  "order confirmation",
+  "product detail"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/shop-web",
+ "screens": [
+  {
+   "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pp72n24mdh37f5z4g3-lg-68a2f13e.webp",
+   "position": 1,
+   "caption": "Shopping home with a central search bar surrounded by floating product cards and brand photos."
+  },
+  {
+   "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppcnjn58vkewr67s3t-lg-ab1952a3.webp",
+   "position": 2,
+   "caption": "Sign-in card with an email field, continue button and passkey sign-in option."
+  },
+  {
+   "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pp5n6d3k7by591tzqm-lg-c837a068.webp",
+   "position": 3,
+   "caption": "Sign-in card with the email field focused and filled in above a continue button."
+  },
+  {
+   "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pprt07fkj4xmttrrdr-lg-52c41420.webp",
+   "position": 4,
+   "caption": "Email confirmation step with six empty code boxes and a change email address link."
+  },
+  {
+   "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pp1rx0xb5r25d20f2k-lg-1350f5d9.webp",
+   "position": 5,
+   "caption": "Email confirmation with all six code digits entered in highlighted boxes."
+  },
+  {
+   "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppnwjwt7fs7j6nvmg5-lg-931255cd.webp",
+   "position": 6,
+   "caption": "Email confirmation with a purple check mark showing the code was accepted."
+  },
+  {
+   "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pparmmfezbh1zq4kn8-lg-84f8f527.webp",
+   "position": 7,
+   "caption": "Signing-in status with a lettered avatar and a blurred email below it."
+  },
+  {
+   "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pphrfn89jg1v4jvz3p-lg-44fb8b21.webp",
+   "position": 8,
+   "caption": "Signed-in shopping home with a search bar surrounded by floating product cards and brand photos."
+  },
+  {
+   "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppjq0cqz3jf57vx0f9-lg-f36b7a4a.webp",
+   "position": 9,
+   "caption": "Home page with a central search box showing suggested prompts, surrounded by floating product cards."
+  },
+  {
+   "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppffxs5bc0pzerxb0v-lg-ebd3a500.webp",
+   "position": 10,
+   "caption": "Search box filled with a natural-language coffee request and a matching suggestion below it."
+  },
+  {
+   "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppa4jfecqpcw5a6xw4-lg-560074f9.webp",
+   "position": 11,
+   "caption": "AI assistant thinking state listing the product search queries it is running for coffee beans."
+  },
+  {
+   "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppeawx06cwm7x9jys2-lg-50b6cce8.webp",
+   "position": 12,
+   "caption": "AI assistant answer on dark chocolate coffee with a product block still loading below."
+  },
+  {
+   "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppedc09n06fnc5pnk1-lg-014b5ec9.webp",
+   "position": 13,
+   "caption": "AI shopping answer with rows of coffee bean product cards grouped by flavor style, with prices and ratings."
+  },
+  {
+   "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppvjvn6xbarpdsvbew-lg-2b36a932.webp",
+   "position": 14,
+   "caption": "AI comparison of two recommended coffees side by side with images, ratings and bullet-point reasons."
+  },
+  {
+   "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppqktdqsy6tj3tba4f-lg-4ac642a8.webp",
+   "position": 15,
+   "caption": "AI answer with two top coffee picks and a follow-up question offering brew method choice chips."
+  },
+  {
+   "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pp2yn2e28zdhykzcap-lg-3f4f4761.webp",
+   "position": 16,
+   "caption": "Search results grid of coffee products with filter chips, related shops carousel and a floating query bar."
+  },
+  {
+   "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppfzkhddxc4r9evxr4-lg-e6356885.webp",
+   "position": 17,
+   "caption": "AI search results for coffee beans with filter chips, related shop cards and a product grid."
+  },
+  {
+   "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pprxmgsyds6qn1h508-lg-013fd9e8.webp",
+   "position": 18,
+   "caption": "Scrolled product results grid with a more results button and related search cards below."
+  },
+  {
+   "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pp42qtgwhnbtv3srjx-lg-e97f9537.webp",
+   "position": 19,
+   "caption": "AI shopping assistant reply recommending two coffees with photos, reasons and follow-up choice chips."
+  },
+  {
+   "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppcpgsba7xv3jmytfe-lg-e99d39b8.webp",
+   "position": 20,
+   "caption": "Feedback dialog asking which recommended products were liked, with a comment box and submit button."
+  }
+ ]
+}

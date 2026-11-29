@@ -1,0 +1,115 @@
+{
+ "id": "01M4ZY4QT9782CJNH2RAHDYC1F",
+ "slug": "lifesum",
+ "name": "Lifesum",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "progress",
+  "dashboard",
+  "account setup"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/lifesum",
+ "screens": [
+  {
+   "file": "media/apps/01M4ZY4QT9782CJNH2RAHDYC1F/ppdkzwt1ke49eyrdb3-lg-046deda6.webp",
+   "position": 1,
+   "caption": "Splash screen with app name centered on a dark green background."
+  },
+  {
+   "file": "media/apps/01M4ZY4QT9782CJNH2RAHDYC1F/pp4wdrq2zk8h1gnkpv-lg-5fd62645.webp",
+   "position": 2,
+   "caption": "Loading screen displaying a logo and animated ring over a gradient background."
+  },
+  {
+   "file": "media/apps/01M4ZY4QT9782CJNH2RAHDYC1F/pp2m99rjjh0qdrsxmq-lg-fcd9c7e6.webp",
+   "position": 3,
+   "caption": "Welcome screen featuring a photo background with buttons to create an account or log in."
+  },
+  {
+   "file": "media/apps/01M4ZY4QT9782CJNH2RAHDYC1F/ppxnxrdsn0jn8abk0w-lg-8259b49a.webp",
+   "position": 4,
+   "caption": "Tutorial screen illustrating nutrition tips with a photo card and page control indicator."
+  },
+  {
+   "file": "media/apps/01M4ZY4QT9782CJNH2RAHDYC1F/ppvsj7npm2qhx3hzt2-lg-0b81bfd6.webp",
+   "position": 5,
+   "caption": "Social proof and reviews screen featuring ratings, user testimonial, and awards."
+  },
+  {
+   "file": "media/apps/01M4ZY4QT9782CJNH2RAHDYC1F/pppf5cmr6c83g7n3tn-lg-c2408e72.webp",
+   "position": 6,
+   "caption": "Goal selection questionnaire with single-choice card options and a top progress bar."
+  },
+  {
+   "file": "media/apps/01M4ZY4QT9782CJNH2RAHDYC1F/ppf20gmxmd2kq9m07a-lg-9345ded8.webp",
+   "position": 7,
+   "caption": "Multi-choice goal list with selectable option cards and a top progress bar."
+  },
+  {
+   "file": "media/apps/01M4ZY4QT9782CJNH2RAHDYC1F/ppwfekz10pf0mkcqkc-lg-41d569e9.webp",
+   "position": 8,
+   "caption": "Goal list showing multiple highlighted green selections and a Next button."
+  },
+  {
+   "file": "media/apps/01M4ZY4QT9782CJNH2RAHDYC1F/ppn4884m3xn8jy9t8b-lg-33224f1f.webp",
+   "position": 9,
+   "caption": "Biological sex selection screen with Female and Male option cards."
+  },
+  {
+   "file": "media/apps/01M4ZY4QT9782CJNH2RAHDYC1F/pp2vmrw68e0vbkqyy0-lg-a08a225f.webp",
+   "position": 10,
+   "caption": "Date of birth selector featuring a scrollable date picker and a Next button."
+  },
+  {
+   "file": "media/apps/01M4ZY4QT9782CJNH2RAHDYC1F/pp587q5y2ayker90nb-lg-270789e0.webp",
+   "position": 11,
+   "caption": "Birthday selection screen with scrollable date picker set to February 1995."
+  },
+  {
+   "file": "media/apps/01M4ZY4QT9782CJNH2RAHDYC1F/pp9efr1tn5ybfh31w9-lg-3b80b5b8.webp",
+   "position": 12,
+   "caption": "Weight entry screen with a scrollable measurement picker and unit selector."
+  },
+  {
+   "file": "media/apps/01M4ZY4QT9782CJNH2RAHDYC1F/pptm6qp23zfsqz6t2e-lg-dc2c3090.webp",
+   "position": 13,
+   "caption": "Modal confirmation dialog acknowledging entered weight over a dimmed screen."
+  },
+  {
+   "file": "media/apps/01M4ZY4QT9782CJNH2RAHDYC1F/ppf6wwkr5p0dr330b4-lg-182f4db6.webp",
+   "position": 14,
+   "caption": "Goal pace configuration screen with a horizontal slider set to 0.50 kg per week."
+  },
+  {
+   "file": "media/apps/01M4ZY4QT9782CJNH2RAHDYC1F/pp13phce09xqbrh92x-lg-905d3954.webp",
+   "position": 15,
+   "caption": "Weight loss speed setting with an adjustable slider positioned at 0.20 kg per week."
+  },
+  {
+   "file": "media/apps/01M4ZY4QT9782CJNH2RAHDYC1F/ppdvk8nw4ssk30b4at-lg-c7a94bf9.webp",
+   "position": 16,
+   "caption": "Loading progress screen displaying a large 100% label and finalizing status text."
+  },
+  {
+   "file": "media/apps/01M4ZY4QT9782CJNH2RAHDYC1F/ppfv53bd2p1fnhf5fm-lg-5ce38e77.webp",
+   "position": 17,
+   "caption": "Sign-up prompt screen over a food photo background with social login options."
+  },
+  {
+   "file": "media/apps/01M4ZY4QT9782CJNH2RAHDYC1F/ppavr9e57v6bvgvc45-lg-9d1646ff.webp",
+   "position": 18,
+   "caption": "Account registration form with name, email, and password fields and an open keyboard."
+  },
+  {
+   "file": "media/apps/01M4ZY4QT9782CJNH2RAHDYC1F/ppbjzp5n6bfbhch6n5-lg-fcc0434a.webp",
+   "position": 19,
+   "caption": "Completed account creation form with filled fields ready to submit."
+  },
+  {
+   "file": "media/apps/01M4ZY4QT9782CJNH2RAHDYC1F/pp5bpcm814wkmq796q-lg-b7209d73.webp",
+   "position": 20,
+   "caption": "Loading screen showing an artistic runner illustration and customization status text."
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "id": "01M4J55J98BNKF1ZV02Y62HXGB",
+ "slug": "higgsfield",
+ "name": "Higgsfield",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "media editor",
+  "canvas",
+  "home"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/higgsfield",
+ "screens": [
+  {
+   "file": "media/apps/01M4J55J98BNKF1ZV02Y62HXGB/pphaqxxeb2jy2bxbjt-lg-39e348a8.webp",
+   "position": 1,
+   "caption": "Explore page highlighting generative tools, plugins, and feature cards with previews."
+  },
+  {
+   "file": "media/apps/01M4J55J98BNKF1ZV02Y62HXGB/ppbe74nyh3ewdgjs7g-lg-c7d895b2.webp",
+   "position": 2,
+   "caption": "Sign-up dialog overlay with social auth buttons and a feature showcase card."
+  },
+  {
+   "file": "media/apps/01M4J55J98BNKF1ZV02Y62HXGB/ppkfxrnhwskjdpvms4-lg-da63a060.webp",
+   "position": 3,
+   "caption": "Dialog with email and password input fields to create a new account."
+  },
+  {
+   "file": "media/apps/01M4J55J98BNKF1ZV02Y62HXGB/pp3w62gc0sxa6dh75g-lg-8086bf7a.webp",
+   "position": 4,
+   "caption": "Account registration dialog with filled email and masked password fields."
+  },
+  {
+   "file": "media/apps/01M4J55J98BNKF1ZV02Y62HXGB/ppgpq9yqf22km6hdj8-lg-e1699d57.webp",
+   "position": 5,
+   "caption": "Email verification dialog with a one-time code input field and resend timer."
+  },
+  {
+   "file": "media/apps/01M4J55J98BNKF1ZV02Y62HXGB/ppdyhk094bqvas80qe-lg-267ca908.webp",
+   "position": 6,
+   "caption": "Email verification modal with a 6-digit confirmation code entered."
+  },
+  {
+   "file": "media/apps/01M4J55J98BNKF1ZV02Y62HXGB/pp9s9yx6dyngg5hfsa-lg-feabbf2e.webp",
+   "position": 7,
+   "caption": "Onboarding question offering choices for personal use or team collaboration."
+  },
+  {
+   "file": "media/apps/01M4J55J98BNKF1ZV02Y62HXGB/ppes88d166e41911gm-lg-3efce819.webp",
+   "position": 8,
+   "caption": "Onboarding survey question with the personal use tile option selected."
+  },
+  {
+   "file": "media/apps/01M4J55J98BNKF1ZV02Y62HXGB/ppnckbphyvaenq56yr-lg-0dd55015.webp",
+   "position": 9,
+   "caption": "Onboarding survey with tiles to select an AI expertise level."
+  },
+  {
+   "file": "media/apps/01M4J55J98BNKF1ZV02Y62HXGB/ppkmnkabmx46t8txaa-lg-c436a662.webp",
+   "position": 10,
+   "caption": "Selected AI experience level on an onboarding questionnaire."
+  },
+  {
+   "file": "media/apps/01M4J55J98BNKF1ZV02Y62HXGB/ppccwsrgb2pq01w4c5-lg-92b3c971.webp",
+   "position": 11,
+   "caption": "Multi-choice grid of content creation goals in an onboarding flow."
+  },
+  {
+   "file": "media/apps/01M4J55J98BNKF1ZV02Y62HXGB/ppa8j8avk5r4kcg8jd-lg-b044bc00.webp",
+   "position": 12,
+   "caption": "Selected content creation preferences with an active continue button."
+  },
+  {
+   "file": "media/apps/01M4J55J98BNKF1ZV02Y62HXGB/pp7jwmt0s8setfmef1-lg-235ad2df.webp",
+   "position": 13,
+   "caption": "Split screen onboarding survey asking how the user heard about the service."
+  },
+  {
+   "file": "media/apps/01M4J55J98BNKF1ZV02Y62HXGB/pp1qzy1m4cq4jrv3p6-lg-d70044e0.webp",
+   "position": 14,
+   "caption": "Attribution survey option selected next to an AI generated media preview."
+  },
+  {
+   "file": "media/apps/01M4J55J98BNKF1ZV02Y62HXGB/ppjrxteph3hng5g133-lg-e113246e.webp",
+   "position": 15,
+   "caption": "Onboarding survey question about AI pain points with a sample video preview."
+  },
+  {
+   "file": "media/apps/01M4J55J98BNKF1ZV02Y62HXGB/ppehh8je9gn58p9p9d-lg-1b4d02d8.webp",
+   "position": 16,
+   "caption": "Modal dialog comparing subscription tier generation limits across models."
+  },
+  {
+   "file": "media/apps/01M4J55J98BNKF1ZV02Y62HXGB/pptptw8x4z0eeyxj5h-lg-f07bc550.webp",
+   "position": 17,
+   "caption": "Modal dialog offering a personalized 54% discount with a countdown timer."
+  },
+  {
+   "file": "media/apps/01M4J55J98BNKF1ZV02Y62HXGB/pph72t9bvpad1zkyrm-lg-74d00685.webp",
+   "position": 18,
+   "caption": "Home explore feed with featured AI plugins, creative tools, and banner promotions."
+  },
+  {
+   "file": "media/apps/01M4J55J98BNKF1ZV02Y62HXGB/ppn9sehjg8pqmgv4xb-lg-63160703.webp",
+   "position": 19,
+   "caption": "Discount offer dialog with confetti celebration and a ticking countdown timer."
+  },
+  {
+   "file": "media/apps/01M4J55J98BNKF1ZV02Y62HXGB/ppxgrv11t9jj53vpv2-lg-a268549a.webp",
+   "position": 20,
+   "caption": "Subscription pricing comparison with annual billing discount toggle and tiered plan cards."
+  }
+ ]
+}

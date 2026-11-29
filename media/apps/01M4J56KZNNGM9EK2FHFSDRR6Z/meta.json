@@ -1,0 +1,115 @@
+{
+ "id": "01M4J56KZNNGM9EK2FHFSDRR6Z",
+ "slug": "cosmos-cngd",
+ "name": "Cosmos",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "home",
+  "account setup",
+  "signup"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/cosmos-cngd",
+ "screens": [
+  {
+   "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppyhb5m04rgqexvj4j-lg-57ed2413.webp",
+   "position": 1,
+   "caption": "Landing page with floating media tiles, headline, search bar, and sign up button."
+  },
+  {
+   "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppt2y0tp2eg95wqdwq-lg-f06f2b96.webp",
+   "position": 2,
+   "caption": "Sign-up step with an email address field beside a curated moodboard gallery."
+  },
+  {
+   "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppm92hjpgbtwnz5g35-lg-2c1d3960.webp",
+   "position": 3,
+   "caption": "Email address input completed with an active Next button and adjacent image collage."
+  },
+  {
+   "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp7sdvh6jq3jgnkjhk-lg-d276aa9d.webp",
+   "position": 4,
+   "caption": "Password creation step with an empty password input and a curated fashion collage."
+  },
+  {
+   "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppavzx054c0cqdbx07-lg-01554a16.webp",
+   "position": 5,
+   "caption": "Password entry step with masked password text and an active Next button."
+  },
+  {
+   "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp6g7crgaem30nyw22-lg-312e3dba.webp",
+   "position": 6,
+   "caption": "Password entry with revealed plaintext characters and an enabled Next button."
+  },
+  {
+   "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppjsc9h870mz10mxxb-lg-1e016916.webp",
+   "position": 7,
+   "caption": "Password form showing a loading spinner on the submit button."
+  },
+  {
+   "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp3zjcxf9832j76wxz-lg-08d2c22f.webp",
+   "position": 8,
+   "caption": "Full name prompt with an input field next to an artistic photography collage."
+  },
+  {
+   "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pph15j0zmeertx9vnq-lg-8cd218a1.webp",
+   "position": 9,
+   "caption": "Name entry screen during onboarding with curated photos on the right."
+  },
+  {
+   "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppca8tntgdkz46jdpn-lg-d7c1b212.webp",
+   "position": 10,
+   "caption": "Empty age input field with a prompt explaining it helps curate content."
+  },
+  {
+   "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pphntev9sp44586skw-lg-34152bf5.webp",
+   "position": 11,
+   "caption": "Age entry screen with an error message requiring users to be 13 or older."
+  },
+  {
+   "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppz03zsmxgk7xcee2e-lg-a6871c88.webp",
+   "position": 12,
+   "caption": "Age input filled with an active next button and inspiration imagery."
+  },
+  {
+   "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppffwyjt2j5nz0m0gn-lg-839c7535.webp",
+   "position": 13,
+   "caption": "Username selection showing a prompt that the entered handle requires premium."
+  },
+  {
+   "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppgt47kpyjzq0fbywp-lg-efbe8d6c.webp",
+   "position": 14,
+   "caption": "Username input screen displaying an available handle and a next button."
+  },
+  {
+   "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp2s4w2211pahsxf4j-lg-30452048.webp",
+   "position": 15,
+   "caption": "Category selection list with interest pills grouped by themes and an empty count button."
+  },
+  {
+   "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppmneg6j067pgq2j8e-lg-e34b0f3a.webp",
+   "position": 16,
+   "caption": "Topic selection step with one category selected and an updated progress button."
+  },
+  {
+   "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppsh709wpts48wbs6d-lg-d10f8c6a.webp",
+   "position": 17,
+   "caption": "Topic selection screen with interest chips and a curated moodboard preview."
+  },
+  {
+   "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppnzbhbszva9fzg5ye-lg-dc5ee13b.webp",
+   "position": 18,
+   "caption": "Masonry feed home page displaying skeleton loading placeholder cards."
+  },
+  {
+   "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppgx2fmajebaxgqaev-lg-7c513c06.webp",
+   "position": 19,
+   "caption": "Discovery home feed showcasing a visual masonry grid of curated inspiration images."
+  },
+  {
+   "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pprz3g4eq0rj3dyrsa-lg-4263255b.webp",
+   "position": 20,
+   "caption": "Inspiration feed with an open menu showing options to create a collection, element, or import."
+  }
+ ]
+}

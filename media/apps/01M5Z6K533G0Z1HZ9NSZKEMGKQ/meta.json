@@ -1,0 +1,115 @@
+{
+ "id": "01M5Z6K533G0Z1HZ9NSZKEMGKQ",
+ "slug": "nike",
+ "name": "Nike",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "product detail",
+  "event detail",
+  "account setup"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/nike",
+ "screens": [
+  {
+   "file": "media/apps/01M5Z6K533G0Z1HZ9NSZKEMGKQ/ppbswdxmvn9d51nh4m-lg-6c933b8e.webp",
+   "position": 1,
+   "caption": "Minimalist splash screen featuring the brand swoosh logo centered on a black background."
+  },
+  {
+   "file": "media/apps/01M5Z6K533G0Z1HZ9NSZKEMGKQ/ppjcf7h42zm25d714h-lg-58fe3965.webp",
+   "position": 2,
+   "caption": "Loading screen with a swoosh logo encircled by a progress spinner on a dark background."
+  },
+  {
+   "file": "media/apps/01M5Z6K533G0Z1HZ9NSZKEMGKQ/ppnmp4g2nx7h0gsbms-lg-89aad0d6.webp",
+   "position": 3,
+   "caption": "Welcome screen with a background photo of athletes and buttons to sign up or sign in."
+  },
+  {
+   "file": "media/apps/01M5Z6K533G0Z1HZ9NSZKEMGKQ/ppdbw7x1khn0yn17e9-lg-e48bb1ee.webp",
+   "position": 4,
+   "caption": "Member welcome greeting displaying personalized member text on a dark background."
+  },
+  {
+   "file": "media/apps/01M5Z6K533G0Z1HZ9NSZKEMGKQ/ppnmagdy54r46p806t-lg-9e63b72b.webp",
+   "position": 5,
+   "caption": "Introduction to preference setup featuring a photo grid collage and a Get Started button."
+  },
+  {
+   "file": "media/apps/01M5Z6K533G0Z1HZ9NSZKEMGKQ/ppm4dzgm07wqmh8wh9-lg-8b657a03.webp",
+   "position": 6,
+   "caption": "Product category preference selection list with options for Men's, Women's, and kids."
+  },
+  {
+   "file": "media/apps/01M5Z6K533G0Z1HZ9NSZKEMGKQ/ppccy9asx11dd9n24b-lg-3f0e4a06.webp",
+   "position": 7,
+   "caption": "Product preference screen with Women's selected and a Next button at the bottom."
+  },
+  {
+   "file": "media/apps/01M5Z6K533G0Z1HZ9NSZKEMGKQ/ppvqzha0brk2w5461m-lg-6262250f.webp",
+   "position": 8,
+   "caption": "Interest selection list for sports, brands, and collections with circular option items."
+  },
+  {
+   "file": "media/apps/01M5Z6K533G0Z1HZ9NSZKEMGKQ/pp8bt8nk0hq4y9njct-lg-00ffedd9.webp",
+   "position": 9,
+   "caption": "Interest selection screen with sport categories and a progress bar at the top."
+  },
+  {
+   "file": "media/apps/01M5Z6K533G0Z1HZ9NSZKEMGKQ/ppjyx0cpp014376bp7-lg-de9f423e.webp",
+   "position": 10,
+   "caption": "List of brand and collection preferences with circular selection options and a Next button."
+  },
+  {
+   "file": "media/apps/01M5Z6K533G0Z1HZ9NSZKEMGKQ/pp8fa67gevnr3xgas0-lg-cc3bf065.webp",
+   "position": 11,
+   "caption": "Brand preferences list with NikeLab selected and a Next button at the bottom."
+  },
+  {
+   "file": "media/apps/01M5Z6K533G0Z1HZ9NSZKEMGKQ/ppqf25nabbmy4hsvvd-lg-0f1be3cc.webp",
+   "position": 12,
+   "caption": "Shoe size selection screen featuring a grid of numerical size tiles and a Skip button."
+  },
+  {
+   "file": "media/apps/01M5Z6K533G0Z1HZ9NSZKEMGKQ/ppjm7gch662vfnpw4w-lg-9bd2ca82.webp",
+   "position": 13,
+   "caption": "Shoe size selection screen with size 11 highlighted and a Next button at the bottom."
+  },
+  {
+   "file": "media/apps/01M5Z6K533G0Z1HZ9NSZKEMGKQ/ppxnyj97zqtkn379rb-lg-ec820e42.webp",
+   "position": 14,
+   "caption": "Notification preferences screen with options for product updates, rewards, and tips."
+  },
+  {
+   "file": "media/apps/01M5Z6K533G0Z1HZ9NSZKEMGKQ/ppvqpp4jtx4b9xf0mn-lg-1276f5d7.webp",
+   "position": 15,
+   "caption": "Explanation screen requesting location services permission with a Next button."
+  },
+  {
+   "file": "media/apps/01M5Z6K533G0Z1HZ9NSZKEMGKQ/pphpe01m4mgqq7egnm-lg-8b8fe924.webp",
+   "position": 16,
+   "caption": "System location permission prompt displayed over a dimmed background with a map preview."
+  },
+  {
+   "file": "media/apps/01M5Z6K533G0Z1HZ9NSZKEMGKQ/ppvcwn37k59azhrz3m-lg-e3e1c9fa.webp",
+   "position": 17,
+   "caption": "Bluetooth permission request explaining store location verification benefits."
+  },
+  {
+   "file": "media/apps/01M5Z6K533G0Z1HZ9NSZKEMGKQ/ppcsd8472gj5v6bnbs-lg-16ae72ae.webp",
+   "position": 18,
+   "caption": "System dialog requesting permission to use Bluetooth over an onboarding setup step."
+  },
+  {
+   "file": "media/apps/01M5Z6K533G0Z1HZ9NSZKEMGKQ/ppszej33fp8gpz9v6t-lg-30b43fd9.webp",
+   "position": 19,
+   "caption": "Information screen explaining app tracking permissions for personalized ads."
+  },
+  {
+   "file": "media/apps/01M5Z6K533G0Z1HZ9NSZKEMGKQ/ppb391p61bx49tmywm-lg-de0133e1.webp",
+   "position": 20,
+   "caption": "System dialog asking permission to track activity across apps and websites."
+  }
+ ]
+}

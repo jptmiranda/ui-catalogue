@@ -1,0 +1,115 @@
+{
+ "id": "01M4Y9WA9VGGM5NZ64HPN5K2G8",
+ "slug": "how-we-feel-htq4",
+ "name": "How We Feel",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "dashboard",
+  "progress",
+  "account setup"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/how-we-feel-htq4",
+ "screens": [
+  {
+   "file": "media/apps/01M4Y9WA9VGGM5NZ64HPN5K2G8/pp81e0hxc4ryzmcah8-lg-210837a2.webp",
+   "position": 1,
+   "caption": "App splash screen displaying a colorful heart checkmark logo on a black background."
+  },
+  {
+   "file": "media/apps/01M4Y9WA9VGGM5NZ64HPN5K2G8/pp2hpg3mh4gzjya1d6-lg-b574890c.webp",
+   "position": 2,
+   "caption": "Minimal transition screen featuring a single yellow circle centered on a dark background."
+  },
+  {
+   "file": "media/apps/01M4Y9WA9VGGM5NZ64HPN5K2G8/pps39z8gd4c41kdk27-lg-ded761fd.webp",
+   "position": 3,
+   "caption": "Welcome screen introducing the wellbeing journal with whimsical character illustrations and a start button."
+  },
+  {
+   "file": "media/apps/01M4Y9WA9VGGM5NZ64HPN5K2G8/ppa4jjh8ygz3r7y0k9-lg-4cf533a3.webp",
+   "position": 4,
+   "caption": "Feature preview showing emotion word bubbles arranged in color clusters with a continue button."
+  },
+  {
+   "file": "media/apps/01M4Y9WA9VGGM5NZ64HPN5K2G8/pp48yc0axk8m0b4z1k-lg-04635928.webp",
+   "position": 5,
+   "caption": "Feature introduction screen with a portrait video clip explaining guided wellbeing strategies."
+  },
+  {
+   "file": "media/apps/01M4Y9WA9VGGM5NZ64HPN5K2G8/pp7e6fjrk8p76f0yq4-lg-d600dbff.webp",
+   "position": 6,
+   "caption": "Feature overview screen showing hands in a prayer or reflection gesture during onboarding."
+  },
+  {
+   "file": "media/apps/01M4Y9WA9VGGM5NZ64HPN5K2G8/ppkga6jfsxqjv5wevs-lg-ca0d0280.webp",
+   "position": 7,
+   "caption": "Animated transition screen showing a vertical sequence of colored dots on a solid black background."
+  },
+  {
+   "file": "media/apps/01M4Y9WA9VGGM5NZ64HPN5K2G8/ppyedv60reg1hq7zkh-lg-63f6b247.webp",
+   "position": 8,
+   "caption": "Feature walkthrough screen illustrating emotional insight patterns with categorized tags and counts."
+  },
+  {
+   "file": "media/apps/01M4Y9WA9VGGM5NZ64HPN5K2G8/ppn24av00sjevne1wm-lg-0a3af9a5.webp",
+   "position": 9,
+   "caption": "Donation-funded free access announcement with an illustration of a hand holding a glowing green heart."
+  },
+  {
+   "file": "media/apps/01M4Y9WA9VGGM5NZ64HPN5K2G8/ppp2r0x506n8cn6xwb-lg-5da59af3.webp",
+   "position": 10,
+   "caption": "Terms of service and privacy policy summary with details on data privacy and non-therapy disclaimer."
+  },
+  {
+   "file": "media/apps/01M4Y9WA9VGGM5NZ64HPN5K2G8/pp93r2jydfphhxzszh-lg-e4f20fa7.webp",
+   "position": 11,
+   "caption": "Setup welcome screen with illustrated abstract characters climbing steps and a prompt to find quiet space."
+  },
+  {
+   "file": "media/apps/01M4Y9WA9VGGM5NZ64HPN5K2G8/pps71grn4pxeca0djr-lg-297d766c.webp",
+   "position": 12,
+   "caption": "Survey questionnaire step asking user reasons for joining with a list of unselected radio options."
+  },
+  {
+   "file": "media/apps/01M4Y9WA9VGGM5NZ64HPN5K2G8/ppxnb9qfj3hps95ddd-lg-b15b76bc.webp",
+   "position": 13,
+   "caption": "Questionnaire screen showing multiple goals selected with checkmarks and an active continue button."
+  },
+  {
+   "file": "media/apps/01M4Y9WA9VGGM5NZ64HPN5K2G8/ppnsc2v87tqqp30mva-lg-aaec1659.webp",
+   "position": 14,
+   "caption": "Summary list of benefits explaining how the app will help based on selections."
+  },
+  {
+   "file": "media/apps/01M4Y9WA9VGGM5NZ64HPN5K2G8/ppk2bes6td1bhbqcyh-lg-07bb5b6c.webp",
+   "position": 15,
+   "caption": "First check-in mood matrix presenting four colored circular quadrants based on energy and pleasantness."
+  },
+  {
+   "file": "media/apps/01M4Y9WA9VGGM5NZ64HPN5K2G8/ppxhxbb6r1z59ye660-lg-a896cc9c.webp",
+   "position": 16,
+   "caption": "Grid of circular emotion options grouped by color and mood state."
+  },
+  {
+   "file": "media/apps/01M4Y9WA9VGGM5NZ64HPN5K2G8/ppz5y0sd5x8k3sgewr-lg-3115934d.webp",
+   "position": 17,
+   "caption": "Emotion selection screen highlighting compassionate with its definition below."
+  },
+  {
+   "file": "media/apps/01M4Y9WA9VGGM5NZ64HPN5K2G8/ppjzkzj9wtv1drja8s-lg-49c26233.webp",
+   "position": 18,
+   "caption": "Emotion selection screen highlighting ashamed in blue with definition preview."
+  },
+  {
+   "file": "media/apps/01M4Y9WA9VGGM5NZ64HPN5K2G8/pp8f2vvm9975n6mqxh-lg-5e9105fe.webp",
+   "position": 19,
+   "caption": "Emotion selection screen highlighting Fomo in red with definition text."
+  },
+  {
+   "file": "media/apps/01M4Y9WA9VGGM5NZ64HPN5K2G8/ppg29a94p0v256sqp4-lg-a3998413.webp",
+   "position": 20,
+   "caption": "Emotion selection screen highlighting eager in yellow with definition text."
+  }
+ ]
+}

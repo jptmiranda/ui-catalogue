@@ -1,0 +1,115 @@
+{
+ "id": "01M80XE5N4B1HFMD6HWBXGHQ74",
+ "slug": "claude-web",
+ "name": "Claude",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "chat bot",
+  "canvas",
+  "home"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/claude-web",
+ "screens": [
+  {
+   "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp50pw1dsxw9fhshjv-lg-28ee32d0.webp",
+   "position": 1,
+   "caption": "Landing screen with options to sign in or sign up via Google or email alongside feature previews."
+  },
+  {
+   "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppn4jjjk0rwjzcpgtb-lg-1b0c8482.webp",
+   "position": 2,
+   "caption": "Email entry form to continue signing in or creating an account."
+  },
+  {
+   "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pps5k0pzp48wfwaetw-lg-09372c46.webp",
+   "position": 3,
+   "caption": "Email address filled in the authentication form ready for submission."
+  },
+  {
+   "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppecf35034m3frv296-lg-42ba37ac.webp",
+   "position": 4,
+   "caption": "Verification prompt stating a confirmation link has been emailed to the user."
+  },
+  {
+   "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppas7vgv6xec6rr31j-lg-e1b99eaf.webp",
+   "position": 5,
+   "caption": "Modal introducing Claude's interactive charts and diagrams feature."
+  },
+  {
+   "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp3sx3pz3wx5h3fvpv-lg-6fd4ad23.webp",
+   "position": 6,
+   "caption": "Chat view previewing an interactive compound interest calculator with a notification banner."
+  },
+  {
+   "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppjv802xj5dpfre0w5-lg-f95ab169.webp",
+   "position": 7,
+   "caption": "Chat conversation with an interactive compound interest line chart and parameter sliders."
+  },
+  {
+   "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppp7pt21261rx63gg7-lg-45b813e3.webp",
+   "position": 8,
+   "caption": "Home screen greeting the user with a prompt box, topic suggestions, and a chat history sidebar."
+  },
+  {
+   "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppg20ybcssmkyjkhg4-lg-7f28c259.webp",
+   "position": 9,
+   "caption": "Plan comparison grid featuring Free, Pro, and Max tiers with annual billing selected."
+  },
+  {
+   "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp0v2ykbwjb2vw1bn2-lg-903a7835.webp",
+   "position": 10,
+   "caption": "Plan comparison cards with monthly billing selected for the Pro tier."
+  },
+  {
+   "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppn2rktwm7w4strxzz-lg-f17d6209.webp",
+   "position": 11,
+   "caption": "Pro plan checkout screen with billing interval selector, order summary, and customer details."
+  },
+  {
+   "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp2jzjr7cxtys36ey4-lg-a9dae4dc.webp",
+   "position": 12,
+   "caption": "Payment checkout form with Stripe Link OTP prompt and credit card input fields."
+  },
+  {
+   "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppkmwrx64a2smttsdy-lg-c03989b0.webp",
+   "position": 13,
+   "caption": "Payment form showing an address autocomplete dropdown menu."
+  },
+  {
+   "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppjd202393455anq8h-lg-7ec59093.webp",
+   "position": 14,
+   "caption": "Payment form displaying populated address lines and a Link verification code section."
+  },
+  {
+   "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppvc0fen2y8xbhvnw6-lg-ac9dece8.webp",
+   "position": 15,
+   "caption": "Checkout form with email verification code inputs and a disabled Subscribe button."
+  },
+  {
+   "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp5rwagxkseyaebwkd-lg-ebb8a554.webp",
+   "position": 16,
+   "caption": "Checkout form showing verified verification code and an active Subscribe button."
+  },
+  {
+   "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppxrcf0n973pghc2fm-lg-21190052.webp",
+   "position": 17,
+   "caption": "Payment details form with an invalid card number error message."
+  },
+  {
+   "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppm07ekw2ths2964f1-lg-15bf85c7.webp",
+   "position": 18,
+   "caption": "Payment checkout form with terms agreement checkbox checked."
+  },
+  {
+   "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp8fn7zagnehhtf0mz-lg-6615a43e.webp",
+   "position": 19,
+   "caption": "Checkout form showing a loading state while verifying card details."
+  },
+  {
+   "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp2pn697gd1w783qgv-lg-baf9356a.webp",
+   "position": 20,
+   "caption": "Welcome to Pro confirmation message overlaying billing settings."
+  }
+ ]
+}

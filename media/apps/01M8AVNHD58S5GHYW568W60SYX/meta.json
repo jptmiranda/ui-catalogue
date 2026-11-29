@@ -1,0 +1,115 @@
+{
+ "id": "01M8AVNHD58S5GHYW568W60SYX",
+ "slug": "zara-web",
+ "name": "ZARA",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "account setup",
+  "signup",
+  "verification"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/zara-web",
+ "screens": [
+  {
+   "file": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppv6ts5vy1e9d2ne39-lg-bd5e852e.webp",
+   "position": 1,
+   "caption": "Store homepage showing a full-bleed sale campaign editorial photograph and navigation links."
+  },
+  {
+   "file": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp4rw4xb7hrsb1tcwa-lg-f4820323.webp",
+   "position": 2,
+   "caption": "Login and registration page with an email input field and alternative social sign-in options."
+  },
+  {
+   "file": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppbc9mrzwtfr1py19d-lg-40179e2a.webp",
+   "position": 3,
+   "caption": "Login and registration screen with an active cursor in the email address input field."
+  },
+  {
+   "file": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppyprcckcphr80myfx-lg-dbbdb6bf.webp",
+   "position": 4,
+   "caption": "Sign-in screen displaying a completed email address in the text field."
+  },
+  {
+   "file": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppjj0x9s7x2jyvky0e-lg-35b90b53.webp",
+   "position": 5,
+   "caption": "Registration form prompting for full name and surname to complete account creation."
+  },
+  {
+   "file": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppee9awprt1p31b1k0-lg-ee051c75.webp",
+   "position": 6,
+   "caption": "Registration form filled out with name and surname ready to submit."
+  },
+  {
+   "file": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppefzpn08r8jtt5c9k-lg-b4d15c70.webp",
+   "position": 7,
+   "caption": "Verification code entry screen with six dash slots and a newsletter opt-in checkbox."
+  },
+  {
+   "file": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppb7xhdj7z9q3jggpt-lg-25f21870.webp",
+   "position": 8,
+   "caption": "Verification screen showing a six-digit security code entered with resend countdown timer."
+  },
+  {
+   "file": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppnw2k7avbkw2sxwc1-lg-9bb221db.webp",
+   "position": 9,
+   "caption": "User account dashboard showing order history navigation with an empty purchases state and footer links."
+  },
+  {
+   "file": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp8k93h102n9245z2y-lg-284e2c3a.webp",
+   "position": 10,
+   "caption": "Category navigation menu overlay with multi-column department links and thumbnail previews."
+  },
+  {
+   "file": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppc2t8pmk77vw3fhd8-lg-ab5b4e05.webp",
+   "position": 11,
+   "caption": "Full-bleed editorial banner promoting seasonal sale with bold typography over a model photo."
+  },
+  {
+   "file": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp92p8s9x87fm5hvhp-lg-c8724e0a.webp",
+   "position": 12,
+   "caption": "Fashion feature page showcasing a printed asymmetric dress with large title lettering."
+  },
+  {
+   "file": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppzk83kq79sre43fx8-lg-4c00d5a3.webp",
+   "position": 13,
+   "caption": "Curated item spotlight with an editorial headline, descriptive caption, and product photo."
+  },
+  {
+   "file": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pptprr6r3qqh9gegx6-lg-a4ac721f.webp",
+   "position": 14,
+   "caption": "Minimalist transition page with centered heading, scroll prompt, and footer navigation links."
+  },
+  {
+   "file": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppxb0kyvs2rv776cwb-lg-47534abd.webp",
+   "position": 15,
+   "caption": "Collection launch campaign featuring photography collage and custom display typography."
+  },
+  {
+   "file": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp05e6verrnbdrdcg1-lg-204a3712.webp",
+   "position": 16,
+   "caption": "Benito Antonio collaboration campaign header with bold typography over full-width media."
+  },
+  {
+   "file": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppgb8fmrgs9xrv639w-lg-38c144f4.webp",
+   "position": 17,
+   "caption": "Catalog grid showing green collection clothing items with category filters and prices."
+  },
+  {
+   "file": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppqsmgtpvj300gsnn0-lg-89501730.webp",
+   "position": 18,
+   "caption": "Lookbook gallery presenting models wearing outfits from the collaboration."
+  },
+  {
+   "file": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pptj2m5kvn9n96509g-lg-60a40186.webp",
+   "position": 19,
+   "caption": "Store locator with a vertical list of countries alongside an interactive regional map."
+  },
+  {
+   "file": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppcnnf3sr1qhab7gtb-lg-95cbba5c.webp",
+   "position": 20,
+   "caption": "Pop-up showroom showcase featuring a retail interior photograph and event information."
+  }
+ ]
+}

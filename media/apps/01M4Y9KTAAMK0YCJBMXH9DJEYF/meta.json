@@ -1,0 +1,115 @@
+{
+ "id": "01M4Y9KTAAMK0YCJBMXH9DJEYF",
+ "slug": "revolut-e9xu",
+ "name": "Revolut",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "account setup",
+  "dashboard",
+  "charts"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/revolut-e9xu",
+ "screens": [
+  {
+   "file": "media/apps/01M4Y9KTAAMK0YCJBMXH9DJEYF/ppkmfzd77b7760wf52-lg-0cf2a914.webp",
+   "position": 1,
+   "caption": "Minimal white splash screen showing the brand logo centered."
+  },
+  {
+   "file": "media/apps/01M4Y9KTAAMK0YCJBMXH9DJEYF/ppadvf2yeb2bq4cgex-lg-647d285f.webp",
+   "position": 2,
+   "caption": "Welcome onboarding screen with a metallic 3D coin illustration and sign-up buttons."
+  },
+  {
+   "file": "media/apps/01M4Y9KTAAMK0YCJBMXH9DJEYF/ppwdsrxqhqyyzmgt9k-lg-ce4e4fae.webp",
+   "position": 3,
+   "caption": "Welcome walkthrough slide displaying debit card designs with sign-up and log-in buttons."
+  },
+  {
+   "file": "media/apps/01M4Y9KTAAMK0YCJBMXH9DJEYF/pp4fc6qrwscxknya30-lg-7a3c2292.webp",
+   "position": 4,
+   "caption": "Walkthrough slide highlighting stock investing with branded coins and call-to-action buttons."
+  },
+  {
+   "file": "media/apps/01M4Y9KTAAMK0YCJBMXH9DJEYF/pp7mw5pfhbw62xarz5-lg-c928d0b0.webp",
+   "position": 5,
+   "caption": "Phone number entry form with country code selector, numeric keypad, and submit button."
+  },
+  {
+   "file": "media/apps/01M4Y9KTAAMK0YCJBMXH9DJEYF/ppj5wtq6jgqde3cgqa-lg-e0885379.webp",
+   "position": 6,
+   "caption": "Modal sheet with country list, dial codes, flags, and a search input at the top."
+  },
+  {
+   "file": "media/apps/01M4Y9KTAAMK0YCJBMXH9DJEYF/ppfp4v8tbng3kbvw8q-lg-746b8ca3.webp",
+   "position": 7,
+   "caption": "Phone number entry screen with United States country code selected and numeric keypad open."
+  },
+  {
+   "file": "media/apps/01M4Y9KTAAMK0YCJBMXH9DJEYF/ppagtdsvdggrcbpgbt-lg-6482edf3.webp",
+   "position": 8,
+   "caption": "Phone number entry form filled in with a mobile number and an active Create account button."
+  },
+  {
+   "file": "media/apps/01M4Y9KTAAMK0YCJBMXH9DJEYF/pp6sm4999xvygwvhsg-lg-d9413b9b.webp",
+   "position": 9,
+   "caption": "Phone number entry form with country code selector, number pad, and loading submit button."
+  },
+  {
+   "file": "media/apps/01M4Y9KTAAMK0YCJBMXH9DJEYF/ppj1rnnj66yhm0v4px-lg-5e373b0b.webp",
+   "position": 10,
+   "caption": "Phone number confirmation prompt displayed over the dimmed signup screen."
+  },
+  {
+   "file": "media/apps/01M4Y9KTAAMK0YCJBMXH9DJEYF/pppqeqddhggz9waqqp-lg-9376ce5e.webp",
+   "position": 11,
+   "caption": "SMS verification step with six passcode input boxes, timer, and number pad."
+  },
+  {
+   "file": "media/apps/01M4Y9KTAAMK0YCJBMXH9DJEYF/pprg5n2q7vhtyfbr9g-lg-091825c3.webp",
+   "position": 12,
+   "caption": "Completed six-digit code entry with a link to request a new code."
+  },
+  {
+   "file": "media/apps/01M4Y9KTAAMK0YCJBMXH9DJEYF/pp3vmcm4nwtkv24sky-lg-32fbe219.webp",
+   "position": 13,
+   "caption": "Error sheet notifying that an incorrect verification code was entered."
+  },
+  {
+   "file": "media/apps/01M4Y9KTAAMK0YCJBMXH9DJEYF/ppyc89fwgf8c0bmmzw-lg-4a7628c0.webp",
+   "position": 14,
+   "caption": "Permission request screen explaining the benefits of enabling push notifications."
+  },
+  {
+   "file": "media/apps/01M4Y9KTAAMK0YCJBMXH9DJEYF/pptfzmne7tfy5rde5t-lg-5b25855e.webp",
+   "position": 15,
+   "caption": "Country of residence selection field with legal agreement text and continue button."
+  },
+  {
+   "file": "media/apps/01M4Y9KTAAMK0YCJBMXH9DJEYF/pppg30w5z7zv0yd0yp-lg-2c5c58e1.webp",
+   "position": 16,
+   "caption": "Personal name entry form with first name, last name, alias fields, and open keyboard."
+  },
+  {
+   "file": "media/apps/01M4Y9KTAAMK0YCJBMXH9DJEYF/pp3jj5yvq663k2xta9-lg-b6cf6bbb.webp",
+   "position": 17,
+   "caption": "Form with input fields for first name, last name, and optional alias with a continue button."
+  },
+  {
+   "file": "media/apps/01M4Y9KTAAMK0YCJBMXH9DJEYF/pp5ykgjr2p9rxq3dgf-lg-0ecd1f01.webp",
+   "position": 18,
+   "caption": "Identity verification method options with Singpass MyInfo or document upload choices."
+  },
+  {
+   "file": "media/apps/01M4Y9KTAAMK0YCJBMXH9DJEYF/ppyh6kb0s71atsxepj-lg-388d1a46.webp",
+   "position": 19,
+   "caption": "Selection screen with categorized tags for choosing app usage purposes."
+  },
+  {
+   "file": "media/apps/01M4Y9KTAAMK0YCJBMXH9DJEYF/pp2ewj69a0behhrph1-lg-f874a65a.webp",
+   "position": 20,
+   "caption": "Multiple selected category chips for intended use cases with an enabled continue button."
+  }
+ ]
+}

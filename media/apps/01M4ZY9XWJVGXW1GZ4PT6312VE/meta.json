@@ -1,0 +1,115 @@
+{
+ "id": "01M4ZY9XWJVGXW1GZ4PT6312VE",
+ "slug": "claude-drs5",
+ "name": "Claude",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "chat bot",
+  "login",
+  "home"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/claude-drs5",
+ "screens": [
+  {
+   "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppfjrb561rjmkx1hda-lg-274213f4.webp",
+   "position": 1,
+   "caption": "Splash screen with app name and publisher text on an off-white background."
+  },
+  {
+   "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppwrvffxttaw2qaasr-lg-e013a508.webp",
+   "position": 2,
+   "caption": "Sign in screen with social login buttons and an email text field below an illustration."
+  },
+  {
+   "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppt863ep9yxmj50tnt-lg-de202d65.webp",
+   "position": 3,
+   "caption": "Sign in screen focusing on the email text field with an on-screen keyboard open."
+  },
+  {
+   "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppyh2v4e5gvwbc3j1b-lg-bbbad776.webp",
+   "position": 4,
+   "caption": "Email input form with an entered email address and a submit button next to the keyboard."
+  },
+  {
+   "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pp93b58srmcc68acss-lg-25286020.webp",
+   "position": 5,
+   "caption": "Email submission screen displaying a loading indicator inside the input field."
+  },
+  {
+   "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppcd453hbb9jqrgh5q-lg-438da5ab.webp",
+   "position": 6,
+   "caption": "Verification instruction screen showing an envelope graphic and a numeric keypad."
+  },
+  {
+   "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppj3ah8e37n0yd3rb6-lg-ac93fa7c.webp",
+   "position": 7,
+   "caption": "Verification code input prompt with an empty text field and a numeric keypad."
+  },
+  {
+   "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppserwfrm0wpq0wz7s-lg-3686fac1.webp",
+   "position": 8,
+   "caption": "Verification screen with partially entered one-time password digits in the input box."
+  },
+  {
+   "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pp3qrb19eymxv6t0eq-lg-f2119b38.webp",
+   "position": 9,
+   "caption": "Email verification step displaying an entered code and a spinning indicator."
+  },
+  {
+   "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppdsc66cs2srs15bj9-lg-82af2030.webp",
+   "position": 10,
+   "caption": "Promotional modal explaining desktop app features with an option to email a link."
+  },
+  {
+   "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppkqq34ge1nq55k4gw-lg-b91de8f9.webp",
+   "position": 11,
+   "caption": "Chat home screen with a greeting and an alert banner indicating model unavailability."
+  },
+  {
+   "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppwbzkqvyt44mbgay2-lg-93f62d11.webp",
+   "position": 12,
+   "caption": "Notification permission prompt with preview cards and enable buttons."
+  },
+  {
+   "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pp7n7zhqkjes0efaak-lg-87d041a9.webp",
+   "position": 13,
+   "caption": "Chat home view displaying an upgrade banner above the message input."
+  },
+  {
+   "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppajhd6m14409cctzs-lg-21c7ee78.webp",
+   "position": 14,
+   "caption": "Chat home screen with a limit reached notice and an upgrade option."
+  },
+  {
+   "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pp26104k378r8qvqkp-lg-67cd1c17.webp",
+   "position": 15,
+   "caption": "Subscription paywall presenting billing options and perks for the Pro plan."
+  },
+  {
+   "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppmkdzppq7bpj7vx0r-lg-b5ed3fdb.webp",
+   "position": 16,
+   "caption": "Paywall tier selection highlighting Max plan options and tiered usage details."
+  },
+  {
+   "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppaqx3ewsezgp1mw1x-lg-6193e35d.webp",
+   "position": 17,
+   "caption": "Text input prompt for an AI assistant with an open on-screen keyboard."
+  },
+  {
+   "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pps1w03xw553x1ddrf-lg-ebb554b0.webp",
+   "position": 18,
+   "caption": "Conversation thread with a prompt submitted and a notification prompt banner."
+  },
+  {
+   "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppxkbs6kbpvmatjqpc-lg-5f5c9b0c.webp",
+   "position": 19,
+   "caption": "AI response streaming meal plan text with a scroll-to-bottom button."
+  },
+  {
+   "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppf3tx9cpg50c4rhy7-lg-70dc8fb5.webp",
+   "position": 20,
+   "caption": "AI chat view showing the generated meal plan and active voice and text input options."
+  }
+ ]
+}

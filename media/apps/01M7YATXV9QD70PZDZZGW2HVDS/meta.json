@@ -1,0 +1,115 @@
+{
+ "id": "01M7YATXV9QD70PZDZZGW2HVDS",
+ "slug": "epidemic-sound",
+ "name": "Epidemic Sound",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "playlists",
+  "checkout",
+  "home"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/epidemic-sound",
+ "screens": [
+  {
+   "file": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppdks7jam2mjqfptr8-lg-ff2e13f9.webp",
+   "position": 1,
+   "caption": "Homepage with headline, trial call to action, vinyl record graphic, and navigation bar."
+  },
+  {
+   "file": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppbq1y2epqnvrm7hdn-lg-c7bd009a.webp",
+   "position": 2,
+   "caption": "Subscription pricing comparison cards with billing interval toggle and free trial buttons."
+  },
+  {
+   "file": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppnfe78rpmk2mfdxps-lg-3b1457b2.webp",
+   "position": 3,
+   "caption": "Account registration form with social login options, email, password fields, and artwork banner."
+  },
+  {
+   "file": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppsfbq1p4kx9dx60y0-lg-8705d160.webp",
+   "position": 4,
+   "caption": "Filled account creation form showing validated email and password criteria."
+  },
+  {
+   "file": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pp6jjr5jspw5fdc1s7-lg-1fbb3a5f.webp",
+   "position": 5,
+   "caption": "Login form with email and password inputs, social sign-in buttons, and an artistic collage panel."
+  },
+  {
+   "file": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pp9zyzw3hgysw3mz7v-lg-1ce1db31.webp",
+   "position": 6,
+   "caption": "Subscription trial checkout page with plan duration options, card inputs, and plan summary."
+  },
+  {
+   "file": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppyj3kdz5m8t6cfn83-lg-3dda0b3e.webp",
+   "position": 7,
+   "caption": "Billing address input fields on the trial checkout screen with business subscription checkbox."
+  },
+  {
+   "file": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppb0vhredsvpp1hnne-lg-e0761f14.webp",
+   "position": 8,
+   "caption": "Completed checkout form with card details and address filled in, ready to confirm trial."
+  },
+  {
+   "file": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppn61tskkd28t6ekr7-lg-6329cc72.webp",
+   "position": 9,
+   "caption": "Subscription checkout page with plan options, billing address fields, and an order summary."
+  },
+  {
+   "file": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppwywjzkdm8mnpvc1h-lg-fe1e4b3a.webp",
+   "position": 10,
+   "caption": "Discover page with playlist tiles and an email verification prompt banner along the bottom."
+  },
+  {
+   "file": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppmb6gzvcvfpfprzw1-lg-28755ba4.webp",
+   "position": 11,
+   "caption": "Discover screen displaying a toast confirmation stating that the email address is confirmed."
+  },
+  {
+   "file": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppp5t60x5cfbvy8xdr-lg-4cf6c7dd.webp",
+   "position": 12,
+   "caption": "Discover home view with a search bar and a grid of featured playlists and themes."
+  },
+  {
+   "file": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppaq6898hz2s8vtgvh-lg-a437780a.webp",
+   "position": 13,
+   "caption": "Staff picks tracklist with song metadata, waveforms, tempo, and action buttons."
+  },
+  {
+   "file": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pp84garf7e70fh8q83-lg-33afe80d.webp",
+   "position": 14,
+   "caption": "New releases section showing a grid of album cover artwork cards."
+  },
+  {
+   "file": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pp37dv89nbbnxgwgxr-lg-0106c4dc.webp",
+   "position": 15,
+   "caption": "Website footer displaying categorized navigation links, language selection, and social icons."
+  },
+  {
+   "file": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pppscgf5jbgfdg6jan-lg-162c7a05.webp",
+   "position": 16,
+   "caption": "Music and sound library home screen with search bar category dropdown open to choose Music or Sound Effects."
+  },
+  {
+   "file": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pppatj65h7z7wkkyd9-lg-451faa75.webp",
+   "position": 17,
+   "caption": "Search bar with SFX selected against a dark background with featured playlist cards below."
+  },
+  {
+   "file": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppvfzrvp6mj19ve9dc-lg-c9560a2e.webp",
+   "position": 18,
+   "caption": "Search input with keyword entry and autocomplete suggestions dropdown menu."
+  },
+  {
+   "file": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pp2sh3a55tbqmztwkt-lg-8343cda9.webp",
+   "position": 19,
+   "caption": "Sound effects search results list displaying audio waveforms, duration, tags, and action buttons."
+  },
+  {
+   "file": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppkxev7jtnk69e2v33-lg-665514dd.webp",
+   "position": 20,
+   "caption": "Modal dialog prompting user to upload or select a sample video to get music recommendations."
+  }
+ ]
+}

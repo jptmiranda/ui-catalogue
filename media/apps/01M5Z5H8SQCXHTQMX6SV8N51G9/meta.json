@@ -1,0 +1,115 @@
+{
+ "id": "01M5Z5H8SQCXHTQMX6SV8N51G9",
+ "slug": "paypal",
+ "name": "PayPal",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "payment method",
+  "verification",
+  "account setup"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/paypal",
+ "screens": [
+  {
+   "file": "media/apps/01M5Z5H8SQCXHTQMX6SV8N51G9/pp6yv0cds15fmh6nd8-lg-5dfa3f00.webp",
+   "position": 1,
+   "caption": "App logo centered on a solid blue background."
+  },
+  {
+   "file": "media/apps/01M5Z5H8SQCXHTQMX6SV8N51G9/pp4nxq090800yqrft4-lg-78c853c6.webp",
+   "position": 2,
+   "caption": "Splash screen with brand lettering overlaid across a low-angle photo of a person holding a phone."
+  },
+  {
+   "file": "media/apps/01M5Z5H8SQCXHTQMX6SV8N51G9/ppgb2j3bsx6933130z-lg-6fa7ea0c.webp",
+   "position": 3,
+   "caption": "Intro slide with a photo background, bold tagline, page indicators, and a skip option."
+  },
+  {
+   "file": "media/apps/01M5Z5H8SQCXHTQMX6SV8N51G9/pphffxb50dxwsa8bm9-lg-0e1e8257.webp",
+   "position": 4,
+   "caption": "Intro slide showing a person skateboarding with a shopping bag, along with Log In and Sign Up buttons."
+  },
+  {
+   "file": "media/apps/01M5Z5H8SQCXHTQMX6SV8N51G9/ppak98pmqqb35stz5b-lg-c9f22438.webp",
+   "position": 5,
+   "caption": "Email entry form with a country picker link and a Next button."
+  },
+  {
+   "file": "media/apps/01M5Z5H8SQCXHTQMX6SV8N51G9/pp5rbvmkc7zvxrmmjn-lg-a825471a.webp",
+   "position": 6,
+   "caption": "Email entry form with a filled email address and a Next button."
+  },
+  {
+   "file": "media/apps/01M5Z5H8SQCXHTQMX6SV8N51G9/pppwt81c4yg9z0whka-lg-1e229903.webp",
+   "position": 7,
+   "caption": "Phone number entry form with a step progress bar and disclaimer text."
+  },
+  {
+   "file": "media/apps/01M5Z5H8SQCXHTQMX6SV8N51G9/ppcg2ejffg108gerkt-lg-45cba194.webp",
+   "position": 8,
+   "caption": "Phone number entry form with an entered phone number, step progress bar, and Next button."
+  },
+  {
+   "file": "media/apps/01M5Z5H8SQCXHTQMX6SV8N51G9/pp2w9pe23bway99yk4-lg-75340ec2.webp",
+   "position": 9,
+   "caption": "Six-digit code verification sheet with a numeric keypad to confirm a phone number."
+  },
+  {
+   "file": "media/apps/01M5Z5H8SQCXHTQMX6SV8N51G9/pp03h9w40rf5h39ztx-lg-63ae6d97.webp",
+   "position": 10,
+   "caption": "SMS verification code entry with partial digits filled and autofill suggestion from Messages."
+  },
+  {
+   "file": "media/apps/01M5Z5H8SQCXHTQMX6SV8N51G9/ppgxvggth8svarjvf2-lg-0b709762.webp",
+   "position": 11,
+   "caption": "Password creation screen with an input field, requirements checklist, and a progress bar."
+  },
+  {
+   "file": "media/apps/01M5Z5H8SQCXHTQMX6SV8N51G9/pp11dxkh2mjphr54kq-lg-302cc0a6.webp",
+   "position": 12,
+   "caption": "Password creation screen showing a completed password meeting all validation criteria."
+  },
+  {
+   "file": "media/apps/01M5Z5H8SQCXHTQMX6SV8N51G9/pp0q2p44yjb7pj6p8p-lg-b2439cfd.webp",
+   "position": 13,
+   "caption": "Personal information form with fields for legal name and address during account registration."
+  },
+  {
+   "file": "media/apps/01M5Z5H8SQCXHTQMX6SV8N51G9/ppyjxvkg03jgtmvvhc-lg-5ec5e3f3.webp",
+   "position": 14,
+   "caption": "Completed personal details and address form with an Agree and Create Account button."
+  },
+  {
+   "file": "media/apps/01M5Z5H8SQCXHTQMX6SV8N51G9/ppm9g9a0sxeh2azyps-lg-231b5e06.webp",
+   "position": 15,
+   "caption": "Personal information and address form filled with details above an Agree and Create Account button."
+  },
+  {
+   "file": "media/apps/01M5Z5H8SQCXHTQMX6SV8N51G9/pp13pmm9tg5snd0058-lg-6dda6d08.webp",
+   "position": 16,
+   "caption": "Full-screen loading screen with a progress bar indicating account creation in progress."
+  },
+  {
+   "file": "media/apps/01M5Z5H8SQCXHTQMX6SV8N51G9/ppspskmfj47xyk1k3z-lg-884c3185.webp",
+   "position": 17,
+   "caption": "Information screen explaining the benefits of adding and using a debit card in stores."
+  },
+  {
+   "file": "media/apps/01M5Z5H8SQCXHTQMX6SV8N51G9/ppbp7vvk69f7ge1xbj-lg-c58e2a9b.webp",
+   "position": 18,
+   "caption": "Comparison checklist outlining current versus unlocked account features and benefits."
+  },
+  {
+   "file": "media/apps/01M5Z5H8SQCXHTQMX6SV8N51G9/pp6w64qyz1bb8qcepy-lg-38ec0b82.webp",
+   "position": 19,
+   "caption": "Scrolled checklist comparing available benefits with an action button at the bottom."
+  },
+  {
+   "file": "media/apps/01M5Z5H8SQCXHTQMX6SV8N51G9/ppdppjb7f8qjs0yxgt-lg-2079cc46.webp",
+   "position": 20,
+   "caption": "Setup prompt with clickable options to choose what to do first."
+  }
+ ]
+}

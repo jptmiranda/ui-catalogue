@@ -1,0 +1,115 @@
+{
+ "id": "01M676YPTY3P5VVP0AXKT3GJ2Z",
+ "slug": "lovi-49ze",
+ "name": "Lovi",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "product detail",
+  "account setup",
+  "chat bot"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/lovi-49ze",
+ "screens": [
+  {
+   "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppekxd4fw3eh3n0880-lg-af046831.webp",
+   "position": 1,
+   "caption": "Splash with a frosted app logo tile centred on a soft purple and blue gradient background."
+  },
+  {
+   "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pph9jp36bkq1r93b8a-lg-1d7c4211.webp",
+   "position": 2,
+   "caption": "Welcome page with a logo, an AI cosmetologist tagline, email sign-in and no-account buttons over a gradient."
+  },
+  {
+   "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp5ycj6erxt5c551qe-lg-78f10e87.webp",
+   "position": 3,
+   "caption": "Email entry page with an empty email field, a disabled Continue button and a support email above the keyboard."
+  },
+  {
+   "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppb0zc3jtpgvn1ppth-lg-6e3785c1.webp",
+   "position": 4,
+   "caption": "Email entry page with a typed, blurred email address and an active purple Continue button."
+  },
+  {
+   "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppcz98bgt1jvk4r0rp-lg-94f0e4f8.webp",
+   "position": 5,
+   "caption": "Email entry page with a spinner beside the typed email while the address is being checked."
+  },
+  {
+   "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppb4gfwnt4gf42wc96-lg-b6714675.webp",
+   "position": 6,
+   "caption": "Email code entry with an empty verification field, a resend timer and a number pad."
+  },
+  {
+   "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppr1623anty47282ce-lg-0f84b9e0.webp",
+   "position": 7,
+   "caption": "Email code entry with a six-digit code typed in, a resend countdown and an active Continue button."
+  },
+  {
+   "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppfqfswn0ew0q2k63t-lg-2a9d4d11.webp",
+   "position": 8,
+   "caption": "Welcome page with a logo, tagline and a spinner in the lower button as sign-in finishes."
+  },
+  {
+   "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppat25w523nqad1sjs-lg-bba63195.webp",
+   "position": 9,
+   "caption": "Smiling 3D mascot face greeting the user with an intro message about boosting skincare results."
+  },
+  {
+   "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppry70609fbbaye28d-lg-fd6c6d87.webp",
+   "position": 10,
+   "caption": "Age question from a smiling mascot with five rounded age range options to pick from."
+  },
+  {
+   "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppadmmdt027p2zw2d2-lg-ffd8c79a.webp",
+   "position": 11,
+   "caption": "Age question with the 25 to 34 option highlighted by a pink outline."
+  },
+  {
+   "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppm42vw5g1exs33jbe-lg-1854cb18.webp",
+   "position": 12,
+   "caption": "Skin sensitivity question with sensitive and non-sensitive option cards with icons."
+  },
+  {
+   "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppnd1j7bktkhr84adw-lg-a3a32cb8.webp",
+   "position": 13,
+   "caption": "Encouraging message from a 3D smiling mascot with a Let's start button."
+  },
+  {
+   "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppk0trr8f17dmak0ep-lg-881459ba.webp",
+   "position": 14,
+   "caption": "Multi-select list of skin concerns with icons and empty check circles; Next button disabled."
+  },
+  {
+   "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppzx7m11eqzh517a1t-lg-4f250caf.webp",
+   "position": 15,
+   "caption": "Skin concerns list with Pimples or acne checked in pink and the Next button now active."
+  },
+  {
+   "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppte7hyn3qbtnf5yat-lg-80818268.webp",
+   "position": 16,
+   "caption": "Scrolled skin concerns list with icons for puffy eyes, dryness and more, Dark circles checked."
+  },
+  {
+   "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pphb6rhppehpxerv57-lg-504eb2f7.webp",
+   "position": 17,
+   "caption": "Skincare budget question with four price tier options, each with a colored icon and short note."
+  },
+  {
+   "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppt501d1t6x2nbzjqn-lg-553c4230.webp",
+   "position": 18,
+   "caption": "Skin questionnaire asking about chronic conditions, with selectable tiles for rosacea, eczema and psoriasis."
+  },
+  {
+   "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp1x7x64rx6pr6ety1-lg-4bc250b3.webp",
+   "position": 19,
+   "caption": "Chronic skin conditions question with \"No, I don't\" selected and an active Continue button."
+  },
+  {
+   "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppcwd7yga74mqawm4e-lg-c33ea87a.webp",
+   "position": 20,
+   "caption": "Question asking whether to add a Korean skincare routine to the plan, with a photo and Yes or Not Now."
+  }
+ ]
+}

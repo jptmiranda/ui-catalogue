@@ -1,0 +1,115 @@
+{
+ "id": "01M88YFXQX9SATH0NYGWJQ04JX",
+ "slug": "ladder",
+ "name": "Ladder",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "progress",
+  "dashboard",
+  "account setup"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/ladder",
+ "screens": [
+  {
+   "file": "media/apps/01M88YFXQX9SATH0NYGWJQ04JX/ppr0t6na1jqn72fjga-lg-62f137fd.webp",
+   "position": 1,
+   "caption": "Dark splash screen displaying the brand logo in the center."
+  },
+  {
+   "file": "media/apps/01M88YFXQX9SATH0NYGWJQ04JX/ppsrmvyf8xyq4qwhd8-lg-369a0029.webp",
+   "position": 2,
+   "caption": "Sign-in prompt offering a free plan with a Sign in with Apple button over an athlete background photo."
+  },
+  {
+   "file": "media/apps/01M88YFXQX9SATH0NYGWJQ04JX/ppj3fyh6x1vf8y5kds-lg-a0cd9864.webp",
+   "position": 3,
+   "caption": "Story-style intro screen featuring coach video and a message about purposeful training."
+  },
+  {
+   "file": "media/apps/01M88YFXQX9SATH0NYGWJQ04JX/ppe4jxpd1e15m3epen-lg-7986e28d.webp",
+   "position": 4,
+   "caption": "Story step introducing team matching with workout cards and sound toggle."
+  },
+  {
+   "file": "media/apps/01M88YFXQX9SATH0NYGWJQ04JX/ppqrf6f2kzyjns5cb4-lg-913ca23c.webp",
+   "position": 5,
+   "caption": "Team matching overview screen with coach photos and a Get Started action button."
+  },
+  {
+   "file": "media/apps/01M88YFXQX9SATH0NYGWJQ04JX/pp7tay0byk6ynedrf6-lg-224af259.webp",
+   "position": 6,
+   "caption": "Exercise style filter screen displaying a selection list and an apply button."
+  },
+  {
+   "file": "media/apps/01M88YFXQX9SATH0NYGWJQ04JX/pp01cfvw4yn8wcr52a-lg-413920b3.webp",
+   "position": 7,
+   "caption": "Exercise style filter screen with selected workout types and updated match count."
+  },
+  {
+   "file": "media/apps/01M88YFXQX9SATH0NYGWJQ04JX/pp8y3za2yz8y3w9h7f-lg-d0c175da.webp",
+   "position": 8,
+   "caption": "Workout duration and coach gender preference filter options with selected values."
+  },
+  {
+   "file": "media/apps/01M88YFXQX9SATH0NYGWJQ04JX/ppjs05d6q8pyzre4fe-lg-fe536850.webp",
+   "position": 9,
+   "caption": "Coach and team selection screen displaying coach cards with workout style descriptions."
+  },
+  {
+   "file": "media/apps/01M88YFXQX9SATH0NYGWJQ04JX/ppp6sqv47ze959wv3v-lg-115f01f0.webp",
+   "position": 10,
+   "caption": "Coach selection list showing a coach card with an option to explore welcome workouts."
+  },
+  {
+   "file": "media/apps/01M88YFXQX9SATH0NYGWJQ04JX/pp3k6ds1h6jb2j6dse-lg-ec2c6f68.webp",
+   "position": 11,
+   "caption": "Coach selection screen with a loading spinner active on the team selection button."
+  },
+  {
+   "file": "media/apps/01M88YFXQX9SATH0NYGWJQ04JX/pptb2mv8vp1fps6pwf-lg-f3461a87.webp",
+   "position": 12,
+   "caption": "Information screen explaining the schedule and timeline milestones of the 7-day free trial."
+  },
+  {
+   "file": "media/apps/01M88YFXQX9SATH0NYGWJQ04JX/ppakdb5kc4qz79ewtt-lg-88c96683.webp",
+   "position": 13,
+   "caption": "Trial confirmation screen prompting user to enable reminder notifications."
+  },
+  {
+   "file": "media/apps/01M88YFXQX9SATH0NYGWJQ04JX/ppdsbckn46xf5y1p99-lg-cf3bb5df.webp",
+   "position": 14,
+   "caption": "Main workout screen featuring a welcome workout card, team cheer avatars, and challenge progress."
+  },
+  {
+   "file": "media/apps/01M88YFXQX9SATH0NYGWJQ04JX/ppgnmct090fk1wyq02-lg-147cc361.webp",
+   "position": 15,
+   "caption": "Workout home feed highlighting a welcome workout card, team cheer avatars, and a challenge progress bar."
+  },
+  {
+   "file": "media/apps/01M88YFXQX9SATH0NYGWJQ04JX/ppme6ccvgasch5v3wy-lg-43a251a8.webp",
+   "position": 16,
+   "caption": "Workout home screen showing an unread coach message banner over the bottom navigation bar."
+  },
+  {
+   "file": "media/apps/01M88YFXQX9SATH0NYGWJQ04JX/pp46fpngnt5zmn6p34-lg-bc2bb9da.webp",
+   "position": 17,
+   "caption": "Achievement screen celebrating an unlocked badge for sending ten cheers, with sharing options."
+  },
+  {
+   "file": "media/apps/01M88YFXQX9SATH0NYGWJQ04JX/pp06an2580ex054j4x-lg-c7a18487.webp",
+   "position": 18,
+   "caption": "Modal celebrating earning a streak freeze protection shield with milestone progress."
+  },
+  {
+   "file": "media/apps/01M88YFXQX9SATH0NYGWJQ04JX/ppr0w071znrnfgzkgp-lg-22e5fa86.webp",
+   "position": 19,
+   "caption": "Bottom sheet displaying weekly workout streak calendar and streak freeze status."
+  },
+  {
+   "file": "media/apps/01M88YFXQX9SATH0NYGWJQ04JX/pp50k5363r7x798fef-lg-d63010da.webp",
+   "position": 20,
+   "caption": "Celebration screen with falling confetti announcing the user has unlocked their workout plan."
+  }
+ ]
+}

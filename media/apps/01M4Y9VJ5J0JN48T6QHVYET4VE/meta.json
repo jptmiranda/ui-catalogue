@@ -1,0 +1,115 @@
+{
+ "id": "01M4Y9VJ5J0JN48T6QHVYET4VE",
+ "slug": "uber",
+ "name": "Uber",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "map",
+  "verification",
+  "order detail"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/uber",
+ "screens": [
+  {
+   "file": "media/apps/01M4Y9VJ5J0JN48T6QHVYET4VE/pp4zxn99bv9y9xhhep-lg-120fe06d.webp",
+   "position": 1,
+   "caption": "Minimalist black launch screen with a white centered brand logo."
+  },
+  {
+   "file": "media/apps/01M4Y9VJ5J0JN48T6QHVYET4VE/pp1jt2cr87wzw3m98x-lg-f01b677b.webp",
+   "position": 2,
+   "caption": "Splash screen transition displaying animated vertical white lines over a logo."
+  },
+  {
+   "file": "media/apps/01M4Y9VJ5J0JN48T6QHVYET4VE/pp57xezr170z8y7wr8-lg-0341b497.webp",
+   "position": 3,
+   "caption": "Blue welcome screen with an illustration of masked passengers and a Get started button."
+  },
+  {
+   "file": "media/apps/01M4Y9VJ5J0JN48T6QHVYET4VE/ppwzw99rw1zf7ca6ap-lg-b7890c52.webp",
+   "position": 4,
+   "caption": "Sign-in screen prompting for a phone number with social login options below."
+  },
+  {
+   "file": "media/apps/01M4Y9VJ5J0JN48T6QHVYET4VE/ppawbyxa3gv0r50xgg-lg-27a1f956.webp",
+   "position": 5,
+   "caption": "Sign-in screen showing a prefilled phone number input and social login options."
+  },
+  {
+   "file": "media/apps/01M4Y9VJ5J0JN48T6QHVYET4VE/ppgeptpdjd9a7n8vc4-lg-9fe3322b.webp",
+   "position": 6,
+   "caption": "Form screen confirming user name and phone number with an open numeric keypad."
+  },
+  {
+   "file": "media/apps/01M4Y9VJ5J0JN48T6QHVYET4VE/ppdcvg3jnstqqadw3h-lg-e4d89e05.webp",
+   "position": 7,
+   "caption": "Bottom sheet asking if an existing account belongs to the user."
+  },
+  {
+   "file": "media/apps/01M4Y9VJ5J0JN48T6QHVYET4VE/pp52yb3d8dgyde9222-lg-851b4acd.webp",
+   "position": 8,
+   "caption": "Verification code entry screen with four digit input boxes and resend options."
+  },
+  {
+   "file": "media/apps/01M4Y9VJ5J0JN48T6QHVYET4VE/ppjhh1s771jj0n16ge-lg-78034052.webp",
+   "position": 9,
+   "caption": "Terms of Use and Privacy Notice agreement screen with an 'I Agree' checkbox."
+  },
+  {
+   "file": "media/apps/01M4Y9VJ5J0JN48T6QHVYET4VE/pp8p7k35bz77763xws-lg-def3431c.webp",
+   "position": 10,
+   "caption": "Splash transition screen displaying a welcome message and next arrow button."
+  },
+  {
+   "file": "media/apps/01M4Y9VJ5J0JN48T6QHVYET4VE/ppv7502c1vvbbhzzd3-lg-213c34cf.webp",
+   "position": 11,
+   "caption": "Home screen showing skeleton placeholder blocks while loading content."
+  },
+  {
+   "file": "media/apps/01M4Y9VJ5J0JN48T6QHVYET4VE/ppx13eh8915g81xd28-lg-1e01a9a5.webp",
+   "position": 12,
+   "caption": "Rides home screen with destination search bar, recent locations, and service suggestions."
+  },
+  {
+   "file": "media/apps/01M4Y9VJ5J0JN48T6QHVYET4VE/ppgwa69pvn3twdfg4b-lg-bb2857b6.webp",
+   "position": 13,
+   "caption": "Eats delivery home page featuring cuisine categories, filter chips, and featured stores."
+  },
+  {
+   "file": "media/apps/01M4Y9VJ5J0JN48T6QHVYET4VE/ppebznx0z9qv7csk13-lg-6cd11349.webp",
+   "position": 14,
+   "caption": "Eats search results showing restaurant cards with promotional offers and delivery fee filters."
+  },
+  {
+   "file": "media/apps/01M4Y9VJ5J0JN48T6QHVYET4VE/ppmwbm73dx78smznsq-lg-5559b509.webp",
+   "position": 15,
+   "caption": "Filtered restaurant listing with cuisine filters, promotional badges, and restaurant details."
+  },
+  {
+   "file": "media/apps/01M4Y9VJ5J0JN48T6QHVYET4VE/ppjxra8m6f6kayfps6-lg-7f407702.webp",
+   "position": 16,
+   "caption": "Dining options bottom sheet displaying choices for Delivery or Pickup."
+  },
+  {
+   "file": "media/apps/01M4Y9VJ5J0JN48T6QHVYET4VE/ppn43hvbg4tc7t0r9b-lg-5cc87dae.webp",
+   "position": 17,
+   "caption": "Grocery delivery homepage with categories, nearby stores, and featured product carousels."
+  },
+  {
+   "file": "media/apps/01M4Y9VJ5J0JN48T6QHVYET4VE/ppe9tq1kap4c6e6y7w-lg-771424af.webp",
+   "position": 18,
+   "caption": "Store item catalog displaying a grid of Kirkland products with add buttons and pricing."
+  },
+  {
+   "file": "media/apps/01M4Y9VJ5J0JN48T6QHVYET4VE/ppcgksy0cstg2jc4fy-lg-cdcfe873.webp",
+   "position": 19,
+   "caption": "Store item catalog with an active quantity stepper on a selected grocery item."
+  },
+  {
+   "file": "media/apps/01M4Y9VJ5J0JN48T6QHVYET4VE/ppj1vcdbm44bwct8ky-lg-d5d5bfdf.webp",
+   "position": 20,
+   "caption": "Shopping cart summary showing a selected item, subtotal, and checkout button."
+  }
+ ]
+}

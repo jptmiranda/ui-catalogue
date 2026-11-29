@@ -1,0 +1,115 @@
+{
+ "id": "01M4YA181EAX945G8CASD4DN7C",
+ "slug": "doordash",
+ "name": "DoorDash",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "checkout",
+  "home",
+  "order detail"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/doordash",
+ "screens": [
+  {
+   "file": "media/apps/01M4YA181EAX945G8CASD4DN7C/ppg1fzs6y0t12kzqrt-lg-2cea0694.webp",
+   "position": 1,
+   "caption": "Splash screen with the red brand logo centered on a white background."
+  },
+  {
+   "file": "media/apps/01M4YA181EAX945G8CASD4DN7C/ppkyjzjegpxxzhxd3y-lg-949a7f9b.webp",
+   "position": 2,
+   "caption": "Loading screen showing the brand logo with a circular dashed progress indicator below."
+  },
+  {
+   "file": "media/apps/01M4YA181EAX945G8CASD4DN7C/ppf3atx1gdcyzw28pr-lg-f134f405.webp",
+   "position": 3,
+   "caption": "Activity tracking permission explanation screen with food illustration and benefits list."
+  },
+  {
+   "file": "media/apps/01M4YA181EAX945G8CASD4DN7C/ppq265m8qreza6a7n2-lg-b254b46e.webp",
+   "position": 4,
+   "caption": "Delivery home feed showing categories, DashPass promo banner, and restaurant options."
+  },
+  {
+   "file": "media/apps/01M4YA181EAX945G8CASD4DN7C/ppprphzfxzf1kke2w8-lg-f4648665.webp",
+   "position": 5,
+   "caption": "Sign-up form with input fields for name, email, phone number, and social login options."
+  },
+  {
+   "file": "media/apps/01M4YA181EAX945G8CASD4DN7C/ppbgsq8k0t2c4nzg4a-lg-00ba7e5d.webp",
+   "position": 6,
+   "caption": "Completed sign-up form with user details and a primary button to proceed."
+  },
+  {
+   "file": "media/apps/01M4YA181EAX945G8CASD4DN7C/ppfdgpptsjhkkg7sqk-lg-ec2f9ef0.webp",
+   "position": 7,
+   "caption": "Phone verification screen with empty digit entry boxes and resend options."
+  },
+  {
+   "file": "media/apps/01M4YA181EAX945G8CASD4DN7C/ppwzrm49026e3n89cf-lg-21d42dc9.webp",
+   "position": 8,
+   "caption": "Phone verification screen showing entered code digits and a numeric keypad."
+  },
+  {
+   "file": "media/apps/01M4YA181EAX945G8CASD4DN7C/ppjhpb291rekptx3d6-lg-f7cd87ca.webp",
+   "position": 9,
+   "caption": "Six-digit phone verification code input screen with social sign-up alternatives."
+  },
+  {
+   "file": "media/apps/01M4YA181EAX945G8CASD4DN7C/ppetrs42axtcpp4pv7-lg-75d54a4c.webp",
+   "position": 10,
+   "caption": "Home screen showing skeleton placeholder loading states for feed content."
+  },
+  {
+   "file": "media/apps/01M4YA181EAX945G8CASD4DN7C/pp65ht7bvx2cz93gc9-lg-8a670daa.webp",
+   "position": 11,
+   "caption": "Bottom sheet explaining how delivery and service fees work."
+  },
+  {
+   "file": "media/apps/01M4YA181EAX945G8CASD4DN7C/ppqda5999fr7ace2qx-lg-018ace53.webp",
+   "position": 12,
+   "caption": "Food delivery home feed with category icons, promotional banners, and nearby options."
+  },
+  {
+   "file": "media/apps/01M4YA181EAX945G8CASD4DN7C/pptfbb6kvg597rf9qj-lg-9cbc72c7.webp",
+   "position": 13,
+   "caption": "Delivery home feed showing category icons, filter chips, a promo banner, and nearby restaurant carousels."
+  },
+  {
+   "file": "media/apps/01M4YA181EAX945G8CASD4DN7C/pp6mc393fnzzhzzhgx-lg-4d72aa05.webp",
+   "position": 14,
+   "caption": "Delivery feed scrolled to horizontal carousels of fast and national favorite restaurants."
+  },
+  {
+   "file": "media/apps/01M4YA181EAX945G8CASD4DN7C/pptj4r6400h94e25wa-lg-414658a8.webp",
+   "position": 15,
+   "caption": "Delivery home feed showing deal listings and quick essentials carousels."
+  },
+  {
+   "file": "media/apps/01M4YA181EAX945G8CASD4DN7C/ppazh6cjfb8rxd3wew-lg-e13cec38.webp",
+   "position": 16,
+   "caption": "Vertical list of all available delivery stores with promotional food images and details."
+  },
+  {
+   "file": "media/apps/01M4YA181EAX945G8CASD4DN7C/ppfwapkkcgg99848wx-lg-6b5a4537.webp",
+   "position": 17,
+   "caption": "Delivery homepage with category icons, promotional offer banner, and a floating view cart bar."
+  },
+  {
+   "file": "media/apps/01M4YA181EAX945G8CASD4DN7C/ppk5rhrnpska2r8v7z-lg-1c31b55d.webp",
+   "position": 18,
+   "caption": "Store closed notice bottom sheet with recommended alternatives and an option to schedule an order."
+  },
+  {
+   "file": "media/apps/01M4YA181EAX945G8CASD4DN7C/ppzh011gpfgprwybkr-lg-0b797146.webp",
+   "position": 19,
+   "caption": "Store detail page with photo carousel, ratings, fulfillment selector, and delivery info."
+  },
+  {
+   "file": "media/apps/01M4YA181EAX945G8CASD4DN7C/pp2s98hbnpr62jdnpr-lg-6485c9d3.webp",
+   "position": 20,
+   "caption": "Store storefront showing customer-uploaded food photos in the header carousel."
+  }
+ ]
+}

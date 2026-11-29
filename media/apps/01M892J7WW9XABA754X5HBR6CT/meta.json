@@ -1,0 +1,115 @@
+{
+ "id": "01M892J7WW9XABA754X5HBR6CT",
+ "slug": "partiful-6z4n",
+ "name": "Partiful",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "event detail",
+  "calendar",
+  "account setup"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/partiful-6z4n",
+ "screens": [
+  {
+   "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppfjrdvksfphzfg5sy-lg-3784c688.webp",
+   "position": 1,
+   "caption": "App logo and wordmark centered on a black background."
+  },
+  {
+   "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppnvx2xeyfe4eet2b2-lg-c3dfe6b8.webp",
+   "position": 2,
+   "caption": "Welcome screen with festive confetti background and a button to get started."
+  },
+  {
+   "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppqzkkzth45yk4e3hg-lg-d36ac641.webp",
+   "position": 3,
+   "caption": "Phone number entry form with country selector and terms agreement checkbox."
+  },
+  {
+   "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppw6w3g16j87qwdrze-lg-3ca7cdf0.webp",
+   "position": 4,
+   "caption": "Phone number entered in input field with unchecked terms agreement box."
+  },
+  {
+   "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppe879kecvww1qjv41-lg-7f4450a1.webp",
+   "position": 5,
+   "caption": "Phone number entered with checked terms agreement box and active send code button."
+  },
+  {
+   "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppmcvze53wygvym67p-lg-7a67a237.webp",
+   "position": 6,
+   "caption": "Phone registration screen displaying a loading indicator on the submit button."
+  },
+  {
+   "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppgqv7yb093xmahpwq-lg-fe470395.webp",
+   "position": 7,
+   "caption": "SMS verification code input field with resend countdown timer."
+  },
+  {
+   "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp12h6fqdxa43ker5q-lg-631fcd58.webp",
+   "position": 8,
+   "caption": "Six-digit verification code entered in text field with loading state on Next button."
+  },
+  {
+   "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppb55cqhwws4x6c5fv-lg-202a736e.webp",
+   "position": 9,
+   "caption": "Name entry screen with first and last name input fields and a disabled Next button."
+  },
+  {
+   "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppwgk4de0eb21dncef-lg-f2b3a23c.webp",
+   "position": 10,
+   "caption": "Name entry form with filled text fields and an active Next button."
+  },
+  {
+   "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppxxn4tcdqb069d9ek-lg-3c79380c.webp",
+   "position": 11,
+   "caption": "Profile picture prompt showing an empty avatar placeholder and helpful tips."
+  },
+  {
+   "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp2qhk2620pznw7vfr-lg-a267d468.webp",
+   "position": 12,
+   "caption": "Profile photo setup screen displaying an uploaded user photo with an active Next button."
+  },
+  {
+   "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppvwqewdp68x3vmqb9-lg-9c200a16.webp",
+   "position": 13,
+   "caption": "Contact sync permission request with an illustration of a phone and floating user avatars."
+  },
+  {
+   "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppz8ep4dvsj7z8k6dz-lg-038d5d7b.webp",
+   "position": 14,
+   "caption": "Birthday selection screen with an open date wheel picker."
+  },
+  {
+   "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppjqhe3mvhz17gg88s-lg-b3237c0b.webp",
+   "position": 15,
+   "caption": "Date wheel picker configured with a selected birth date and a Done action button."
+  },
+  {
+   "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppzqdbmt40qvynqv2k-lg-6b1199ee.webp",
+   "position": 16,
+   "caption": "Welcome screen showcasing event invitation card graphics and a Get started button."
+  },
+  {
+   "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppveb0h134evs4zz6r-lg-46b1d4e0.webp",
+   "position": 17,
+   "caption": "Feature intro prompting users to send digital greeting cards, featuring graphic cards and action buttons."
+  },
+  {
+   "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppsc42w1hdn8s3gvsa-lg-778b6dd2.webp",
+   "position": 18,
+   "caption": "Home feed featuring trending local events, quick access to calendar and explore, and a create event button."
+  },
+  {
+   "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppd46qd4gfdzf0adgs-lg-9e02a444.webp",
+   "position": 19,
+   "caption": "Creation bottom sheet with options to create a new event or send a card."
+  },
+  {
+   "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppz380e4n6ng3gx30f-lg-019a285e.webp",
+   "position": 20,
+   "caption": "Event creation page with typography style chips and a default cover image."
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "id": "01M5Z6BS8QEJDVGV10PAZ7406R",
+ "slug": "discord-f8wy",
+ "name": "Discord",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "chat detail",
+  "call",
+  "account setup"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/discord-f8wy",
+ "screens": [
+  {
+   "file": "media/apps/01M5Z6BS8QEJDVGV10PAZ7406R/pp7v3zthky3d9ye4e7-lg-f1d10cbc.webp",
+   "position": 1,
+   "caption": "Splash screen with the app logo centered on a white background."
+  },
+  {
+   "file": "media/apps/01M5Z6BS8QEJDVGV10PAZ7406R/ppq7hj08zjm1s8p1wd-lg-648cd475.webp",
+   "position": 2,
+   "caption": "Welcome screen with registration and log in options over an illustrated space background."
+  },
+  {
+   "file": "media/apps/01M5Z6BS8QEJDVGV10PAZ7406R/pphwqc61jqw3xvj5q4-lg-e0426a14.webp",
+   "position": 3,
+   "caption": "Welcome screen featuring logo and buttons to register or log in."
+  },
+  {
+   "file": "media/apps/01M5Z6BS8QEJDVGV10PAZ7406R/ppjf3yr14gwphn4vxy-lg-70afd9b7.webp",
+   "position": 4,
+   "caption": "Input form to register using a phone number, featuring a segmented tab for email."
+  },
+  {
+   "file": "media/apps/01M5Z6BS8QEJDVGV10PAZ7406R/pp2h1mqbcsvwaf53q1-lg-e659ee44.webp",
+   "position": 5,
+   "caption": "Registration screen displaying an empty email text field selected via segmented control."
+  },
+  {
+   "file": "media/apps/01M5Z6BS8QEJDVGV10PAZ7406R/pp1yswh4xzsjc78hsb-lg-70011474.webp",
+   "position": 6,
+   "caption": "Registration step with an email entered into the text field and an active next button."
+  },
+  {
+   "file": "media/apps/01M5Z6BS8QEJDVGV10PAZ7406R/ppaxpzqncky2pxf6wx-lg-0c17e7b5.webp",
+   "position": 7,
+   "caption": "Profile display name entry screen with an empty text field and a skip option."
+  },
+  {
+   "file": "media/apps/01M5Z6BS8QEJDVGV10PAZ7406R/ppn76k7apg4cehr5ca-lg-db39bb3c.webp",
+   "position": 8,
+   "caption": "Profile setup step with display name filled in and an active next button."
+  },
+  {
+   "file": "media/apps/01M5Z6BS8QEJDVGV10PAZ7406R/ppfk9f40atz6tvawn9-lg-f5e1372d.webp",
+   "position": 9,
+   "caption": "Account setup screen with verified username availability, password field, and soft keyboard."
+  },
+  {
+   "file": "media/apps/01M5Z6BS8QEJDVGV10PAZ7406R/ppsrgjkj4petdejjrg-lg-7a239bd0.webp",
+   "position": 10,
+   "caption": "Account creation form with username and password input fields and password strength indicator."
+  },
+  {
+   "file": "media/apps/01M5Z6BS8QEJDVGV10PAZ7406R/pp2wtn40m3cvd7m9b0-lg-bc38bf6a.webp",
+   "position": 11,
+   "caption": "Date of birth entry screen with a marketing email opt-in checkbox and terms agreement."
+  },
+  {
+   "file": "media/apps/01M5Z6BS8QEJDVGV10PAZ7406R/pph6ne0m866n8tc453-lg-2d5e1651.webp",
+   "position": 12,
+   "caption": "Date of birth selection with an iOS-style wheel picker overlay showing future date."
+  },
+  {
+   "file": "media/apps/01M5Z6BS8QEJDVGV10PAZ7406R/ppe34skh4jfbmegb08-lg-a807de76.webp",
+   "position": 13,
+   "caption": "Wheel date picker selecting birth date February 18, 1995 over the age prompt screen."
+  },
+  {
+   "file": "media/apps/01M5Z6BS8QEJDVGV10PAZ7406R/ppdcbv8myr4ghftcfh-lg-768a93ae.webp",
+   "position": 14,
+   "caption": "Date of birth form with confirmed birth date, checked email opt-in, and active create button."
+  },
+  {
+   "file": "media/apps/01M5Z6BS8QEJDVGV10PAZ7406R/ppr59mwemfpzy5526p-lg-356452e6.webp",
+   "position": 15,
+   "caption": "Date of birth form with marketing email checkbox unchecked and active Create Account button."
+  },
+  {
+   "file": "media/apps/01M5Z6BS8QEJDVGV10PAZ7406R/ppywzz97pnk9yses7r-lg-0cad48cb.webp",
+   "position": 16,
+   "caption": "Bot verification bottom sheet asking to confirm the user is human with a disguise illustration."
+  },
+  {
+   "file": "media/apps/01M5Z6BS8QEJDVGV10PAZ7406R/ppwvvyj5z4fh72n6q2-lg-dd482808.webp",
+   "position": 17,
+   "caption": "Completion bottom sheet announcing setup is complete with a mascot illustration and Continue button."
+  },
+  {
+   "file": "media/apps/01M5Z6BS8QEJDVGV10PAZ7406R/ppc6mxc5ccrk1fwzvs-lg-94d4acff.webp",
+   "position": 18,
+   "caption": "Permission modal requesting notification access with Skip and Allow options."
+  },
+  {
+   "file": "media/apps/01M5Z6BS8QEJDVGV10PAZ7406R/ppzq14gkq46297cdcw-lg-9a3f85b7.webp",
+   "position": 19,
+   "caption": "Permission modal requesting contact sync with cartoon graphics."
+  },
+  {
+   "file": "media/apps/01M5Z6BS8QEJDVGV10PAZ7406R/ppn29kcgwawznemqk1-lg-b7d7e76b.webp",
+   "position": 20,
+   "caption": "Phone number entry form with country code prefilled."
+  }
+ ]
+}

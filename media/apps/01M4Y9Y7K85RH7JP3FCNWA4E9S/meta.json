@@ -1,0 +1,115 @@
+{
+ "id": "01M4Y9Y7K85RH7JP3FCNWA4E9S",
+ "slug": "public-k29r",
+ "name": "Public",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "product detail",
+  "charts",
+  "dashboard"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/public-k29r",
+ "screens": [
+  {
+   "file": "media/apps/01M4Y9Y7K85RH7JP3FCNWA4E9S/pp6py5zms88vat84z5-lg-d7f67894.webp",
+   "position": 1,
+   "caption": "Citizenship selection form with a dropdown field."
+  },
+  {
+   "file": "media/apps/01M4Y9Y7K85RH7JP3FCNWA4E9S/ppdvhap7neryvnxvc6-lg-faef8e10.webp",
+   "position": 2,
+   "caption": "Welcome screen introducing key platform features with buttons to create an account or log in."
+  },
+  {
+   "file": "media/apps/01M4Y9Y7K85RH7JP3FCNWA4E9S/ppac6736gcba0nkmsw-lg-a06116bc.webp",
+   "position": 3,
+   "caption": "Bottom sheet settings modal to toggle y-axis displays and reorder portfolio charts."
+  },
+  {
+   "file": "media/apps/01M4Y9Y7K85RH7JP3FCNWA4E9S/ppm8zt8cyha9y33qcz-lg-c367b029.webp",
+   "position": 4,
+   "caption": "Phone number entry form with a numeric keypad and terms agreement disclaimer."
+  },
+  {
+   "file": "media/apps/01M4Y9Y7K85RH7JP3FCNWA4E9S/ppy2wd8fb151ty1n8d-lg-423f7f47.webp",
+   "position": 5,
+   "caption": "Phone number input filled in, with an enabled Continue button."
+  },
+  {
+   "file": "media/apps/01M4Y9Y7K85RH7JP3FCNWA4E9S/pp3ncnxme8dm2beem9-lg-12460144.webp",
+   "position": 6,
+   "caption": "Option contract details with market bid and ask info, and quick order execution controls."
+  },
+  {
+   "file": "media/apps/01M4Y9Y7K85RH7JP3FCNWA4E9S/pp823ndrhwe0r3x8ky-lg-07a519dc.webp",
+   "position": 7,
+   "caption": "Investment amount keypad entered with twenty one hundred dollars."
+  },
+  {
+   "file": "media/apps/01M4Y9Y7K85RH7JP3FCNWA4E9S/ppcjrk9wdv7604kpfs-lg-f5fbf294.webp",
+   "position": 8,
+   "caption": "Email address input field with an onscreen keyboard and a disabled continue button."
+  },
+  {
+   "file": "media/apps/01M4Y9Y7K85RH7JP3FCNWA4E9S/ppw4x2714r5scny3tp-lg-cd6b677a.webp",
+   "position": 9,
+   "caption": "Stock research screen displaying analyst bulls and bears commentary with a trade action bar at the bottom."
+  },
+  {
+   "file": "media/apps/01M4Y9Y7K85RH7JP3FCNWA4E9S/pp7b1mjep5v76r5fre-lg-967d7d1b.webp",
+   "position": 10,
+   "caption": "Email address field populated with text and an active Continue button."
+  },
+  {
+   "file": "media/apps/01M4Y9Y7K85RH7JP3FCNWA4E9S/ppg1gm0hc4q4j3mp0f-lg-2bf8bcd3.webp",
+   "position": 11,
+   "caption": "Password creation screen with character requirement note and visibility toggle."
+  },
+  {
+   "file": "media/apps/01M4Y9Y7K85RH7JP3FCNWA4E9S/pphn7fpk0ekcwrzpha-lg-b9490bf6.webp",
+   "position": 12,
+   "caption": "Stock details showing analyst ratings, buy recommendations, and bulls versus bears arguments in dark mode."
+  },
+  {
+   "file": "media/apps/01M4Y9Y7K85RH7JP3FCNWA4E9S/ppbjrah1wnwagxd9wg-lg-274f102a.webp",
+   "position": 13,
+   "caption": "Password creation screen with masked characters and active Continue button."
+  },
+  {
+   "file": "media/apps/01M4Y9Y7K85RH7JP3FCNWA4E9S/pp8gg2x9xphnqzsb7q-lg-3386080b.webp",
+   "position": 14,
+   "caption": "Legal name form with first and last name text fields and an active keyboard."
+  },
+  {
+   "file": "media/apps/01M4Y9Y7K85RH7JP3FCNWA4E9S/pp143de0d562ge1p9a-lg-50a1337b.webp",
+   "position": 15,
+   "caption": "Legal first and last name input fields with an on-screen keyboard."
+  },
+  {
+   "file": "media/apps/01M4Y9Y7K85RH7JP3FCNWA4E9S/ppph1jn6ep6zzfrs7n-lg-7a7aecfb.webp",
+   "position": 16,
+   "caption": "Residential address field with autofill suggestions and keyboard open."
+  },
+  {
+   "file": "media/apps/01M4Y9Y7K85RH7JP3FCNWA4E9S/ppe9z1wshkdwc4zmn0-lg-7fc118b0.webp",
+   "position": 17,
+   "caption": "Residential address input step with filled address details."
+  },
+  {
+   "file": "media/apps/01M4Y9Y7K85RH7JP3FCNWA4E9S/ppqb5t06ysc1bcqpjm-lg-3fba3da4.webp",
+   "position": 18,
+   "caption": "Financial overview questionnaire with unselected dropdown options."
+  },
+  {
+   "file": "media/apps/01M4Y9Y7K85RH7JP3FCNWA4E9S/pp4qtt93g0hmf824x2-lg-77181b93.webp",
+   "position": 19,
+   "caption": "Financial overview screen showing completed income and net worth details."
+  },
+  {
+   "file": "media/apps/01M4Y9Y7K85RH7JP3FCNWA4E9S/ppnzg667b1rg8ssn4j-lg-d0d61e61.webp",
+   "position": 20,
+   "caption": "Regulatory disclosures screen with radio buttons and checkboxes."
+  }
+ ]
+}

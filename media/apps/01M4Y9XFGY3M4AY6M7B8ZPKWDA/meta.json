@@ -1,0 +1,115 @@
+{
+ "id": "01M4Y9XFGY3M4AY6M7B8ZPKWDA",
+ "slug": "monzo",
+ "name": "Monzo",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "account setup",
+  "dashboard",
+  "home"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/monzo",
+ "screens": [
+  {
+   "file": "media/apps/01M4Y9XFGY3M4AY6M7B8ZPKWDA/ppp43wqhwwre3q4y2p-lg-02152e3e.webp",
+   "position": 1,
+   "caption": "Banking home feed with stacked account cards and recent activity list."
+  },
+  {
+   "file": "media/apps/01M4Y9XFGY3M4AY6M7B8ZPKWDA/ppwyhhysjrhwcn1e5m-lg-a5352a1c.webp",
+   "position": 2,
+   "caption": "Banking dashboard showing account balances, transaction list, and savings pots."
+  },
+  {
+   "file": "media/apps/01M4Y9XFGY3M4AY6M7B8ZPKWDA/ppd084ars8y27fnwsv-lg-808fe630.webp",
+   "position": 3,
+   "caption": "Account dashboard displaying stacked linked bank accounts and transaction history."
+  },
+  {
+   "file": "media/apps/01M4Y9XFGY3M4AY6M7B8ZPKWDA/ppfjnqmaq8gx1d5e42-lg-9eb99735.webp",
+   "position": 4,
+   "caption": "Dashboard with top balance summary cards, stacked account cards, and activity."
+  },
+  {
+   "file": "media/apps/01M4Y9XFGY3M4AY6M7B8ZPKWDA/pphnfeygc9zn4bp9ea-lg-b8652c8e.webp",
+   "position": 5,
+   "caption": "Home screen showing notification banner above account cards and transaction list."
+  },
+  {
+   "file": "media/apps/01M4Y9XFGY3M4AY6M7B8ZPKWDA/pp9vwjyg4n387329mf-lg-fe81882c.webp",
+   "position": 6,
+   "caption": "Savings and investments section with savings pots carousel and suggested items."
+  },
+  {
+   "file": "media/apps/01M4Y9XFGY3M4AY6M7B8ZPKWDA/pp160c9pz0gfnd1nhf-lg-9d1552ec.webp",
+   "position": 7,
+   "caption": "Feed view displaying pots carousel, suggested banking offers, and rewards section."
+  },
+  {
+   "file": "media/apps/01M4Y9XFGY3M4AY6M7B8ZPKWDA/pp7cxsv4szpdrdwfyd-lg-172ce8fd.webp",
+   "position": 8,
+   "caption": "Dashboard section showing savings interest, investments, pots carousel, and suggestions."
+  },
+  {
+   "file": "media/apps/01M4Y9XFGY3M4AY6M7B8ZPKWDA/pprsv74wbrzvnsac49-lg-adfda2b6.webp",
+   "position": 9,
+   "caption": "Suggested actions and rewards overview on the home feed."
+  },
+  {
+   "file": "media/apps/01M4Y9XFGY3M4AY6M7B8ZPKWDA/ppe4czb0t7w93xn95q-lg-918ca289.webp",
+   "position": 10,
+   "caption": "Credit scores, insurance, and debit cards list on the dashboard."
+  },
+  {
+   "file": "media/apps/01M4Y9XFGY3M4AY6M7B8ZPKWDA/ppqfrpf34syfbs03n5-lg-2fd0b17a.webp",
+   "position": 11,
+   "caption": "Home feed with a fraud protection bottom sheet preview sliding up."
+  },
+  {
+   "file": "media/apps/01M4Y9XFGY3M4AY6M7B8ZPKWDA/pp6ptprdn2293e18wc-lg-6183a1b2.webp",
+   "position": 12,
+   "caption": "Security and fraud controls promo card expanding over the dashboard."
+  },
+  {
+   "file": "media/apps/01M4Y9XFGY3M4AY6M7B8ZPKWDA/pp4fp2hb9y8a4bm35b-lg-d4ed28df.webp",
+   "position": 13,
+   "caption": "Overlay detailing anti-fraud controls and deposit protection guarantees."
+  },
+  {
+   "file": "media/apps/01M4Y9XFGY3M4AY6M7B8ZPKWDA/pppw8ymna45v09c8v2-lg-422334a9.webp",
+   "position": 14,
+   "caption": "Monzo account card view showing total balance and recent transaction history."
+  },
+  {
+   "file": "media/apps/01M4Y9XFGY3M4AY6M7B8ZPKWDA/ppbqt2bfr9eyp5a7ct-lg-64ab1360.webp",
+   "position": 15,
+   "caption": "Connected Santander account showing balance and a feed of transactions."
+  },
+  {
+   "file": "media/apps/01M4Y9XFGY3M4AY6M7B8ZPKWDA/ppf5sje7zjc68ef9q6-lg-681a4bf3.webp",
+   "position": 16,
+   "caption": "Scrolled transaction timeline showing past spending details and summaries."
+  },
+  {
+   "file": "media/apps/01M4Y9XFGY3M4AY6M7B8ZPKWDA/pp5qt9p77191ty8f53-lg-7770cfd0.webp",
+   "position": 17,
+   "caption": "Account details with transaction feed and an open popup menu showing account actions."
+  },
+  {
+   "file": "media/apps/01M4Y9XFGY3M4AY6M7B8ZPKWDA/pp0sm475x4tpf20kdm-lg-a72de176.webp",
+   "position": 18,
+   "caption": "Confirmation bottom sheet to remove linked personal bank accounts."
+  },
+  {
+   "file": "media/apps/01M4Y9XFGY3M4AY6M7B8ZPKWDA/pp0r5fwmv0n052ry6a-lg-38694dc6.webp",
+   "position": 19,
+   "caption": "Intro screen for connecting external bank accounts with an illustration of bank cards and a Next button."
+  },
+  {
+   "file": "media/apps/01M4Y9XFGY3M4AY6M7B8ZPKWDA/pp476h0ankvqea9q6e-lg-436bc582.webp",
+   "position": 20,
+   "caption": "Bank selection screen with a search bar and a list of supported institutions with logos."
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "id": "01M4ZY53WDP58KD6HRCPX8ZTV3",
+ "slug": "stoic",
+ "name": "stoic.",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "note detail",
+  "dashboard",
+  "progress"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/stoic",
+ "screens": [
+  {
+   "file": "media/apps/01M4ZY53WDP58KD6HRCPX8ZTV3/ppyh0s7h0xshg8scns-lg-431dc1b8.webp",
+   "position": 1,
+   "caption": "Welcome screen introducing a mental health companion app with a minimalist bird illustration."
+  },
+  {
+   "file": "media/apps/01M4ZY53WDP58KD6HRCPX8ZTV3/ppe6aegs8fgj694yd9-lg-5bf73926.webp",
+   "position": 2,
+   "caption": "Goal selection screen with options to improve mood, reduce stress, or enhance sleep."
+  },
+  {
+   "file": "media/apps/01M4ZY53WDP58KD6HRCPX8ZTV3/ppzg4zv97b6d16h2dz-lg-0aa89e86.webp",
+   "position": 3,
+   "caption": "Goal selection screen with two options selected, showing additional scientific context on reduce stress."
+  },
+  {
+   "file": "media/apps/01M4ZY53WDP58KD6HRCPX8ZTV3/ppck5wgq9gxtzsyh2k-lg-7ef9a75c.webp",
+   "position": 4,
+   "caption": "Age range selection list with options from under 18 to over 64."
+  },
+  {
+   "file": "media/apps/01M4ZY53WDP58KD6HRCPX8ZTV3/ppaztxhzpa0q3g1xxa-lg-557f033c.webp",
+   "position": 5,
+   "caption": "Age group question with the 25 to 34 option selected."
+  },
+  {
+   "file": "media/apps/01M4ZY53WDP58KD6HRCPX8ZTV3/pps64ekptbz1khg5k7-lg-6e511a6d.webp",
+   "position": 6,
+   "caption": "Notification reminder schedule with morning, daytime, and evening toggle switches."
+  },
+  {
+   "file": "media/apps/01M4ZY53WDP58KD6HRCPX8ZTV3/ppvz9sp2bdyq20ynm6-lg-1f69ffb9.webp",
+   "position": 7,
+   "caption": "Notification reminder setup with an active time picker popover set to 8:00 AM."
+  },
+  {
+   "file": "media/apps/01M4ZY53WDP58KD6HRCPX8ZTV3/ppdvna8my3kzd3m8q5-lg-416cefe8.webp",
+   "position": 8,
+   "caption": "Notification reminder setup with the time picker wheel scrolled to 9:00 AM."
+  },
+  {
+   "file": "media/apps/01M4ZY53WDP58KD6HRCPX8ZTV3/ppgzn3rs7n5p1kp09a-lg-1afa7655.webp",
+   "position": 9,
+   "caption": "Notification reminder schedule settings with time toggles for morning, day, and evening journaling."
+  },
+  {
+   "file": "media/apps/01M4ZY53WDP58KD6HRCPX8ZTV3/pp7emkttm6c9z1g16d-lg-019e55c6.webp",
+   "position": 10,
+   "caption": "System permission alert asking to send notifications over a dimmed reminder setup screen."
+  },
+  {
+   "file": "media/apps/01M4ZY53WDP58KD6HRCPX8ZTV3/ppbe7b4z6xw643p9gd-lg-1afb0fe5.webp",
+   "position": 11,
+   "caption": "Setup checklist screen showing plan generation progress with a progress bar and bird illustration."
+  },
+  {
+   "file": "media/apps/01M4ZY53WDP58KD6HRCPX8ZTV3/ppb894pqmzz70bd47y-lg-9099fa72.webp",
+   "position": 12,
+   "caption": "Completed plan readiness checklist with checkmarks and an active continue button."
+  },
+  {
+   "file": "media/apps/01M4ZY53WDP58KD6HRCPX8ZTV3/pp4tb81781e0qkcjmg-lg-6fc3015c.webp",
+   "position": 13,
+   "caption": "Subscription paywall screen offering premium AI journaling tiers with a free trial button."
+  },
+  {
+   "file": "media/apps/01M4ZY53WDP58KD6HRCPX8ZTV3/ppmxbfpvftzyjja0d6-lg-af9a6f23.webp",
+   "position": 14,
+   "caption": "Subscription paywall displaying feature list, AI perks, pricing, and a free trial call to action."
+  },
+  {
+   "file": "media/apps/01M4ZY53WDP58KD6HRCPX8ZTV3/ppx7mjqpsqwjy4xp6q-lg-5d3e5e3a.webp",
+   "position": 15,
+   "caption": "Paywall showing 5-star ratings, an App of the Day badge, and a user review card."
+  },
+  {
+   "file": "media/apps/01M4ZY53WDP58KD6HRCPX8ZTV3/pp2rs40156g9h1qde4-lg-355d8da9.webp",
+   "position": 16,
+   "caption": "Subscription page featuring a user testimonial review card with avatar and star rating."
+  },
+  {
+   "file": "media/apps/01M4ZY53WDP58KD6HRCPX8ZTV3/pp6edxcd9hsz3hjqz9-lg-132cf673.webp",
+   "position": 17,
+   "caption": "Paywall bottom section highlighting awards, restore purchase link, and other plan options."
+  },
+  {
+   "file": "media/apps/01M4ZY53WDP58KD6HRCPX8ZTV3/pp9x4ncdd45ym1bwxg-lg-acc82b25.webp",
+   "position": 18,
+   "caption": "Grid of subscription plan options comparing standard and AI yearly and monthly tiers."
+  },
+  {
+   "file": "media/apps/01M4ZY53WDP58KD6HRCPX8ZTV3/ppddgdhqnrpfhjwpr0-lg-55c1f303.webp",
+   "position": 19,
+   "caption": "Plan selection screen with the standard Yearly tier selected and trial button updated."
+  },
+  {
+   "file": "media/apps/01M4ZY53WDP58KD6HRCPX8ZTV3/pp6ep3nxm4k3ssyxme-lg-e4b56a0a.webp",
+   "position": 20,
+   "caption": "Dimmed plan selection screen displaying a loading indicator and 'One Second' text."
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "id": "01M676W5B8VHKHH9565N42RGX3",
+ "slug": "quizlet",
+ "name": "Quizlet",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "quiz",
+  "home",
+  "progress"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/quizlet",
+ "screens": [
+  {
+   "file": "media/apps/01M676W5B8VHKHH9565N42RGX3/ppdgt79r4hc5x71v50-lg-c2fb5ec8.webp",
+   "position": 1,
+   "caption": "White Q logo centered on a solid bright blue background at app launch."
+  },
+  {
+   "file": "media/apps/01M676W5B8VHKHH9565N42RGX3/ppgsz0xf4y2wahf8vq-lg-cf43dc6c.webp",
+   "position": 2,
+   "caption": "Sign-up options with a student photo, Google, Apple and email buttons, and a log in link."
+  },
+  {
+   "file": "media/apps/01M676W5B8VHKHH9565N42RGX3/pphbz7wa1x2yk2z2d6-lg-30586363.webp",
+   "position": 3,
+   "caption": "Create account form with empty date of birth, email and password fields and a disabled button."
+  },
+  {
+   "file": "media/apps/01M676W5B8VHKHH9565N42RGX3/pp0aq08vfrvny2cm1q-lg-a3663de8.webp",
+   "position": 4,
+   "caption": "Create account form with an inline wheel picker opened under the date of birth field."
+  },
+  {
+   "file": "media/apps/01M676W5B8VHKHH9565N42RGX3/pp4gh3jwrm3wekwce2-lg-1597cd18.webp",
+   "position": 5,
+   "caption": "Birth date wheel set to 18 February 1995, with Student and Teacher role options below."
+  },
+  {
+   "file": "media/apps/01M676W5B8VHKHH9565N42RGX3/pp2ts36e5cjhmm4ypc-lg-67546c5d.webp",
+   "position": 6,
+   "caption": "Create account form with the email field focused and the keyboard open."
+  },
+  {
+   "file": "media/apps/01M676W5B8VHKHH9565N42RGX3/pp293txqy1vhspmn24-lg-639fd1bf.webp",
+   "position": 7,
+   "caption": "Email field outlined in red with an error saying the email can't be used, keyboard open."
+  },
+  {
+   "file": "media/apps/01M676W5B8VHKHH9565N42RGX3/pp6sf6brn7gv6jte5e-lg-d575b71d.webp",
+   "position": 8,
+   "caption": "Filled create account form with birth date, email, password, Student role and an active button."
+  },
+  {
+   "file": "media/apps/01M676W5B8VHKHH9565N42RGX3/ppfrrxr33manz6h7z6-lg-c5ccd23d.webp",
+   "position": 9,
+   "caption": "Email confirmation prompt with resend and update email buttons above an envelope illustration."
+  },
+  {
+   "file": "media/apps/01M676W5B8VHKHH9565N42RGX3/pp80a2f187p66zyv7c-lg-b070ebc3.webp",
+   "position": 10,
+   "caption": "Premium free trial offer listing benefits with checkmarks, a start trial button and skip link."
+  },
+  {
+   "file": "media/apps/01M676W5B8VHKHH9565N42RGX3/pp2208b48bv0t3fknh-lg-5dd8c43f.webp",
+   "position": 11,
+   "caption": "Dialog asking to opt in to study reminder notifications over the home feed."
+  },
+  {
+   "file": "media/apps/01M676W5B8VHKHH9565N42RGX3/ppw41aa5avqhrz1tgg-lg-167ad901.webp",
+   "position": 12,
+   "caption": "Cookie and tracking consent sheet with accept all, customize and reject all buttons over the home feed."
+  },
+  {
+   "file": "media/apps/01M676W5B8VHKHH9565N42RGX3/pp73shmd8nrsdr9cjx-lg-201ad872.webp",
+   "position": 13,
+   "caption": "Home feed with search bar, exam personalization card and a create flashcards card."
+  },
+  {
+   "file": "media/apps/01M676W5B8VHKHH9565N42RGX3/ppj3fs42aeh2h7z25c-lg-4adf5ce5.webp",
+   "position": 14,
+   "caption": "Account creation form with a tooltip explaining why date of birth is required."
+  },
+  {
+   "file": "media/apps/01M676W5B8VHKHH9565N42RGX3/ppyb3phgq3f9kqvtj1-lg-1fbf033f.webp",
+   "position": 15,
+   "caption": "Plan picker with annual free-trial plan selected and a timeline explaining how the trial works."
+  },
+  {
+   "file": "media/apps/01M676W5B8VHKHH9565N42RGX3/pprx6aahx65nq336wj-lg-5d2b1106.webp",
+   "position": 16,
+   "caption": "Plan picker with the monthly plan selected and a timeline showing billing and renewal dates."
+  },
+  {
+   "file": "media/apps/01M676W5B8VHKHH9565N42RGX3/ppq9fp9hjf7mmxkq64-lg-87707fd8.webp",
+   "position": 17,
+   "caption": "Welcome to the premium tier with a scan-notes illustration card and a list of personalization features."
+  },
+  {
+   "file": "media/apps/01M676W5B8VHKHH9565N42RGX3/pp7ga1jtt5xkk7j135-lg-6e23b8bc.webp",
+   "position": 18,
+   "caption": "Home feed with a search bar, an exam personalization card and a sideways row of flashcard sets."
+  },
+  {
+   "file": "media/apps/01M676W5B8VHKHH9565N42RGX3/ppq8r93nnqv1efseye-lg-1c07d1fb.webp",
+   "position": 19,
+   "caption": "Subscription terms and conditions text with a Done button and a link to terms of service and privacy."
+  },
+  {
+   "file": "media/apps/01M676W5B8VHKHH9565N42RGX3/ppjq7d01bthv0xe9ny-lg-59e79e96.webp",
+   "position": 20,
+   "caption": "Home feed dimmed behind a bottom sheet offering to create a flashcard set or a folder."
+  }
+ ]
+}

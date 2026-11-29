@@ -1,0 +1,115 @@
+{
+ "id": "01M676NQBPFM40KSMT5244K2J0",
+ "slug": "google-pay",
+ "name": "Google Pay",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "payment method",
+  "home",
+  "verification"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/google-pay",
+ "screens": [
+  {
+   "file": "media/apps/01M676NQBPFM40KSMT5244K2J0/ppx8j2qh93bqm72pgk-lg-d3c49a6e.webp",
+   "position": 1,
+   "caption": "Colorful overlapping logo centered on a white background with a gray wordmark at the bottom."
+  },
+  {
+   "file": "media/apps/01M676NQBPFM40KSMT5244K2J0/ppynmt1wzqnsftc3af-lg-b7ccfa13.webp",
+   "position": 2,
+   "caption": "Welcome page asking for a phone number with a country flag code field and a team illustration below."
+  },
+  {
+   "file": "media/apps/01M676NQBPFM40KSMT5244K2J0/ppeseks4twsfgpfwbk-lg-31194963.webp",
+   "position": 3,
+   "caption": "Phone number field in focus with a privacy note, Continue button and an open number pad."
+  },
+  {
+   "file": "media/apps/01M676NQBPFM40KSMT5244K2J0/ppy8x5e35sq8j94rkt-lg-5e8c9ab2.webp",
+   "position": 4,
+   "caption": "Google account picker showing a profile photo and name with terms text and an accept button."
+  },
+  {
+   "file": "media/apps/01M676NQBPFM40KSMT5244K2J0/pp6kn0dhy1ptxz39y7-lg-f24011dc.webp",
+   "position": 5,
+   "caption": "Phone verification code entry with empty digit slots, resend countdown timer and a number pad."
+  },
+  {
+   "file": "media/apps/01M676NQBPFM40KSMT5244K2J0/ppmt827xdegk3gqbq9-lg-4813db4c.webp",
+   "position": 6,
+   "caption": "Verification code partly typed into digit slots with a Resend OTP link and a number pad."
+  },
+  {
+   "file": "media/apps/01M676NQBPFM40KSMT5244K2J0/ppvw6c3xy2zznbv51x-lg-eb7f3192.webp",
+   "position": 7,
+   "caption": "Completed six-digit code greyed out with a spinner and a Verifying OTP message."
+  },
+  {
+   "file": "media/apps/01M676NQBPFM40KSMT5244K2J0/ppz92xt3sk1rxzn1kw-lg-86a6e654.webp",
+   "position": 8,
+   "caption": "Home loading with a city park illustration header, skeleton contact circles and a New payment button."
+  },
+  {
+   "file": "media/apps/01M676NQBPFM40KSMT5244K2J0/ppm4jjqa6xwbpsj377-lg-6cb98641.webp",
+   "position": 9,
+   "caption": "Cashback rewards opt-in with a gift box illustration and buttons to earn rewards or skip."
+  },
+  {
+   "file": "media/apps/01M676NQBPFM40KSMT5244K2J0/ppn9sf68e715f39ab3-lg-3538a2d1.webp",
+   "position": 10,
+   "caption": "Personalization consent prompt with an illustration of two phones and Yes or Not now buttons."
+  },
+  {
+   "file": "media/apps/01M676NQBPFM40KSMT5244K2J0/pp2ma3t2bhg4t3kdmc-lg-a8eaa255.webp",
+   "position": 11,
+   "caption": "Payments home with an illustrated header, welcome card, quick action tiles and a new payment button."
+  },
+  {
+   "file": "media/apps/01M676NQBPFM40KSMT5244K2J0/ppgk438fkbs9jfgy74-lg-87de1f6d.webp",
+   "position": 12,
+   "caption": "Payments home with quick action tiles and a grid of recent people avatars plus a new payment button."
+  },
+  {
+   "file": "media/apps/01M676NQBPFM40KSMT5244K2J0/pphsabwmvfyck5d9am-lg-de1c9eff.webp",
+   "position": 13,
+   "caption": "Home scrolled to a business contacts grid, explore shortcuts and rewards and offers cards."
+  },
+  {
+   "file": "media/apps/01M676NQBPFM40KSMT5244K2J0/pptcmvktkpxrdn15qa-lg-79ddddcb.webp",
+   "position": 14,
+   "caption": "Home bottom with rewards and offers cards, transaction history link and a refer-a-friend invite section."
+  },
+  {
+   "file": "media/apps/01M676NQBPFM40KSMT5244K2J0/ppdzjxn0kc40e48x68-lg-af87aba9.webp",
+   "position": 15,
+   "caption": "Contact search with a phone contact result and a referral banner offering cashback for inviting friends."
+  },
+  {
+   "file": "media/apps/01M676NQBPFM40KSMT5244K2J0/ppwtfdf9e279kj1azc-lg-b24b2b89.webp",
+   "position": 16,
+   "caption": "Recipient profile with avatar, verified PayNow number, referral invite link and a Pay button."
+  },
+  {
+   "file": "media/apps/01M676NQBPFM40KSMT5244K2J0/ppxx1zp2aeqj27yfc7-lg-b14c42b6.webp",
+   "position": 17,
+   "caption": "Payment amount entry showing the recipient's avatar, a zero dollar amount and an add note button."
+  },
+  {
+   "file": "media/apps/01M676NQBPFM40KSMT5244K2J0/pp5xcp7phhnt841etv-lg-eb495752.webp",
+   "position": 18,
+   "caption": "Payment amount of $5 entered for a recipient with a floating checkmark button to confirm."
+  },
+  {
+   "file": "media/apps/01M676NQBPFM40KSMT5244K2J0/pp5d2f3cb04f36ab5h-lg-362aafe1.webp",
+   "position": 19,
+   "caption": "Payment review with $5 amount, bank account selector and a Pay $5 button at the bottom."
+  },
+  {
+   "file": "media/apps/01M676NQBPFM40KSMT5244K2J0/ppr18x4sadegcq1ypr-lg-5a2ee468.webp",
+   "position": 20,
+   "caption": "Payment of $5 in progress with a small loading indicator in the bottom panel."
+  }
+ ]
+}

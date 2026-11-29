@@ -1,0 +1,115 @@
+{
+ "id": "01M87XDSKHBPK4CRSZC4FT7V58",
+ "slug": "zara",
+ "name": "ZARA",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "product detail",
+  "article detail",
+  "checkout"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/zara",
+ "screens": [
+  {
+   "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pphdst08crt8y906dd-lg-2fc3a06e.webp",
+   "position": 1,
+   "caption": "Minimal splash screen with a large cropped brand logo at the bottom on a white background."
+  },
+  {
+   "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pphdk4wztmx98kdc3x-lg-213b7673.webp",
+   "position": 2,
+   "caption": "Welcome screen with a video background, brand logo, and store selection buttons."
+  },
+  {
+   "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppt08fa4xs09yxxmm6-lg-0216df80.webp",
+   "position": 3,
+   "caption": "Cookie consent screen detailing tracking usage with an accept button and progress bar."
+  },
+  {
+   "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppmze68k9et5pg51ww-lg-947afe47.webp",
+   "position": 4,
+   "caption": "Location permission screen explaining in-store event features with a continue button."
+  },
+  {
+   "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppj58ad641wsjzttnp-lg-9f243a1b.webp",
+   "position": 5,
+   "caption": "Home screen showing an informational notice about an updated privacy policy."
+  },
+  {
+   "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp1svsyxwnmed2dmc7-lg-16934ba4.webp",
+   "position": 6,
+   "caption": "Storefront home screen featuring brand typography and a bottom navigation bar."
+  },
+  {
+   "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp3tjfmykpsma7rv9t-lg-1c946585.webp",
+   "position": 7,
+   "caption": "Alphabetical list of countries to select store location, with a search bar at the bottom."
+  },
+  {
+   "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppkyn2wpa763nq7ha0-lg-a799737f.webp",
+   "position": 8,
+   "caption": "List of countries scrolled to the letter S to select store location, with a bottom search bar."
+  },
+  {
+   "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppwqa833g9tskq0m25-lg-c544a4f2.webp",
+   "position": 9,
+   "caption": "Welcome screen displaying a video background with the brand logo, Enter button, and store location button."
+  },
+  {
+   "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppz6hr63kvy0k4jqyh-lg-b61f6516.webp",
+   "position": 10,
+   "caption": "Log in or register page with an email text input and social sign-in buttons."
+  },
+  {
+   "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppze2a4cs4bkff042b-lg-63bacd85.webp",
+   "position": 11,
+   "caption": "Email address entered on the log in or register page."
+  },
+  {
+   "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp2zb8r5g3fyx0p7ec-lg-38e9f1b0.webp",
+   "position": 12,
+   "caption": "Bottom sheet error prompt stating something went wrong over the authentication screen."
+  },
+  {
+   "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pppf81g330srqc7227-lg-3102b7f8.webp",
+   "position": 13,
+   "caption": "Registration form to enter personal details including first and last name."
+  },
+  {
+   "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppgpsyw66v6yeaa18k-lg-0df43091.webp",
+   "position": 14,
+   "caption": "Completed registration form with first and last name filled in."
+  },
+  {
+   "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp2vhcxr07yvpchjs5-lg-5e9010c5.webp",
+   "position": 15,
+   "caption": "Six-digit email verification code entry screen with resend timer and newsletter checkbox."
+  },
+  {
+   "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp869q5dsdcj8z502z-lg-de281eb3.webp",
+   "position": 16,
+   "caption": "Filled six-digit verification code with active continue button."
+  },
+  {
+   "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppfbzt8ghafatxtprg-lg-1a36d9bc.webp",
+   "position": 17,
+   "caption": "Account menu displaying purchases, exchanges, favorites, settings, and other account options."
+  },
+  {
+   "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp0hpk57cynsnxex63-lg-934e169b.webp",
+   "position": 18,
+   "caption": "Fashion editorial feed showing a model in a jacket with brand logo overlay and bottom navigation."
+  },
+  {
+   "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppqgb4qy8w6dzj6j0n-lg-ae04bdb2.webp",
+   "position": 19,
+   "caption": "Promotional banner for pre-owned clothing with bold typography and an overhead photo."
+  },
+  {
+   "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp7wb2s97mdwzyn20c-lg-237b6acb.webp",
+   "position": 20,
+   "caption": "Fashion editorial spread with headline typography and a street style model photo."
+  }
+ ]
+}

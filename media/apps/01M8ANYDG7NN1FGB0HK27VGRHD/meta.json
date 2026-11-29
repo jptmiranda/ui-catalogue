@@ -1,0 +1,115 @@
+{
+ "id": "01M8ANYDG7NN1FGB0HK27VGRHD",
+ "slug": "tally",
+ "name": "Tally",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "dashboard",
+  "home",
+  "verification"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/tally",
+ "screens": [
+  {
+   "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppp3pz2pj42092x48z-lg-60636247.webp",
+   "position": 1,
+   "caption": "Product landing page featuring a headline, call-to-action button, and sample form preview."
+  },
+  {
+   "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp07b87emxymdn55v0-lg-16bef6e7.webp",
+   "position": 2,
+   "caption": "Account registration page with social sign-in options and an email input field."
+  },
+  {
+   "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppy5bvjp29qpz1kecp-lg-c441e3cc.webp",
+   "position": 3,
+   "caption": "Registration form with an email address entered in the input field."
+  },
+  {
+   "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppk6413258pfn0y7q2-lg-f5ede6bd.webp",
+   "position": 4,
+   "caption": "Sign-up step showing an empty verification code input field."
+  },
+  {
+   "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp0v5jfgyd39ykvxjr-lg-eef8a034.webp",
+   "position": 5,
+   "caption": "Sign-up step with a six-digit verification code entered."
+  },
+  {
+   "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppfs4sbczj4fy4n7kd-lg-a14ab59e.webp",
+   "position": 6,
+   "caption": "Profile setup form with empty inputs for first name, last name, and password."
+  },
+  {
+   "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppfgfmp9ms8g1bka4x-lg-bbafc1d8.webp",
+   "position": 7,
+   "caption": "Profile setup form with user name and password entered."
+  },
+  {
+   "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppm078wb5szzze930b-lg-c0f22c2f.webp",
+   "position": 8,
+   "caption": "Welcome questionnaire with dropdown menus for job role and discovery source."
+  },
+  {
+   "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pppb20ckezjmxbz06x-lg-6be39dbd.webp",
+   "position": 9,
+   "caption": "Role selection dropdown menu during onboarding questionnaire."
+  },
+  {
+   "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppvm6hccmdr2aa6sga-lg-8f78acfe.webp",
+   "position": 10,
+   "caption": "Onboarding questionnaire asking about work type, role, and referral source."
+  },
+  {
+   "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppt685efxr5nb88yg3-lg-c4a18349.webp",
+   "position": 11,
+   "caption": "Completed onboarding questionnaire with answers selected before continuing."
+  },
+  {
+   "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppdmb5r80vefk3hktp-lg-dacc02d7.webp",
+   "position": 12,
+   "caption": "Empty home dashboard with an illustration and button to create the first form."
+  },
+  {
+   "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp48kmmjsreygsxwsh-lg-73e27376.webp",
+   "position": 13,
+   "caption": "Home dashboard listing created forms with submission counts and statuses."
+  },
+  {
+   "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppdf68f0cw0kgsym4g-lg-ba9f1ab2.webp",
+   "position": 14,
+   "caption": "Empty state illustration on a dashboard with an invitation to create a form."
+  },
+  {
+   "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppt23ghkqfz98rgchy-lg-443ca33c.webp",
+   "position": 15,
+   "caption": "Forms dashboard showing existing draft forms with an option to create a workspace."
+  },
+  {
+   "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppjj40w5gr20zbd54d-lg-a61d27c8.webp",
+   "position": 16,
+   "caption": "Modal dialog prompt to enter a name for creating a new workspace."
+  },
+  {
+   "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppcq7fq1nz61ne8nsh-lg-9dd44660.webp",
+   "position": 17,
+   "caption": "New workspace modal with the workspace title entered into the text field."
+  },
+  {
+   "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppvwbzf0dzytt5v9jm-lg-f4203eb7.webp",
+   "position": 18,
+   "caption": "Home dashboard displaying multiple workspaces including the newly created section."
+  },
+  {
+   "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppq1qmm5rhy33wqda4-lg-76421130.webp",
+   "position": 19,
+   "caption": "Reordering forms in a workspace list by dragging an item upward."
+  },
+  {
+   "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppjpb1859v1wnys2rz-lg-790357c8.webp",
+   "position": 20,
+   "caption": "Workspace form list showing updated order after repositioning."
+  }
+ ]
+}

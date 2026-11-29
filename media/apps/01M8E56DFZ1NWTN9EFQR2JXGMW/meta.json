@@ -1,0 +1,115 @@
+{
+ "id": "01M8E56DFZ1NWTN9EFQR2JXGMW",
+ "slug": "abode-mkjs",
+ "name": "Abode",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "home",
+  "widgets",
+  "account setup"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/abode-mkjs",
+ "screens": [
+  {
+   "file": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppm5rt1e8v19tbczpm-lg-020993f0.webp",
+   "position": 1,
+   "caption": "Intro carousel screen introducing real-time social widgets with cartoon characters."
+  },
+  {
+   "file": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppmkn5659aw2tdb8yt-lg-0d42b85c.webp",
+   "position": 2,
+   "caption": "Intro carousel slide explaining daily scrapbook memories with an illustrated character."
+  },
+  {
+   "file": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppbzjsmjxs06g327sb-lg-28b06b64.webp",
+   "position": 3,
+   "caption": "Final intro slide prompting user to start building their abode with a phone sign-in button."
+  },
+  {
+   "file": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppzr3y9ewrfgp1gj58-lg-1b997742.webp",
+   "position": 4,
+   "caption": "Phone number input screen with a country flag prefix and number keypad."
+  },
+  {
+   "file": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppyhb5v08dz3g0h2wz-lg-3d16ee35.webp",
+   "position": 5,
+   "caption": "Phone number entry screen with a US number filled in and numeric keypad visible."
+  },
+  {
+   "file": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppxax97cm9aakwcerm-lg-99a90af0.webp",
+   "position": 6,
+   "caption": "SMS verification screen prompting to enter the code sent with a resend countdown."
+  },
+  {
+   "file": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pptc1v8g1k5amnw7fb-lg-01149111.webp",
+   "position": 7,
+   "caption": "Verification code screen with four digits entered and a resend timer counting down."
+  },
+  {
+   "file": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppdpsb1jn2th8mktdc-lg-1539cc8b.webp",
+   "position": 8,
+   "caption": "Name entry screen asking for a name or nickname with an onscreen keyboard."
+  },
+  {
+   "file": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppcvmtfpb5mkra7ce5-lg-916ff718.webp",
+   "position": 9,
+   "caption": "Name entry screen with text field, virtual keyboard, and next button."
+  },
+  {
+   "file": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppyg4vwk5mm34t2g3f-lg-47a16160.webp",
+   "position": 10,
+   "caption": "Birthday selection screen with a scroll date picker and festive character illustrations."
+  },
+  {
+   "file": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp17kemrbyrtfc1vva-lg-11eeec2f.webp",
+   "position": 11,
+   "caption": "Birthday picker set to February 1995 with celebratory illustrations below."
+  },
+  {
+   "file": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppkhe56ck10t4ngr8y-lg-c93b2981.webp",
+   "position": 12,
+   "caption": "Intro screen for creating a selfie sticker featuring example photo cutouts."
+  },
+  {
+   "file": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp8m44f6v6k1zb8dbv-lg-0a937e86.webp",
+   "position": 13,
+   "caption": "Camera permission prompt overlay asking for access to take photos."
+  },
+  {
+   "file": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp82v5270w6vfdmx5q-lg-4e873b6c.webp",
+   "position": 14,
+   "caption": "Camera capture interface displaying a face detection status indicator."
+  },
+  {
+   "file": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppdd3t9svq16my3am3-lg-89b25a3f.webp",
+   "position": 15,
+   "caption": "Selfie camera viewfinder showing detected face with a green perfect indicator."
+  },
+  {
+   "file": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppf8h628fry0zwj9e5-lg-6eac800e.webp",
+   "position": 16,
+   "caption": "Preview screen displaying the generated cutout selfie sticker with retake and next options."
+  },
+  {
+   "file": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp4ev9wdp4pfqfxr60-lg-c253f91d.webp",
+   "position": 17,
+   "caption": "Notification prompt with headline and an action button to enable notifications."
+  },
+  {
+   "file": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppy3dbcn5c7sx0w0e6-lg-991bc9b4.webp",
+   "position": 18,
+   "caption": "Feature intro for live widgets with options to use an invite code or create a new group."
+  },
+  {
+   "file": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppfp9kmbgg7hdagxjd-lg-3808bc1d.webp",
+   "position": 19,
+   "caption": "Avatar customization showing an emoji preview with skin tone selector and emoji sticker options."
+  },
+  {
+   "file": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppvrh3hdfnjgne91n8-lg-4cdd1849.webp",
+   "position": 20,
+   "caption": "Emoji avatar picker with skin tone changed to a fair tone in a bottom sheet overlay."
+  }
+ ]
+}

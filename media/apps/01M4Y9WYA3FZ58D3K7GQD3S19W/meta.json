@@ -1,0 +1,115 @@
+{
+ "id": "01M4Y9WYA3FZ58D3K7GQD3S19W",
+ "slug": "netflix",
+ "name": "Netflix",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "video player",
+  "home",
+  "verification"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/netflix",
+ "screens": [
+  {
+   "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pphf462d3bsdd8hx8r-lg-50787e36.webp",
+   "position": 1,
+   "caption": "Minimal splash screen featuring a red initial logo centered on a black background."
+  },
+  {
+   "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppwj3qcqmwpad2jsbx-lg-80a0d76c.webp",
+   "position": 2,
+   "caption": "Full wordmark logo displayed in red across a solid black screen."
+  },
+  {
+   "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp3f6164d3ba7593sv-lg-a81802e6.webp",
+   "position": 3,
+   "caption": "Welcome screen showcasing a movie poster collage, starting price, and a Get Started button."
+  },
+  {
+   "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp8ppef229asptm34y-lg-f7a02d72.webp",
+   "position": 4,
+   "caption": "Onboarding feature overview highlighting offline viewing, weekly releases, and cancellation policy."
+  },
+  {
+   "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp4pkpne74fv7dx3gn-lg-422791a7.webp",
+   "position": 5,
+   "caption": "Sign-in screen prompting for email address or mobile number with an empty text input field."
+  },
+  {
+   "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppeapdm5eydsgs8024-lg-db53de3b.webp",
+   "position": 6,
+   "caption": "Sign-in form with an entered email address and an active red Continue button."
+  },
+  {
+   "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppd976qjqvhrezjd20-lg-2666ed8c.webp",
+   "position": 7,
+   "caption": "Verification code entry screen with four empty digit boxes and a numeric keyboard displayed."
+  },
+  {
+   "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pps977ta3rh0zzphtc-lg-a7b5783a.webp",
+   "position": 8,
+   "caption": "One-time code verification step showing two digits entered and a numeric keypad open."
+  },
+  {
+   "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppt5fsrr1rmwja7yb9-lg-20c9cff2.webp",
+   "position": 9,
+   "caption": "Code verification screen with a 4-digit input code and loading indicator."
+  },
+  {
+   "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppxr74tg9xvq2w2yzb-lg-559cdbd7.webp",
+   "position": 10,
+   "caption": "Onboarding feature tour slide introducing user profiles with an illustration."
+  },
+  {
+   "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppqdjntm9sf1cp45tm-lg-5877d3eb.webp",
+   "position": 11,
+   "caption": "Information slide explaining profile limits per account with an illustration."
+  },
+  {
+   "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppzfcfkb6p22jy6xk1-lg-fe5e2b23.webp",
+   "position": 12,
+   "caption": "Profile selection screen displaying available user avatars and edit options."
+  },
+  {
+   "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pptwp39wx9zq4ffhe8-lg-53a51452.webp",
+   "position": 13,
+   "caption": "Loading screen showing the selected profile icon and a spinner."
+  },
+  {
+   "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp177p628afzq3sg69-lg-78cdc2be.webp",
+   "position": 14,
+   "caption": "Streaming app home feed featuring a hero banner and curated carousels."
+  },
+  {
+   "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppa1sak12e64dmyg5s-lg-f13a2748.webp",
+   "position": 15,
+   "caption": "Modal announcement explaining the offline download feature with an icon and call to action."
+  },
+  {
+   "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppd4yks8r6pw5fqhm3-lg-e602971e.webp",
+   "position": 16,
+   "caption": "Home screen showing featured TV series hero card with play button, filter chips, and game row."
+  },
+  {
+   "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppe60knz205xj61avx-lg-756982fc.webp",
+   "position": 17,
+   "caption": "Home feed displaying continue watching list with progress bars and categorized content carousels."
+  },
+  {
+   "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppt9ew782zwhgjdxa9-lg-9d0c0d9a.webp",
+   "position": 18,
+   "caption": "Content feed featuring Top 10 series with large numbered posters, weekend picks, and podcasts."
+  },
+  {
+   "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppnb5m7frgsd8zdb6g-lg-f13bb7f2.webp",
+   "position": 19,
+   "caption": "Top 10 series carousel scrolled to later ranks alongside weekend watching and podcast rows."
+  },
+  {
+   "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp4nadj9096a1na8sm-lg-e1ffc7f1.webp",
+   "position": 20,
+   "caption": "Feed showing curated storytelling collections, mobile games row, and recommendation carousels."
+  }
+ ]
+}

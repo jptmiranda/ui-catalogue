@@ -1,0 +1,115 @@
+{
+ "id": "01M623JQTVA74EJQK5FSXEM60F",
+ "slug": "zero",
+ "name": "Zero",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "account setup",
+  "article detail",
+  "home"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/zero",
+ "screens": [
+  {
+   "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pp839xxk1s6jnmdq6h-lg-721706c2.webp",
+   "position": 1,
+   "caption": "Red wordmark logo centered on a plain off-white background during app launch."
+  },
+  {
+   "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pp9yygh4aw2v206tkg-lg-a5f1690f.webp",
+   "position": 2,
+   "caption": "Welcome page with a red ring logo, headline, Sign in with Apple button and other sign up options."
+  },
+  {
+   "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppayngepyczbszyr6t-lg-f32bd4e7.webp",
+   "position": 3,
+   "caption": "Sign up options with Apple, Facebook and Google buttons plus an empty email field."
+  },
+  {
+   "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppdn6cm1wq9xt704be-lg-5a020c65.webp",
+   "position": 4,
+   "caption": "Sign up options with social login buttons, a filled email field and an enabled Sign Up button."
+  },
+  {
+   "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pps3054f5sv7p1ktyq-lg-e606d89b.webp",
+   "position": 5,
+   "caption": "Create password step with an empty password field, requirements hint and disabled Next button."
+  },
+  {
+   "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pp203069k6bcztv6nf-lg-565b2234.webp",
+   "position": 6,
+   "caption": "Create password step with a filled password field and an enabled Next button."
+  },
+  {
+   "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppjnaqm27g0nvjdqp9-lg-18124884.webp",
+   "position": 7,
+   "caption": "Personal details form for name, sex and birthdate with the keyboard open on the first name field."
+  },
+  {
+   "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppsqa54gma3me40dae-lg-a31a0e6e.webp",
+   "position": 8,
+   "caption": "Personal details form with first and last name filled, sex optional and birthdate still required."
+  },
+  {
+   "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pprt3m12qcb34wheek-lg-b6315e13.webp",
+   "position": 9,
+   "caption": "Bottom sheet with a sex picker wheel set to Female over a details form, with Reset and Save buttons."
+  },
+  {
+   "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppg9765ed42rt3y2p3-lg-9a65b345.webp",
+   "position": 10,
+   "caption": "Bottom sheet with a sex picker wheel scrolled to Male, with Reset and Save Changes buttons."
+  },
+  {
+   "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pp6zd9fkpngw3w1rnw-lg-1eba94ac.webp",
+   "position": 11,
+   "caption": "Confirm details form with name, sex and a required birthdate row above a disabled Finish button."
+  },
+  {
+   "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppkew28ydvyynyaztn-lg-6cdbaca9.webp",
+   "position": 12,
+   "caption": "Bottom sheet with a month, day and year wheel picker for entering a birthdate."
+  },
+  {
+   "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pp6c8br341q5zf2k6e-lg-b9f85d98.webp",
+   "position": 13,
+   "caption": "Birthdate wheel picker in a bottom sheet with the year scrolled to 1995 and a Save Changes button."
+  },
+  {
+   "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppf914a6v00yrmztde-lg-a3ff7c44.webp",
+   "position": 14,
+   "caption": "Completed details form showing name, sex and birthdate with age, and an active Finish button."
+  },
+  {
+   "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppnq0vqshv8250sb7d-lg-90509a46.webp",
+   "position": 15,
+   "caption": "Welcome intro slide with a flat illustration of a person holding their belly, page dots and a Next button."
+  },
+  {
+   "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppxbty035338sm6y0g-lg-5d561922.webp",
+   "position": 16,
+   "caption": "Intro slide comparing success rates of restrictive diets and the app with orange bars and page dots."
+  },
+  {
+   "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppm856g8fcxyqagm7t-lg-ddcc36e5.webp",
+   "position": 17,
+   "caption": "Intro slide with a descending weight line and fireworks marking the weight goal, plus page dots and Next."
+  },
+  {
+   "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pprxa091s8c8av4zjf-lg-357e517e.webp",
+   "position": 18,
+   "caption": "Intro slide with an orange ring graphic describing fasting as a gateway habit, with page dots and Next."
+  },
+  {
+   "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pp2v7e3k6z62j3vsjp-lg-23ecd43e.webp",
+   "position": 19,
+   "caption": "Intro slide with a colorful ring of four pillars of health: eat, move, sleep, restore, and a Next button."
+  },
+  {
+   "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppqqdfd17be1an53nt-lg-c3d55254.webp",
+   "position": 20,
+   "caption": "Goals question with a progress bar and selectable cards for weight, gut health, energy and more."
+  }
+ ]
+}

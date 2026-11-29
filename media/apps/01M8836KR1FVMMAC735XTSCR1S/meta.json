@@ -1,0 +1,115 @@
+{
+ "id": "01M8836KR1FVMMAC735XTSCR1S",
+ "slug": "google-calendar",
+ "name": "Google Calendar",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "calendar",
+  "event detail",
+  "home"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/google-calendar",
+ "screens": [
+  {
+   "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pprjwapfkhzdt130wf-lg-cc86f6f0.webp",
+   "position": 1,
+   "caption": "App icon with a Sign in button at the bottom."
+  },
+  {
+   "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppmkrs3rahsmcanj78-lg-5f4b0a8c.webp",
+   "position": 2,
+   "caption": "System alert requesting permission to use Google accounts to sign in."
+  },
+  {
+   "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppeeedstek97pb2vva-lg-8dbf6824.webp",
+   "position": 3,
+   "caption": "Google account sign-in page with an email or phone text field."
+  },
+  {
+   "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppnw3ygj94d4av9wet-lg-ebd4224c.webp",
+   "position": 4,
+   "caption": "Google account sign-in with an email address entered in the input field."
+  },
+  {
+   "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppndazpwh3exfq30ph-lg-6e088d1a.webp",
+   "position": 5,
+   "caption": "Google account sign-in showing a loading progress bar along the top."
+  },
+  {
+   "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppswynfbfkm9xxskp2-lg-ffabd66d.webp",
+   "position": 6,
+   "caption": "Password entry screen displaying the user's email and a password field."
+  },
+  {
+   "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppm07xg8502xxpke9s-lg-ca33a597.webp",
+   "position": 7,
+   "caption": "Password entry screen with a masked password entered in the text field."
+  },
+  {
+   "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppyq29d7gnqdvx48wm-lg-93f5adba.webp",
+   "position": 8,
+   "caption": "Monthly calendar view with month filter chips and a floating action button."
+  },
+  {
+   "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pp6ebppp3ajw51vhrx-lg-51de2188.webp",
+   "position": 9,
+   "caption": "Monthly calendar grid view with month selector chips at the top and scheduled events marked on dates."
+  },
+  {
+   "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pptar4n7gzwv3tk7zt-lg-8c1a7bec.webp",
+   "position": 10,
+   "caption": "Full-screen monthly calendar grid displaying scheduled appointments and an add floating action button."
+  },
+  {
+   "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppjtay8yqtjv834r1b-lg-f75dd243.webp",
+   "position": 11,
+   "caption": "Expanded floating action menu with options to create a birthday, task, or event over a blurred calendar."
+  },
+  {
+   "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pphncg4876t61g6bmz-lg-be4dbbf4.webp",
+   "position": 12,
+   "caption": "Birthday creation form with an active text input field, type selector, and keyboard open."
+  },
+  {
+   "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppcnaskg0v2qwv01dj-lg-bd4f5da5.webp",
+   "position": 13,
+   "caption": "Birthday reminder form with name entered, category pill selected, and notification options listed."
+  },
+  {
+   "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppj5k0kk53w7zq0t5v-lg-ede7c5fc.webp",
+   "position": 14,
+   "caption": "Birthday form showing an expanded date picker wheel with month and day columns and an include year toggle."
+  },
+  {
+   "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppjbds8m4gj51ezs2n-lg-c80abd21.webp",
+   "position": 15,
+   "caption": "Birthday form with include year toggle turned on and a three-column date picker wheel for month, day, year."
+  },
+  {
+   "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pphngx7cp8126417r1-lg-29ab2ff3.webp",
+   "position": 16,
+   "caption": "Dropdown menu for selecting notification timing on a birthday reminder form."
+  },
+  {
+   "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pp8acmkeqdqs1vyj38-lg-838a603e.webp",
+   "position": 17,
+   "caption": "Birthday entry form with updated notification preferences and expanded birth date fields."
+  },
+  {
+   "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppr42dgch4thvegct0-lg-8c254010.webp",
+   "position": 18,
+   "caption": "Color picker dropdown menu displaying named color swatches for the birthday reminder."
+  },
+  {
+   "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pprwy99nesnxkev6c8-lg-565aea5e.webp",
+   "position": 19,
+   "caption": "Birthday creation sheet with a date picker wheel, notification settings, and color selection."
+  },
+  {
+   "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppy2gqby7vw25y7668-lg-9451e691.webp",
+   "position": 20,
+   "caption": "Monthly calendar grid displaying scheduled events and a floating add button."
+  }
+ ]
+}

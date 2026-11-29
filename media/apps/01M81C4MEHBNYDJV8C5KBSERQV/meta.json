@@ -1,0 +1,115 @@
+{
+ "id": "01M81C4MEHBNYDJV8C5KBSERQV",
+ "slug": "elevenlabs-web",
+ "name": "ElevenLabs",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "media editor",
+  "dashboard",
+  "audio player"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/elevenlabs-web",
+ "screens": [
+  {
+   "file": "media/apps/01M81C4MEHBNYDJV8C5KBSERQV/pp06k356hrbhykwapr-lg-70f46a83.webp",
+   "position": 1,
+   "caption": "Landing page with an interactive text-to-speech demo and top navigation bar."
+  },
+  {
+   "file": "media/apps/01M81C4MEHBNYDJV8C5KBSERQV/ppgnqagjn13a684emh-lg-ab8b11db.webp",
+   "position": 2,
+   "caption": "Account registration form with Google sign-up and empty email and password fields."
+  },
+  {
+   "file": "media/apps/01M81C4MEHBNYDJV8C5KBSERQV/ppzqp1csg5fq4fqjz1-lg-cdf29ad3.webp",
+   "position": 3,
+   "caption": "Sign up form with an entered email and password criteria checklist displayed."
+  },
+  {
+   "file": "media/apps/01M81C4MEHBNYDJV8C5KBSERQV/ppsrb36kx8dqhsdtqb-lg-3910b79c.webp",
+   "position": 4,
+   "caption": "Sign up form with a masked password and fulfilled password requirements checked off."
+  },
+  {
+   "file": "media/apps/01M81C4MEHBNYDJV8C5KBSERQV/ppgtgq6rre1nhknk7t-lg-c7f3e66f.webp",
+   "position": 5,
+   "caption": "Sign up form showing an unmasked password using the password visibility toggle."
+  },
+  {
+   "file": "media/apps/01M81C4MEHBNYDJV8C5KBSERQV/ppskry1sfhxt19gv1z-lg-cee138c3.webp",
+   "position": 6,
+   "caption": "Email verification notice showing a sent link message and a countdown on the resend button."
+  },
+  {
+   "file": "media/apps/01M81C4MEHBNYDJV8C5KBSERQV/ppsxycat8vve3st0sp-lg-810a7cbe.webp",
+   "position": 7,
+   "caption": "Email verification dialog prompt asking the user to sign in to finish verification."
+  },
+  {
+   "file": "media/apps/01M81C4MEHBNYDJV8C5KBSERQV/ppmapjybf2texhjsdk-lg-c1f18fff.webp",
+   "position": 8,
+   "caption": "Sign in page with Google, Apple, and SSO options alongside email and password inputs."
+  },
+  {
+   "file": "media/apps/01M81C4MEHBNYDJV8C5KBSERQV/ppq791epyghkbr3v9d-lg-6199f6ee.webp",
+   "position": 9,
+   "caption": "Sign-in form with social login options, email and password fields, and a sign-in button."
+  },
+  {
+   "file": "media/apps/01M81C4MEHBNYDJV8C5KBSERQV/ppagj7y7kkgzy11t1m-lg-3e4d05d0.webp",
+   "position": 10,
+   "caption": "Platform selection with two workspace cards and a continue button."
+  },
+  {
+   "file": "media/apps/01M81C4MEHBNYDJV8C5KBSERQV/pp64hpzdbknsfvdkcf-lg-4750518e.webp",
+   "position": 11,
+   "caption": "Personalization form asking for name, preferred language, and age confirmation checkbox."
+  },
+  {
+   "file": "media/apps/01M81C4MEHBNYDJV8C5KBSERQV/ppgmmxct0n46zd5byh-lg-8a7268cb.webp",
+   "position": 12,
+   "caption": "Completed personalization form with name entered, language selected, and age checkbox checked."
+  },
+  {
+   "file": "media/apps/01M81C4MEHBNYDJV8C5KBSERQV/ppctrq8e5s5wtfdnk4-lg-f000e460.webp",
+   "position": 13,
+   "caption": "Attribution survey grid asking how the user heard about the platform with source options."
+  },
+  {
+   "file": "media/apps/01M81C4MEHBNYDJV8C5KBSERQV/ppzr6b5p191cmrw3j6-lg-04f2aed6.webp",
+   "position": 14,
+   "caption": "Role selection survey presenting user persona tiles such as creator, engineer, and marketer."
+  },
+  {
+   "file": "media/apps/01M81C4MEHBNYDJV8C5KBSERQV/ppd8yrppzed4ev95b7-lg-3625434d.webp",
+   "position": 15,
+   "caption": "Multi-select use cases grid with illustrated options for voice cloning, dubbing, and music."
+  },
+  {
+   "file": "media/apps/01M81C4MEHBNYDJV8C5KBSERQV/ppc1h6gewcqsscnhhs-lg-b945aa87.webp",
+   "position": 16,
+   "caption": "Use cases selection grid with an option selected and a continue button."
+  },
+  {
+   "file": "media/apps/01M81C4MEHBNYDJV8C5KBSERQV/pp058ax8w9t3hk7z3s-lg-ea672db7.webp",
+   "position": 17,
+   "caption": "Subscription plan selection with monthly or yearly billing toggle and tier cards."
+  },
+  {
+   "file": "media/apps/01M81C4MEHBNYDJV8C5KBSERQV/ppef7wdbnnwrkf6xrg-lg-5e61efd7.webp",
+   "position": 18,
+   "caption": "Subscription plan tier cards for higher usage levels, including Scale, Business, and Enterprise."
+  },
+  {
+   "file": "media/apps/01M81C4MEHBNYDJV8C5KBSERQV/pp6z73dvehayhy77xs-lg-1dbcc0da.webp",
+   "position": 19,
+   "caption": "Introduction dialog for Image and Video generation over an exploration gallery."
+  },
+  {
+   "file": "media/apps/01M81C4MEHBNYDJV8C5KBSERQV/pp258mt7ckf0wft23p-lg-1d7ee3aa.webp",
+   "position": 20,
+   "caption": "Privacy confirmation modal asking whether to share AI generations publicly or keep them private."
+  }
+ ]
+}

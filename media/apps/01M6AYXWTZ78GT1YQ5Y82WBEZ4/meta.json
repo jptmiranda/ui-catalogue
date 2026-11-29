@@ -1,0 +1,115 @@
+{
+ "id": "01M6AYXWTZ78GT1YQ5Y82WBEZ4",
+ "slug": "attio-web",
+ "name": "Attio",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "charts",
+  "kanban board",
+  "dashboard"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/attio-web",
+ "screens": [
+  {
+   "file": "media/apps/01M6AYXWTZ78GT1YQ5Y82WBEZ4/ppebwzrj4krwrge4xf-lg-6d01741f.webp",
+   "position": 1,
+   "caption": "Marketing landing page with a bold headline, sign-up buttons and a product preview of an AI deal chat."
+  },
+  {
+   "file": "media/apps/01M6AYXWTZ78GT1YQ5Y82WBEZ4/ppw4xggrya0mf3mqzg-lg-a188730c.webp",
+   "position": 2,
+   "caption": "Sign-in card with a Google button, a work email field and a welcome message beside it."
+  },
+  {
+   "file": "media/apps/01M6AYXWTZ78GT1YQ5Y82WBEZ4/ppq9f2hwpdywn23sxt-lg-fb45425c.webp",
+   "position": 3,
+   "caption": "Sign-in card with a filled-in work email field ready to continue and a welcome message."
+  },
+  {
+   "file": "media/apps/01M6AYXWTZ78GT1YQ5Y82WBEZ4/ppmmbxqs4y00hsc7x5-lg-22e33778.webp",
+   "position": 4,
+   "caption": "Temporary password entry with a red validation message asking for a valid code."
+  },
+  {
+   "file": "media/apps/01M6AYXWTZ78GT1YQ5Y82WBEZ4/pp4r1xd0ypv5agm9aa-lg-9236dd06.webp",
+   "position": 5,
+   "caption": "Temporary password field filled with an emailed code and a Continue button."
+  },
+  {
+   "file": "media/apps/01M6AYXWTZ78GT1YQ5Y82WBEZ4/pprbqb5ty58x4bbacs-lg-9617c300.webp",
+   "position": 6,
+   "caption": "Profile setup form with photo upload, first and last name fields and an email updates toggle."
+  },
+  {
+   "file": "media/apps/01M6AYXWTZ78GT1YQ5Y82WBEZ4/ppkqqfhm31v1jx0br9-lg-f575d17f.webp",
+   "position": 7,
+   "caption": "Profile setup form with an uploaded logo avatar, name fields and a product email toggle."
+  },
+  {
+   "file": "media/apps/01M6AYXWTZ78GT1YQ5Y82WBEZ4/ppdp4yh4r0vhr3v5f0-lg-8aeb529d.webp",
+   "position": 8,
+   "caption": "Workspace creation form with company logo, name, handle and billing country beside a product preview."
+  },
+  {
+   "file": "media/apps/01M6AYXWTZ78GT1YQ5Y82WBEZ4/ppq7xvrk232e55qkwg-lg-e718aac5.webp",
+   "position": 9,
+   "caption": "Workspace creation form with company logo, name, handle and an open billing country dropdown list."
+  },
+  {
+   "file": "media/apps/01M6AYXWTZ78GT1YQ5Y82WBEZ4/ppe6qfm5fx1s0v8dpf-lg-9a34c5be.webp",
+   "position": 10,
+   "caption": "Workspace setup form with billing country dropdown filtered by the search term \"uni\"."
+  },
+  {
+   "file": "media/apps/01M6AYXWTZ78GT1YQ5Y82WBEZ4/pp4t1pe710rqvvk64g-lg-3a46ce41.webp",
+   "position": 11,
+   "caption": "Completed workspace form with logo, company name, handle, United States billing country and Continue button."
+  },
+  {
+   "file": "media/apps/01M6AYXWTZ78GT1YQ5Y82WBEZ4/ppb8b7tez727sx7ez8-lg-36dbbf8d.webp",
+   "position": 12,
+   "caption": "Optional survey asking how the user heard about the product, with source chips and Continue or Skip."
+  },
+  {
+   "file": "media/apps/01M6AYXWTZ78GT1YQ5Y82WBEZ4/pp7cnbd0vc93tejhrm-lg-6ea1305a.webp",
+   "position": 13,
+   "caption": "Referral source survey with the AI chip selected and an empty field asking which engine."
+  },
+  {
+   "file": "media/apps/01M6AYXWTZ78GT1YQ5Y82WBEZ4/pp5dadxdb2ehdebj49-lg-b1436ee3.webp",
+   "position": 14,
+   "caption": "Referral source survey with AI selected and \"chatgpt\" typed as the engine name."
+  },
+  {
+   "file": "media/apps/01M6AYXWTZ78GT1YQ5Y82WBEZ4/ppg0rwvq6whtza5155-lg-f8273a1c.webp",
+   "position": 15,
+   "caption": "Prompt to connect email and calendar via Google or Microsoft, with a data sync diagram and company logos."
+  },
+  {
+   "file": "media/apps/01M6AYXWTZ78GT1YQ5Y82WBEZ4/ppq4065ney3ys1ca4h-lg-b088b8d3.webp",
+   "position": 16,
+   "caption": "Team invite step with email fields, member role selectors, copy invite link and Send invites button."
+  },
+  {
+   "file": "media/apps/01M6AYXWTZ78GT1YQ5Y82WBEZ4/pp36h27e2ac8zrn851-lg-3154710b.webp",
+   "position": 17,
+   "caption": "CRM home with a Pro trial welcome dialog, a syncing toast and a getting started checklist in the sidebar."
+  },
+  {
+   "file": "media/apps/01M6AYXWTZ78GT1YQ5Y82WBEZ4/ppms3y5nv8trsqn7vx-lg-e38a308d.webp",
+   "position": 18,
+   "caption": "CRM home with a Pro trial welcome dialog and a getting started checklist showing one step done."
+  },
+  {
+   "file": "media/apps/01M6AYXWTZ78GT1YQ5Y82WBEZ4/ppw0n5tvhsnrax1nqb-lg-2e857e0a.webp",
+   "position": 19,
+   "caption": "CRM home with a greeting, an AI ask box, empty meetings and tasks sections, and a sidebar menu."
+  },
+  {
+   "file": "media/apps/01M6AYXWTZ78GT1YQ5Y82WBEZ4/ppz6vxe83egg06n68s-lg-d707d746.webp",
+   "position": 20,
+   "caption": "Google account access request listing Gmail and Calendar permissions with checkboxes."
+  }
+ ]
+}

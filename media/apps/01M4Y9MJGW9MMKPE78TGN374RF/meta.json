@@ -1,0 +1,115 @@
+{
+ "id": "01M4Y9MJGW9MMKPE78TGN374RF",
+ "slug": "airbnb-dpfi",
+ "name": "Airbnb",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "product detail",
+  "account setup",
+  "verification"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/airbnb-dpfi",
+ "screens": [
+  {
+   "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppdmcxp47f97zezngq-lg-79b5a6a8.webp",
+   "position": 1,
+   "caption": "Minimal white splash screen centered with the brand's pink emblem."
+  },
+  {
+   "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppaa15q03wpxyqdw69-lg-21c51433.webp",
+   "position": 2,
+   "caption": "Login and signup sheet with phone number input and social sign-in options."
+  },
+  {
+   "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp9cep1mdg9k0ase4h-lg-bf75b19c.webp",
+   "position": 3,
+   "caption": "Phone number entry form on an open bottom sheet with a numeric keypad displayed."
+  },
+  {
+   "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppd21awj3zamy1j2wq-lg-1582513d.webp",
+   "position": 4,
+   "caption": "Empty verification code entry screen with numeric keypad visible."
+  },
+  {
+   "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pph0ghf6a82md6exst-lg-6b1b7b9a.webp",
+   "position": 5,
+   "caption": "Verification code entry with digits being typed via the numeric keyboard."
+  },
+  {
+   "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp0q24jwd0btb3av9m-lg-70a34106.webp",
+   "position": 6,
+   "caption": "Signup form requesting legal name, date of birth, and email address."
+  },
+  {
+   "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppv62bh1p8qmfd63we-lg-572c0c14.webp",
+   "position": 7,
+   "caption": "Account details form with legal name entered and keyboard active."
+  },
+  {
+   "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pps5k1yesg78mx13dp-lg-736d56b9.webp",
+   "position": 8,
+   "caption": "Account creation form with an active date-of-birth wheel picker."
+  },
+  {
+   "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pppy8855c80cytmcdt-lg-74a74efd.webp",
+   "position": 9,
+   "caption": "Sign-up form with birthdate selector and an email input field with keyboard active."
+  },
+  {
+   "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppdy1m079r00qbc7ay-lg-3b22bdf1.webp",
+   "position": 10,
+   "caption": "Sign-up form with birthdate and a filled-in email address field."
+  },
+  {
+   "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp6c3x5vxs11j8tnp9-lg-1c520641.webp",
+   "position": 11,
+   "caption": "Completed account details form with name, birthdate, email, and agree button."
+  },
+  {
+   "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppgfha9j5bws0hxyhp-lg-6ef546e6.webp",
+   "position": 12,
+   "caption": "Community commitment policy agreement sheet with agree and decline buttons."
+  },
+  {
+   "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppystszegatgevbrwq-lg-96a6f19d.webp",
+   "position": 13,
+   "caption": "Bottom sheet asking the user to turn on notifications with a toggle switch."
+  },
+  {
+   "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppp2gz4e1jag9vr83d-lg-0bfba236.webp",
+   "position": 14,
+   "caption": "System notification permission dialog overlaid on an in-app prompt sheet."
+  },
+  {
+   "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp1aydz5x8j4rrdtc3-lg-f51ee620.webp",
+   "position": 15,
+   "caption": "Guided feature intro showcasing experiences and services within a mock screen."
+  },
+  {
+   "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppzqc5t9czs59p4kag-lg-3b9b435a.webp",
+   "position": 16,
+   "caption": "Home explore feed showing property cards and category tabs under a search bar."
+  },
+  {
+   "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppm2kjqzvgw19t6p54-lg-d8a0afc1.webp",
+   "position": 17,
+   "caption": "Homes feed displaying popular stays in Philadelphia and Miami with photos and pricing."
+  },
+  {
+   "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppkv5mw3q7cjs4fqbm-lg-a0990ffa.webp",
+   "position": 18,
+   "caption": "Stay recommendations feed showing options in San Juan and Washington D.C."
+  },
+  {
+   "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp84pncny40p93zvkz-lg-c9b11983.webp",
+   "position": 19,
+   "caption": "Experiences tab featuring exclusive Originals and activities happening in New York City."
+  },
+  {
+   "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppqdahr7gxcd7958e3-lg-ed912128.webp",
+   "position": 20,
+   "caption": "Informational bottom sheet explaining that services on the platform are vetted for quality."
+  }
+ ]
+}

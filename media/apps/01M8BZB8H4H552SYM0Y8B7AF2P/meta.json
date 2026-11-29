@@ -1,0 +1,115 @@
+{
+ "id": "01M8BZB8H4H552SYM0Y8B7AF2P",
+ "slug": "plazo",
+ "name": "Plazo",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "account setup",
+  "verification",
+  "payment method"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/plazo",
+ "screens": [
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp3bnp895sb56bhnqk-lg-8e6e50ee.webp",
+   "position": 1,
+   "caption": "App launch screen showing the centered brand logo on a solid light green background."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppd1ebt3kssnhc5wn2-lg-d8ec869e.webp",
+   "position": 2,
+   "caption": "Onboarding screen with an introductory photo, headline, feature description, and start buttons."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp40678fcp9ye2es71-lg-6bb1e45b.webp",
+   "position": 3,
+   "caption": "Security info onboarding slide featuring an illustration of a lock with a checkmark and action buttons."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppxg2y94e0sj9yct9q-lg-d9134c5e.webp",
+   "position": 4,
+   "caption": "Phone number entry step with a country flag selector, security notice, and a continue button."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppahg3c8mp4zg2kdby-lg-4be947d3.webp",
+   "position": 5,
+   "caption": "Phone number entry screen with a masked input field and an active on-screen numeric keypad."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp5jv5ne23xxnp67yn-lg-402538bf.webp",
+   "position": 6,
+   "caption": "SMS verification screen displaying code input slots, a security disclaimer, and a numeric keypad."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp4cm3qcx1fa2r5p3f-lg-413b66df.webp",
+   "position": 7,
+   "caption": "Notification permission prompt screen with a photo of a person on a phone and a continue button."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppn07945jwn428jws5-lg-d50e5b3c.webp",
+   "position": 8,
+   "caption": "Profile setup screen with name input fields, a legal agreement checkbox, and a continue button."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp7zn9exbf4cyfpscp-lg-e14b7b47.webp",
+   "position": 9,
+   "caption": "Name entry fields with a terms and conditions agreement checkbox during registration."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp4xr2b6c0qa5zva9h-lg-f3ef014f.webp",
+   "position": 10,
+   "caption": "Name entry form with terms accepted and an enabled continue button."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppegpnmham331etfxn-lg-ea1aa933.webp",
+   "position": 11,
+   "caption": "Email address input field with an optional promotional newsletter checkbox."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppewqnmddcn0kbrqac-lg-ba459e29.webp",
+   "position": 12,
+   "caption": "Email address entry field with an active on-screen keyboard."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppawh7xy3d85etfda6-lg-69e5e888.webp",
+   "position": 13,
+   "caption": "Date of birth entry step displaying a scrollable date picker wheel."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppnw0zevhsw58qkba3-lg-746e5ef6.webp",
+   "position": 14,
+   "caption": "Form for employment details and company information with dropdown selectors."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp36vdjk14gc45j8qj-lg-da39779f.webp",
+   "position": 15,
+   "caption": "Employment status selector showing an open dropdown menu of work situation options."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppajfwpyr3xmcgf2me-lg-a436e7dd.webp",
+   "position": 16,
+   "caption": "Completed employment questionnaire with selected job sector, tenure, and company size."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppxfargrp56835ezh5-lg-164b7707.webp",
+   "position": 17,
+   "caption": "SMS OTP verification entry screen for Social Security identity validation."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppkv9zmx26e96828b5-lg-856a86c5.webp",
+   "position": 18,
+   "caption": "Loading screen with a countdown timer verifying user information during onboarding."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppeycwyxamqse29jvs-lg-54c4d504.webp",
+   "position": 19,
+   "caption": "Bank selection sheet showing popular Spanish banks and search bar to link an account."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppbe2wcpfe0ht6616q-lg-fb903e0b.webp",
+   "position": 20,
+   "caption": "Personal details form with dropdown selectors for housing, marital status, and education."
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "id": "01M80NDTT5K64NEV2EC8JQ0J53",
+ "slug": "spotify-web",
+ "name": "Spotify",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "playlists",
+  "audio player",
+  "home"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/spotify-web",
+ "screens": [
+  {
+   "file": "media/apps/01M80NDTT5K64NEV2EC8JQ0J53/pp8jsfaescxs0n1r9j-lg-6a478f48.webp",
+   "position": 1,
+   "caption": "Music and podcast home feed showcasing popular artists, albums, radio, and a sidebar library."
+  },
+  {
+   "file": "media/apps/01M80NDTT5K64NEV2EC8JQ0J53/ppvc9eck8a4vtqxfed-lg-cec22fe6.webp",
+   "position": 2,
+   "caption": "Sign-up page with an email text field and social login options."
+  },
+  {
+   "file": "media/apps/01M80NDTT5K64NEV2EC8JQ0J53/ppf2pkj11yqeenfjr7-lg-f5175c65.webp",
+   "position": 3,
+   "caption": "Sign-up page with a filled email address and active next button."
+  },
+  {
+   "file": "media/apps/01M80NDTT5K64NEV2EC8JQ0J53/ppsd6bnvcmthapfpzn-lg-117e5913.webp",
+   "position": 4,
+   "caption": "Password creation step with empty input and requirement checklist."
+  },
+  {
+   "file": "media/apps/01M80NDTT5K64NEV2EC8JQ0J53/ppk56kdtftebmcttd5-lg-2b0f5992.webp",
+   "position": 5,
+   "caption": "Password creation form with partial input showing unmet requirements."
+  },
+  {
+   "file": "media/apps/01M80NDTT5K64NEV2EC8JQ0J53/pp8jdagpjwyt55kvrm-lg-e2098947.webp",
+   "position": 6,
+   "caption": "Password creation form with completed valid password and green checks."
+  },
+  {
+   "file": "media/apps/01M80NDTT5K64NEV2EC8JQ0J53/ppgbtde5p4z05crp0n-lg-dc6e6eb3.webp",
+   "position": 7,
+   "caption": "Personal details step asking for name, birth date, and gender selection."
+  },
+  {
+   "file": "media/apps/01M80NDTT5K64NEV2EC8JQ0J53/ppwer8w4r86c1z75zp-lg-dc09509c.webp",
+   "position": 8,
+   "caption": "Personal details form filled out with name and birth date."
+  },
+  {
+   "file": "media/apps/01M80NDTT5K64NEV2EC8JQ0J53/ppf0dna4pt3p3e58wm-lg-d0a03e2a.webp",
+   "position": 9,
+   "caption": "Step two of registration form with fields for name, date of birth, and gender selection."
+  },
+  {
+   "file": "media/apps/01M80NDTT5K64NEV2EC8JQ0J53/ppdrsxz5t4ve9a0g9c-lg-a64d4dd3.webp",
+   "position": 10,
+   "caption": "Terms and conditions sign-up step with an unchecked marketing consent option."
+  },
+  {
+   "file": "media/apps/01M80NDTT5K64NEV2EC8JQ0J53/ppg9kfszqzdftcerjk-lg-2d19b7b9.webp",
+   "position": 11,
+   "caption": "Terms and conditions sign-up step with a selected marketing consent checkbox."
+  },
+  {
+   "file": "media/apps/01M80NDTT5K64NEV2EC8JQ0J53/pp5whfka0bd3z6wvx0-lg-39b6ecea.webp",
+   "position": 12,
+   "caption": "Sign-up confirmation step displaying a loading indicator inside the submit button."
+  },
+  {
+   "file": "media/apps/01M80NDTT5K64NEV2EC8JQ0J53/ppg01jh6dcpz50fsfb-lg-45025a19.webp",
+   "position": 13,
+   "caption": "Full-screen dark loading state featuring an app logo and three-dot loader."
+  },
+  {
+   "file": "media/apps/01M80NDTT5K64NEV2EC8JQ0J53/pphnnjmeya68bd76n7-lg-3da79ad7.webp",
+   "position": 14,
+   "caption": "Desktop home feed displaying recommended playlists, top charts, and a side library panel."
+  },
+  {
+   "file": "media/apps/01M80NDTT5K64NEV2EC8JQ0J53/pp74y9kdvssnkv1fvz-lg-dced11ea.webp",
+   "position": 15,
+   "caption": "Subscription promotion overview highlighting Premium features and a button to view available plans."
+  },
+  {
+   "file": "media/apps/01M80NDTT5K64NEV2EC8JQ0J53/ppdt8a6dpnyh11vp1s-lg-4609fd82.webp",
+   "position": 16,
+   "caption": "Grid of Spotify Premium subscription plans including Individual, Student, Duo, and Family options."
+  },
+  {
+   "file": "media/apps/01M80NDTT5K64NEV2EC8JQ0J53/pp0t8zk4deebf52axx-lg-60c23906.webp",
+   "position": 17,
+   "caption": "Checkout page displaying plan summary and an empty billing address form to calculate tax."
+  },
+  {
+   "file": "media/apps/01M80NDTT5K64NEV2EC8JQ0J53/ppvwyj6mm52qaenj2j-lg-e82afd9a.webp",
+   "position": 18,
+   "caption": "Checkout screen with completed billing address fields ready to be saved."
+  },
+  {
+   "file": "media/apps/01M80NDTT5K64NEV2EC8JQ0J53/ppx771nrpsxvdnfcbc-lg-14c12d5a.webp",
+   "position": 19,
+   "caption": "Checkout page displaying saved address and radio options to select a payment method."
+  },
+  {
+   "file": "media/apps/01M80NDTT5K64NEV2EC8JQ0J53/pppx9ck96ns3t0ns58-lg-54b66d46.webp",
+   "position": 20,
+   "caption": "Payment section with empty input fields to enter credit or debit card details."
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "id": "01M6E4YVNYY8QT8X9QMCY7T3FP",
+ "slug": "coinbase-web",
+ "name": "Coinbase",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "charts",
+  "dashboard",
+  "verification"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/coinbase-web",
+ "screens": [
+  {
+   "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppdk99a137v2075zkg-lg-14e7008f.webp",
+   "position": 1,
+   "caption": "Landing page with an email input to sign up, mobile app previews, and a top navigation bar."
+  },
+  {
+   "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppt1a3tqfqnn5txacn-lg-bc39fe59.webp",
+   "position": 2,
+   "caption": "Account registration modal with an email input field and third-party login options."
+  },
+  {
+   "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp1g7g81rda64j2zpy-lg-0ddb472c.webp",
+   "position": 3,
+   "caption": "Sign-up form with an entered email address and an enabled continue button."
+  },
+  {
+   "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp5pwxwn5wjhee5a5e-lg-cec42be0.webp",
+   "position": 4,
+   "caption": "Verification screen displaying an animated dot loader while confirming human identity."
+  },
+  {
+   "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppkt982efh4dkabgar-lg-c6038984.webp",
+   "position": 5,
+   "caption": "Email verification step with six blank one-time passcode input boxes."
+  },
+  {
+   "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppj1aj2ezkyd5h7ydr-lg-e76ca728.webp",
+   "position": 6,
+   "caption": "Email verification step with a six-digit security code entered into input slots."
+  },
+  {
+   "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp18da3bbydg93zn1n-lg-6a062b36.webp",
+   "position": 7,
+   "caption": "Password creation screen with an empty password input and a requirements checklist."
+  },
+  {
+   "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppx4611s1sexzekkjt-lg-2be41880.webp",
+   "position": 8,
+   "caption": "Password creation screen with entered password meeting all listed security requirements."
+  },
+  {
+   "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppetjfp4afxkvew350-lg-865f0b0d.webp",
+   "position": 9,
+   "caption": "Password creation form with password strength checklist indicators."
+  },
+  {
+   "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppmq1vtsmpq7edz8ax-lg-a8f14bcb.webp",
+   "position": 10,
+   "caption": "Name entry form with text fields for first name and last name."
+  },
+  {
+   "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppfn69cc4d394wbtb8-lg-7b11ba1e.webp",
+   "position": 11,
+   "caption": "Name entry form filled out with an active continue button."
+  },
+  {
+   "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pps690f0thqwb67pyy-lg-46f2e288.webp",
+   "position": 12,
+   "caption": "Phone number entry form with country code selector."
+  },
+  {
+   "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp4gd4580g6b38qpvc-lg-b2ab7d48.webp",
+   "position": 13,
+   "caption": "Phone number verification form with an entered phone number."
+  },
+  {
+   "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppfma2rzw12mhk05ec-lg-2b2735e9.webp",
+   "position": 14,
+   "caption": "Six-digit verification code entry screen with input boxes."
+  },
+  {
+   "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppb7d4hvmd1bt8511y-lg-558b49c8.webp",
+   "position": 15,
+   "caption": "Six-digit SMS verification code entry with digits being typed."
+  },
+  {
+   "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppzj6xnfnsn4d5z5b1-lg-3940c5e2.webp",
+   "position": 16,
+   "caption": "Onboarding checklist showing setup progress and an agreement checkbox."
+  },
+  {
+   "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp9zd4y7e3cva72f58-lg-35437143.webp",
+   "position": 17,
+   "caption": "Account setup checklist with completed account creation and pending verification steps."
+  },
+  {
+   "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp2a3nskjawd2gzydm-lg-2975c34c.webp",
+   "position": 18,
+   "caption": "Questionnaire form with dropdown menus for purpose, wealth source, and employment status."
+  },
+  {
+   "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppj36sjgv5rhjc8fjb-lg-1c2f8267.webp",
+   "position": 19,
+   "caption": "Dropdown menu expanded displaying multiple options for intended account usage."
+  },
+  {
+   "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppvtndzafm4vp3c1pk-lg-1e07bfb0.webp",
+   "position": 20,
+   "caption": "Completed questionnaire form with chosen purpose, funds source, and employment status."
+  }
+ ]
+}

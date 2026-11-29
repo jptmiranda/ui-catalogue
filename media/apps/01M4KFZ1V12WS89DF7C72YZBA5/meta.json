@@ -1,0 +1,115 @@
+{
+ "id": "01M4KFZ1V12WS89DF7C72YZBA5",
+ "slug": "open-an9z",
+ "name": "Open",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "checkout",
+  "pricing",
+  "home"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/open-an9z",
+ "screens": [
+  {
+   "file": "media/apps/01M4KFZ1V12WS89DF7C72YZBA5/ppshab9srsmr47cyxb-lg-107f4300.webp",
+   "position": 1,
+   "caption": "Landing page with a full-screen close-up photo of an open mouth and navigation links."
+  },
+  {
+   "file": "media/apps/01M4KFZ1V12WS89DF7C72YZBA5/ppwj72ecqyptvfxayw-lg-1fcce863.webp",
+   "position": 2,
+   "caption": "Full-screen navigation menu with text links for In Person, Digital, Start Trial, and About."
+  },
+  {
+   "file": "media/apps/01M4KFZ1V12WS89DF7C72YZBA5/ppehb7qv6jjwppmy0r-lg-0d4d59b4.webp",
+   "position": 3,
+   "caption": "Promotional screen for a free 7-day challenge featuring breathwork and meditation."
+  },
+  {
+   "file": "media/apps/01M4KFZ1V12WS89DF7C72YZBA5/ppmnqw4q3hzmrngntd-lg-c37ce19c.webp",
+   "position": 4,
+   "caption": "Sign-up dialog with options to continue with Apple or Email, app previews, and a testimonial."
+  },
+  {
+   "file": "media/apps/01M4KFZ1V12WS89DF7C72YZBA5/ppkqbne13s00fxve9w-lg-3764107e.webp",
+   "position": 5,
+   "caption": "Account registration dialog with blank input fields for email address and password."
+  },
+  {
+   "file": "media/apps/01M4KFZ1V12WS89DF7C72YZBA5/pppesybytjffjmr092-lg-159a3236.webp",
+   "position": 6,
+   "caption": "Account creation form with an email entered and password hidden by mask characters."
+  },
+  {
+   "file": "media/apps/01M4KFZ1V12WS89DF7C72YZBA5/ppjb5vfeq3a4sdtg54-lg-659aaec5.webp",
+   "position": 7,
+   "caption": "Account creation dialog displaying unmasked password characters and an enabled Next button."
+  },
+  {
+   "file": "media/apps/01M4KFZ1V12WS89DF7C72YZBA5/ppzyedxtv93qgtkvbn-lg-20c09111.webp",
+   "position": 8,
+   "caption": "Account creation dialog showing three loading dots inside the primary submit button."
+  },
+  {
+   "file": "media/apps/01M4KFZ1V12WS89DF7C72YZBA5/pp0r4tgta0bsgy6f2y-lg-25656ca3.webp",
+   "position": 9,
+   "caption": "Subscription paywall promoting a free trial with benefit points and plan pricing."
+  },
+  {
+   "file": "media/apps/01M4KFZ1V12WS89DF7C72YZBA5/pp1z1zke0wh4dp9ph8-lg-f74be6ef.webp",
+   "position": 10,
+   "caption": "Subscription plan selection modal featuring annual membership with free trial details."
+  },
+  {
+   "file": "media/apps/01M4KFZ1V12WS89DF7C72YZBA5/pp23b0ewm8h11jywcf-lg-014c0a25.webp",
+   "position": 11,
+   "caption": "Subscription options modal displaying annual and monthly membership tiers."
+  },
+  {
+   "file": "media/apps/01M4KFZ1V12WS89DF7C72YZBA5/ppqwzcr1wgmxbq90ys-lg-7404a11c.webp",
+   "position": 12,
+   "caption": "Payment entry modal with empty card number, expiry date, and security code fields."
+  },
+  {
+   "file": "media/apps/01M4KFZ1V12WS89DF7C72YZBA5/ppf0trj600kxvtg91d-lg-fc59b92f.webp",
+   "position": 13,
+   "caption": "Payment entry form filled with credit card number, expiration date, and CVC."
+  },
+  {
+   "file": "media/apps/01M4KFZ1V12WS89DF7C72YZBA5/ppvra1r6ex8h5des9h-lg-4d01c0e0.webp",
+   "position": 14,
+   "caption": "App download modal displaying a QR code superimposed on background imagery."
+  },
+  {
+   "file": "media/apps/01M4KFZ1V12WS89DF7C72YZBA5/pp09q47bhffanv3nr4-lg-088d6298.webp",
+   "position": 15,
+   "caption": "Hero splash landing screen featuring full-screen photography and brand title."
+  },
+  {
+   "file": "media/apps/01M4KFZ1V12WS89DF7C72YZBA5/ppwy82z9r1n521v2j3-lg-58a313a0.webp",
+   "position": 16,
+   "caption": "Content dashboard showing skeleton placeholder cards during loading state."
+  },
+  {
+   "file": "media/apps/01M4KFZ1V12WS89DF7C72YZBA5/ppejf31w0g3aqs2tr2-lg-eb841d45.webp",
+   "position": 17,
+   "caption": "Home exploration feed showcasing featured programs, categories, and sensory sessions."
+  },
+  {
+   "file": "media/apps/01M4KFZ1V12WS89DF7C72YZBA5/ppq9svczq135q72508-lg-a961d939.webp",
+   "position": 18,
+   "caption": "Mindfulness studio library with Breathe and Move category carousels."
+  },
+  {
+   "file": "media/apps/01M4KFZ1V12WS89DF7C72YZBA5/ppxnsgn9ek2y7fnew0-lg-2299853d.webp",
+   "position": 19,
+   "caption": "Mindfulness library showing Move and Meditate categories with footer navigation links."
+  },
+  {
+   "file": "media/apps/01M4KFZ1V12WS89DF7C72YZBA5/pphgj7x1n7vdnzrdd2-lg-dd047276.webp",
+   "position": 20,
+   "caption": "Library page displaying horizontal sliders for Move and Meditate sessions."
+  }
+ ]
+}

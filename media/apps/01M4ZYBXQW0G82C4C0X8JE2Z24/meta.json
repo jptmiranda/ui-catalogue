@@ -1,0 +1,115 @@
+{
+ "id": "01M4ZYBXQW0G82C4C0X8JE2Z24",
+ "slug": "bumble",
+ "name": "Bumble",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "account setup",
+  "chat detail",
+  "pricing"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/bumble",
+ "screens": [
+  {
+   "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppaxd0tmjcwe20jzm4-lg-e30c10d8.webp",
+   "position": 1,
+   "caption": "Minimal splash screen displaying a yellow hexagon logo centered on a white background."
+  },
+  {
+   "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp8wtn8cs87brvz279-lg-32c2b8e3.webp",
+   "position": 2,
+   "caption": "Welcome screen on a yellow background with app branding and buttons to create or sign in."
+  },
+  {
+   "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppwxx2y4cp5w101tqd-lg-fff8bbde.webp",
+   "position": 3,
+   "caption": "Phone number entry form with country code selector, empty input field, and numeric keyboard."
+  },
+  {
+   "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppvcktnmrbwg3bwsp6-lg-2949bc54.webp",
+   "position": 4,
+   "caption": "Filled phone number entry form with active next button and keyboard visible."
+  },
+  {
+   "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppc65rykmhe8hbcere-lg-ab714160.webp",
+   "position": 5,
+   "caption": "Phone number screen showing a floating loading pill while submitting credentials."
+  },
+  {
+   "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp0w3tdsng40j70anf-lg-4f63252d.webp",
+   "position": 6,
+   "caption": "SMS verification screen with six OTP input boxes, first digit entered, and number pad."
+  },
+  {
+   "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppc8bk2ad0qf1jnrwk-lg-78254ddb.webp",
+   "position": 7,
+   "caption": "Completed SMS verification code screen with active confirmation button."
+  },
+  {
+   "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp4k4j2dd2h4y1x41r-lg-26a3bfca.webp",
+   "position": 8,
+   "caption": "SMS verification screen with loading indicator displayed over the entered code."
+  },
+  {
+   "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppw9qeezsd8az4bb0g-lg-5858115e.webp",
+   "position": 9,
+   "caption": "Location permission request screen with a small globe illustration and a confirmation button."
+  },
+  {
+   "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp572z1hq2d2hrn4jn-lg-6ec65890.webp",
+   "position": 10,
+   "caption": "Push notification prompt screen featuring a bell illustration and accept or skip buttons."
+  },
+  {
+   "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppc2qadweq4q8wgrm0-lg-80cf26fa.webp",
+   "position": 11,
+   "caption": "App tracking transparency permission prompt with an illustration of hand peace sign."
+  },
+  {
+   "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppaa45e69ke8zztr16-lg-1fe2208c.webp",
+   "position": 12,
+   "caption": "Name and birthday entry fields with an empty form layout and continue button."
+  },
+  {
+   "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp4d7f65pkq00cwm6x-lg-c04e471f.webp",
+   "position": 13,
+   "caption": "Birthday entry form with a numeric keypad displayed below."
+  },
+  {
+   "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppmpz875e4zydnq8ts-lg-78b4e58e.webp",
+   "position": 14,
+   "caption": "Gender selection form showing radio button options for woman, man, and nonbinary."
+  },
+  {
+   "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp4mzqmxe2qcjh3mxv-lg-a3f0175e.webp",
+   "position": 15,
+   "caption": "Selected gender option showing an expandable link to add more gender details."
+  },
+  {
+   "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppbwvfkeq6a4k59pmv-lg-63be25b5.webp",
+   "position": 16,
+   "caption": "Bottom sheet overlay presenting specific gender identity options with radio buttons."
+  },
+  {
+   "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppn2sf447r638ykvke-lg-4ce5007d.webp",
+   "position": 17,
+   "caption": "Bottom sheet with cis woman selected and a chip added to the main screen behind it."
+  },
+  {
+   "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp2dez5tbcrcmhwzj1-lg-ac427577.webp",
+   "position": 18,
+   "caption": "Gender selection screen displaying a chosen gender with a removable tag underneath."
+  },
+  {
+   "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppg765325ppdvttj50-lg-83720ed7.webp",
+   "position": 19,
+   "caption": "Toggle and chip selectors to configure gender visibility on the public profile."
+  },
+  {
+   "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppqdmtfjtymgcqr70c-lg-7b7dd9c9.webp",
+   "position": 20,
+   "caption": "Gender visibility options with chip selection and a toggle to show on profile."
+  }
+ ]
+}

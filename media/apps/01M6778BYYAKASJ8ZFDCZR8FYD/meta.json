@@ -1,0 +1,115 @@
+{
+ "id": "01M6778BYYAKASJ8ZFDCZR8FYD",
+ "slug": "drops",
+ "name": "Drops",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "quiz",
+  "progress",
+  "account setup"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/drops",
+ "screens": [
+  {
+   "file": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pppm0w71bzgs993vye-lg-2e7cf1ab.webp",
+   "position": 1,
+   "caption": "Yellow wordmark logo centered on a purple background with a company credit at the bottom."
+  },
+  {
+   "file": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp5wr8zabmyrz6gqss-lg-f1cea44a.webp",
+   "position": 2,
+   "caption": "Waving character illustration with colorful circles, a greeting headline, a get started button and a login link."
+  },
+  {
+   "file": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp2hn7f7a2k3axk2jr-lg-405326ad.webp",
+   "position": 3,
+   "caption": "Language picker list with flag drop icons in rounded rows under a progress bar."
+  },
+  {
+   "file": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp4fwjpym7asth34qb-lg-8e984faa.webp",
+   "position": 4,
+   "caption": "Scrolled language list with flag icons in rounded pill rows and a step progress bar at the top."
+  },
+  {
+   "file": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppg2394kzmrrxcvp99-lg-55ae5375.webp",
+   "position": 5,
+   "caption": "Language list with French selected and checked, plus a continue button pinned at the bottom."
+  },
+  {
+   "file": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp7ew5v5hkcec67pqk-lg-65cafa22.webp",
+   "position": 6,
+   "caption": "Character illustration above a large headline saying how many people learned French with the app."
+  },
+  {
+   "file": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp1z365pnssdpkb9wk-lg-c336de2a.webp",
+   "position": 7,
+   "caption": "Question about French skill level with three rounded answer options under a progress bar."
+  },
+  {
+   "file": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppf7ktb5ne6yf8j3ke-lg-a5c1191f.webp",
+   "position": 8,
+   "caption": "Skill level question with Nonexistent checked and a continue button at the bottom."
+  },
+  {
+   "file": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppbx6dp6pp78tw8pwy-lg-68efbde9.webp",
+   "position": 9,
+   "caption": "Multi-select list of French learning goals as rounded pills under a progress bar."
+  },
+  {
+   "file": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppym5c6abh34rzgxvr-lg-6b6c07ab.webp",
+   "position": 10,
+   "caption": "Learning goals list with three options checked and a lime Continue button at the bottom."
+  },
+  {
+   "file": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppymy9dhp49gadtht9-lg-f43f1e49.webp",
+   "position": 11,
+   "caption": "Scrolled learning goals list with two goals checked and a Continue button."
+  },
+  {
+   "file": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppyyk7dp05t87j7h8x-lg-50af58f3.webp",
+   "position": 12,
+   "caption": "Daily learning time question with three duration options from 5 to 15 minutes."
+  },
+  {
+   "file": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp8n3a1n416fmt5284-lg-d34f5c27.webp",
+   "position": 13,
+   "caption": "Daily learning time question with 10 mins daily selected and a Continue button."
+  },
+  {
+   "file": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppyejzj31z8nj3wea9-lg-f818284c.webp",
+   "position": 14,
+   "caption": "Illustrated person in a swim ring above a message about learning 400 words a month."
+  },
+  {
+   "file": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp15c44bcbrj1zt8n0-lg-b607091b.webp",
+   "position": 15,
+   "caption": "Practice time picker with a slider set to 11:00 above a line-art skyline of landmarks."
+  },
+  {
+   "file": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppvwtjfmm1pza0marc-lg-169fe132.webp",
+   "position": 16,
+   "caption": "Practice time slider moved to 17:30 with the landmark skyline shifted toward evening."
+  },
+  {
+   "file": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppqe14ndfg2vxfmj8b-lg-859f049a.webp",
+   "position": 17,
+   "caption": "Interest selection screen with multiple topic pills and a top progress bar."
+  },
+  {
+   "file": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppfgn6jh19d112kmxn-lg-1c73711d.webp",
+   "position": 18,
+   "caption": "Topic selection screen with chosen interest chips highlighted and a continue button."
+  },
+  {
+   "file": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppp0hzee30f1ybkkxb-lg-b44721be.webp",
+   "position": 19,
+   "caption": "Age bracket selection screen with stacked options and a progress bar."
+  },
+  {
+   "file": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp8d1p8g4jbeccsyep-lg-df7d3817.webp",
+   "position": 20,
+   "caption": "Age selection screen with a checked bracket and a continue button."
+  }
+ ]
+}

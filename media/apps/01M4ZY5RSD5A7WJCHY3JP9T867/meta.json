@@ -1,0 +1,115 @@
+{
+ "id": "01M4ZY5RSD5A7WJCHY3JP9T867",
+ "slug": "tinder",
+ "name": "Tinder",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "account setup",
+  "verification",
+  "pricing"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/tinder",
+ "screens": [
+  {
+   "file": "media/apps/01M4ZY5RSD5A7WJCHY3JP9T867/ppxek6v0hcxb02j0mr-lg-2337ec76.webp",
+   "position": 1,
+   "caption": "Splash screen with app logo on a pink and orange gradient background."
+  },
+  {
+   "file": "media/apps/01M4ZY5RSD5A7WJCHY3JP9T867/ppdf1k3zgs6y0nsc4r-lg-ce810495.webp",
+   "position": 2,
+   "caption": "Sign-in options screen with third-party buttons over a pink-orange gradient background."
+  },
+  {
+   "file": "media/apps/01M4ZY5RSD5A7WJCHY3JP9T867/pp51sa75symwg61eg0-lg-a44d7b04.webp",
+   "position": 3,
+   "caption": "Welcome screen displaying create account and sign in buttons on a gradient background."
+  },
+  {
+   "file": "media/apps/01M4ZY5RSD5A7WJCHY3JP9T867/ppxqwdnkhzj62amwf2-lg-7f3b1732.webp",
+   "position": 4,
+   "caption": "Phone number entry screen with country code selector and numeric keypad."
+  },
+  {
+   "file": "media/apps/01M4ZY5RSD5A7WJCHY3JP9T867/ppwvz7ddbtk44aey16-lg-4140ada1.webp",
+   "position": 5,
+   "caption": "Country code selection modal with search bar and alphabetical list of countries."
+  },
+  {
+   "file": "media/apps/01M4ZY5RSD5A7WJCHY3JP9T867/ppdt9nqx90rryfht93-lg-f574c93b.webp",
+   "position": 6,
+   "caption": "Filtered country code search list showing search query and matching country results."
+  },
+  {
+   "file": "media/apps/01M4ZY5RSD5A7WJCHY3JP9T867/ppfysy0vw5g50vmbed-lg-44a03ffb.webp",
+   "position": 7,
+   "caption": "Phone number entry form with US country code selected and numeric keypad."
+  },
+  {
+   "file": "media/apps/01M4ZY5RSD5A7WJCHY3JP9T867/pp377nvsvvfrjdk4nz-lg-6a638fd0.webp",
+   "position": 8,
+   "caption": "Completed phone number input with active Next button and numeric keyboard."
+  },
+  {
+   "file": "media/apps/01M4ZY5RSD5A7WJCHY3JP9T867/pparq20fg684j7vdgm-lg-aa6a2985.webp",
+   "position": 9,
+   "caption": "Six-digit code verification input with numeric keypad."
+  },
+  {
+   "file": "media/apps/01M4ZY5RSD5A7WJCHY3JP9T867/pph0xadtpev81f4ayt-lg-b03f2cd6.webp",
+   "position": 10,
+   "caption": "Completed six-digit code entry with an active Next button."
+  },
+  {
+   "file": "media/apps/01M4ZY5RSD5A7WJCHY3JP9T867/ppxqyx9m49p09xa8rv-lg-e41cf444.webp",
+   "position": 11,
+   "caption": "Email address input field with software keyboard open."
+  },
+  {
+   "file": "media/apps/01M4ZY5RSD5A7WJCHY3JP9T867/pp7jknzwcghd80yyee-lg-7f87f744.webp",
+   "position": 12,
+   "caption": "Email address entered into text field with enabled Next button."
+  },
+  {
+   "file": "media/apps/01M4ZY5RSD5A7WJCHY3JP9T867/pp949v9397yrrnz64s-lg-57e35e3e.webp",
+   "position": 13,
+   "caption": "Social account linking options with Apple and Line buttons."
+  },
+  {
+   "file": "media/apps/01M4ZY5RSD5A7WJCHY3JP9T867/ppxsxeyg01zjx176r1-lg-eb4b5b86.webp",
+   "position": 14,
+   "caption": "Community house rules screen with agree button."
+  },
+  {
+   "file": "media/apps/01M4ZY5RSD5A7WJCHY3JP9T867/pp8anbvaksany03d5w-lg-7caea4cd.webp",
+   "position": 15,
+   "caption": "First name entry form with an empty text field during profile creation."
+  },
+  {
+   "file": "media/apps/01M4ZY5RSD5A7WJCHY3JP9T867/pp9gp9zgwhbng77sa3-lg-55722005.webp",
+   "position": 16,
+   "caption": "First name entry form with a typed name and an active Next button."
+  },
+  {
+   "file": "media/apps/01M4ZY5RSD5A7WJCHY3JP9T867/ppesmy6c1q64myzb5t-lg-41d1e68e.webp",
+   "position": 17,
+   "caption": "Welcome confirmation modal displaying a greeting and options to proceed or edit name."
+  },
+  {
+   "file": "media/apps/01M4ZY5RSD5A7WJCHY3JP9T867/pp6dnfc8kxvcgm6ch0-lg-a1938218.webp",
+   "position": 18,
+   "caption": "Birthday input step showing date format placeholders."
+  },
+  {
+   "file": "media/apps/01M4ZY5RSD5A7WJCHY3JP9T867/ppkvynp9xg9xc7h0yd-lg-c26d04ea.webp",
+   "position": 19,
+   "caption": "Birthday celebration banner with falling confetti and completed date input."
+  },
+  {
+   "file": "media/apps/01M4ZY5RSD5A7WJCHY3JP9T867/ppzxz8arg5cc6ykp64-lg-3e252c56.webp",
+   "position": 20,
+   "caption": "Completed birthday date entry with an active Next button."
+  }
+ ]
+}

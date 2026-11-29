@@ -1,0 +1,115 @@
+{
+ "id": "01M8KPH2YYHVM269YH98KVQE8Z",
+ "slug": "hims-web",
+ "name": "Hims",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "product detail",
+  "account setup",
+  "verification"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/hims-web",
+ "screens": [
+  {
+   "file": "media/apps/01M8KPH2YYHVM269YH98KVQE8Z/ppdr0tjkk758zy22j9-lg-2e098c4a.webp",
+   "position": 1,
+   "caption": "Homepage with category cards for healthcare treatments and a login link."
+  },
+  {
+   "file": "media/apps/01M8KPH2YYHVM269YH98KVQE8Z/ppmz95bmx65ek8sfe7-lg-d447e0d4.webp",
+   "position": 2,
+   "caption": "Login side drawer with email, password fields, and social sign-in options."
+  },
+  {
+   "file": "media/apps/01M8KPH2YYHVM269YH98KVQE8Z/pp9922aeqvbv6gmxda-lg-3d0da97f.webp",
+   "position": 3,
+   "caption": "Sign-up side drawer with email and password fields, social signup buttons, and terms link."
+  },
+  {
+   "file": "media/apps/01M8KPH2YYHVM269YH98KVQE8Z/pp8p1t959bya20jfjh-lg-ba288f15.webp",
+   "position": 4,
+   "caption": "Account creation side drawer with filled credentials and social login options."
+  },
+  {
+   "file": "media/apps/01M8KPH2YYHVM269YH98KVQE8Z/pprxfstagq01wg2vhx-lg-c6025954.webp",
+   "position": 5,
+   "caption": "Minimal loading screen with a spinner animation around the brand initial."
+  },
+  {
+   "file": "media/apps/01M8KPH2YYHVM269YH98KVQE8Z/pp0x9v6jf2g0pp5y34-lg-6ac516d9.webp",
+   "position": 6,
+   "caption": "Logged-in homepage displaying treatment categories and an account menu."
+  },
+  {
+   "file": "media/apps/01M8KPH2YYHVM269YH98KVQE8Z/pp396abc5cffq520pt-lg-9472bdd3.webp",
+   "position": 7,
+   "caption": "Homepage hero section promoting testosterone treatments with CTAs and lifestyle photography."
+  },
+  {
+   "file": "media/apps/01M8KPH2YYHVM269YH98KVQE8Z/ppm2wwfxpjt9nc5xq7-lg-9458224d.webp",
+   "position": 8,
+   "caption": "Cards showcasing testosterone prescription options and at-home lab testing."
+  },
+  {
+   "file": "media/apps/01M8KPH2YYHVM269YH98KVQE8Z/ppn1axjq8a2s7r2g59-lg-5f660931.webp",
+   "position": 9,
+   "caption": "Weight loss overview section with cards highlighting personalized plans and nutrition recipes."
+  },
+  {
+   "file": "media/apps/01M8KPH2YYHVM269YH98KVQE8Z/ppey4wtkwkqaqj94ya-lg-9708481d.webp",
+   "position": 10,
+   "caption": "Section presenting personalized weight loss plans and doctor-guided GLP-1 treatment."
+  },
+  {
+   "file": "media/apps/01M8KPH2YYHVM269YH98KVQE8Z/ppf7296dyzfm31882n-lg-1065c6fa.webp",
+   "position": 11,
+   "caption": "Sexual health section featuring medication highlights and customer testimonial cards."
+  },
+  {
+   "file": "media/apps/01M8KPH2YYHVM269YH98KVQE8Z/pptbteqd32mzxgfpzm-lg-8bc57cd3.webp",
+   "position": 12,
+   "caption": "Educational health content carousel with featured question cards and article links."
+  },
+  {
+   "file": "media/apps/01M8KPH2YYHVM269YH98KVQE8Z/ppmp66kzvha8ddjx02-lg-dc420797.webp",
+   "position": 13,
+   "caption": "Health condition category tiles and press endorsement logos."
+  },
+  {
+   "file": "media/apps/01M8KPH2YYHVM269YH98KVQE8Z/ppymytfp8wta7t2esk-lg-f415aa31.webp",
+   "position": 14,
+   "caption": "FAQ section and email signup form offering a free weight loss guide."
+  },
+  {
+   "file": "media/apps/01M8KPH2YYHVM269YH98KVQE8Z/pp6c0afd6y8rzjmnx2-lg-db8a6035.webp",
+   "position": 15,
+   "caption": "Splash screen with app branding and floating tiles featuring doctors and medication."
+  },
+  {
+   "file": "media/apps/01M8KPH2YYHVM269YH98KVQE8Z/pp532hs7axyc2323sr-lg-9dba6430.webp",
+   "position": 16,
+   "caption": "Intro screen for weight loss plans with a headline and a continue button."
+  },
+  {
+   "file": "media/apps/01M8KPH2YYHVM269YH98KVQE8Z/pp5hag3zd09rbjq87q-lg-ee70075b.webp",
+   "position": 17,
+   "caption": "Multiple choice question asking for the user's weight loss goal."
+  },
+  {
+   "file": "media/apps/01M8KPH2YYHVM269YH98KVQE8Z/pp8w3877ttep03c1c1-lg-629bf684.webp",
+   "position": 18,
+   "caption": "Informational screen displaying licensed medical providers and consultation overview."
+  },
+  {
+   "file": "media/apps/01M8KPH2YYHVM269YH98KVQE8Z/ppksnfbswqfbr20ac7-lg-96b30e74.webp",
+   "position": 19,
+   "caption": "Step-by-step timeline explaining what happens next in the prescription process."
+  },
+  {
+   "file": "media/apps/01M8KPH2YYHVM269YH98KVQE8Z/ppmz374q0tyzm8c9r0-lg-41f018dc.webp",
+   "position": 20,
+   "caption": "Shipping address entry form with empty input fields."
+  }
+ ]
+}

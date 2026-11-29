@@ -1,0 +1,115 @@
+{
+ "id": "01M4KFYCFZEN88FYBJDK0GK6BE",
+ "slug": "shopify",
+ "name": "Shopify",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "dashboard",
+  "order detail",
+  "chat bot"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/shopify",
+ "screens": [
+  {
+   "file": "media/apps/01M4KFYCFZEN88FYBJDK0GK6BE/ppjj0mv5g08z8v4y23-lg-066f52a1.webp",
+   "position": 1,
+   "caption": "Marketing homepage hero with a product photo, headline and a Start for free button."
+  },
+  {
+   "file": "media/apps/01M4KFYCFZEN88FYBJDK0GK6BE/pp6zwh6w2cae5b3bg1-lg-08a4d1e9.webp",
+   "position": 2,
+   "caption": "Free trial sign-up card with an empty email field, social login buttons and a country selector."
+  },
+  {
+   "file": "media/apps/01M4KFYCFZEN88FYBJDK0GK6BE/ppz7xz9ksncf5ydz6r-lg-61410331.webp",
+   "position": 3,
+   "caption": "Free trial sign-up card with an email address typed in and a Continue with email button."
+  },
+  {
+   "file": "media/apps/01M4KFYCFZEN88FYBJDK0GK6BE/pp26be1vpnpq0gc832-lg-97fab985.webp",
+   "position": 4,
+   "caption": "Sign-up form asking to create a password, with an hCaptcha check and a disabled Create account button."
+  },
+  {
+   "file": "media/apps/01M4KFYCFZEN88FYBJDK0GK6BE/ppz8qg33f9yfx6rjf8-lg-056dec77.webp",
+   "position": 5,
+   "caption": "Password entry with a partly filled strength meter suggesting adding characters or symbols."
+  },
+  {
+   "file": "media/apps/01M4KFYCFZEN88FYBJDK0GK6BE/ppm5r17rjg0865rrqf-lg-28c727cc.webp",
+   "position": 6,
+   "caption": "Password field with the password revealed, a strength bar and an unchecked hCaptcha box."
+  },
+  {
+   "file": "media/apps/01M4KFYCFZEN88FYBJDK0GK6BE/ppz9ywn6bs3vr995pp-lg-c22a3a5e.webp",
+   "position": 7,
+   "caption": "Password field with a full green strength bar confirming a strong password."
+  },
+  {
+   "file": "media/apps/01M4KFYCFZEN88FYBJDK0GK6BE/pp88kvycpa7jg6prs3-lg-4b557689.webp",
+   "position": 8,
+   "caption": "Completed sign-up form with a strong password, checked hCaptcha and an active Create account button."
+  },
+  {
+   "file": "media/apps/01M4KFYCFZEN88FYBJDK0GK6BE/ppd3dycsvdw212nk8w-lg-0ef713f9.webp",
+   "position": 9,
+   "caption": "Trial subscription payment form with Shop Pay and PayPal buttons, card fields and a $1 offer summary."
+  },
+  {
+   "file": "media/apps/01M4KFYCFZEN88FYBJDK0GK6BE/ppkmfacqsh4xqp8hhj-lg-cb283ea4.webp",
+   "position": 10,
+   "caption": "Trial payment form with card number, expiry date and CVV filled in beside a $1 plan summary."
+  },
+  {
+   "file": "media/apps/01M4KFYCFZEN88FYBJDK0GK6BE/ppc6n8dzjv9tph14rk-lg-6a7e14e9.webp",
+   "position": 11,
+   "caption": "Completed card payment form with ZIP code entered and a Subscribe for $1 button."
+  },
+  {
+   "file": "media/apps/01M4KFYCFZEN88FYBJDK0GK6BE/pp6g97cf2b0fw4ntjj-lg-c83419d7.webp",
+   "position": 12,
+   "caption": "Plan picker with three pricing cards for Basic, Grow and Advanced, each with features and a $1 trial price."
+  },
+  {
+   "file": "media/apps/01M4KFYCFZEN88FYBJDK0GK6BE/ppz392pc0pmt7wxfhm-lg-cf36b6ff.webp",
+   "position": 13,
+   "caption": "Upsell card offering a POS Pro add-on free for three months, with a tablet photo and accept or decline buttons."
+  },
+  {
+   "file": "media/apps/01M4KFYCFZEN88FYBJDK0GK6BE/pp4e74zasn56bh3f2y-lg-aac4ab94.webp",
+   "position": 14,
+   "caption": "Store setup form with selectable goal chips and an optional store name field."
+  },
+  {
+   "file": "media/apps/01M4KFYCFZEN88FYBJDK0GK6BE/ppty8wj28sz078jqan-lg-59524971.webp",
+   "position": 15,
+   "caption": "Setup card on a dark background with goal chips to pick and an optional store name field."
+  },
+  {
+   "file": "media/apps/01M4KFYCFZEN88FYBJDK0GK6BE/ppsqfj0fy94yvzxd9e-lg-a3af7509.webp",
+   "position": 16,
+   "caption": "Setup card with selected goal chips and a store name typed into the focused field."
+  },
+  {
+   "file": "media/apps/01M4KFYCFZEN88FYBJDK0GK6BE/ppbf2xr0bncjtq3cew-lg-eb111575.webp",
+   "position": 17,
+   "caption": "Admin dashboard shell with sidebar navigation and a centered \"You're all set!\" message."
+  },
+  {
+   "file": "media/apps/01M4KFYCFZEN88FYBJDK0GK6BE/pp70m1zgt9m6yqpjce-lg-5a9cb844.webp",
+   "position": 18,
+   "caption": "Store admin home with an AI prompt box and setup cards for adding products, theme, payments and shipping."
+  },
+  {
+   "file": "media/apps/01M4KFYCFZEN88FYBJDK0GK6BE/ppq49gyspg6h86trtq-lg-3c92e14f.webp",
+   "position": 19,
+   "caption": "Store admin home showing added product preview, theme card and setup tasks below an AI prompt box."
+  },
+  {
+   "file": "media/apps/01M4KFYCFZEN88FYBJDK0GK6BE/pp9265jchvd3989rrv-lg-83619862.webp",
+   "position": 20,
+   "caption": "Store home with sales stats, greeting, AI prompt box, action chips and illustrated task cards."
+  }
+ ]
+}

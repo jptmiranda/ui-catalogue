@@ -1,0 +1,115 @@
+{
+ "id": "01M88MFSXAEYXT837TADT0EMY3",
+ "slug": "asos",
+ "name": "ASOS",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "product detail",
+  "checkout",
+  "home"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/asos",
+ "screens": [
+  {
+   "file": "media/apps/01M88MFSXAEYXT837TADT0EMY3/ppbhed7gxea7g8vdaa-lg-b8f5447e.webp",
+   "position": 1,
+   "caption": "Dark splash screen displaying the brand logo in the center."
+  },
+  {
+   "file": "media/apps/01M88MFSXAEYXT837TADT0EMY3/ppyzwte90r6r1ce7eh-lg-32903299.webp",
+   "position": 2,
+   "caption": "Minimal white splash screen with the sub-brand logo."
+  },
+  {
+   "file": "media/apps/01M88MFSXAEYXT837TADT0EMY3/pp5hm615hms89kg0tv-lg-cd851647.webp",
+   "position": 3,
+   "caption": "Preference selection for delivery country and gender category."
+  },
+  {
+   "file": "media/apps/01M88MFSXAEYXT837TADT0EMY3/ppcdj5jxdmw48rdgn7-lg-caa1d3eb.webp",
+   "position": 4,
+   "caption": "Privacy and cookie consent prompt with opt-out options."
+  },
+  {
+   "file": "media/apps/01M88MFSXAEYXT837TADT0EMY3/ppwn7b66c9pw7jndxv-lg-389da523.webp",
+   "position": 5,
+   "caption": "App tracking permission pre-prompt explaining personalization perks."
+  },
+  {
+   "file": "media/apps/01M88MFSXAEYXT837TADT0EMY3/pp8ej0wfda75vp1av7-lg-d9c23f22.webp",
+   "position": 6,
+   "caption": "Shopping home feed with promotional banners and search bar."
+  },
+  {
+   "file": "media/apps/01M88MFSXAEYXT837TADT0EMY3/ppqxyssnkrfsf2fyst-lg-96428321.webp",
+   "position": 7,
+   "caption": "Guest account screen with a winking avatar and sign in buttons."
+  },
+  {
+   "file": "media/apps/01M88MFSXAEYXT837TADT0EMY3/ppnvrvh277t39g20s0-lg-b7db901b.webp",
+   "position": 8,
+   "caption": "Webview login and signup page with an email field and social log in options."
+  },
+  {
+   "file": "media/apps/01M88MFSXAEYXT837TADT0EMY3/ppa8pxxmnf8kfp5t11-lg-f18213df.webp",
+   "position": 9,
+   "caption": "Email input field with social sign-in options for Google, Facebook, and Apple."
+  },
+  {
+   "file": "media/apps/01M88MFSXAEYXT837TADT0EMY3/ppc2nd83mawan4b3aw-lg-c10ffbaa.webp",
+   "position": 10,
+   "caption": "Registration form with input fields for name, password, and birthdate."
+  },
+  {
+   "file": "media/apps/01M88MFSXAEYXT837TADT0EMY3/ppa5bbzxvb6p32q5kz-lg-b47c6c8c.webp",
+   "position": 11,
+   "caption": "Completed account registration form with filled name and password fields."
+  },
+  {
+   "file": "media/apps/01M88MFSXAEYXT837TADT0EMY3/ppjfdmete32yb73pm7-lg-6814f626.webp",
+   "position": 12,
+   "caption": "Preferences selection with birthday pickers, gender radio buttons, and marketing checkbox."
+  },
+  {
+   "file": "media/apps/01M88MFSXAEYXT837TADT0EMY3/pp90b9823qmf8ka1xw-lg-cf3a94bb.webp",
+   "position": 13,
+   "caption": "Dropdown menu overlay showing day selections for birthdate entry."
+  },
+  {
+   "file": "media/apps/01M88MFSXAEYXT837TADT0EMY3/pptybdxy2sb3rm7s0q-lg-7d8d31a1.webp",
+   "position": 14,
+   "caption": "Filled sign-up form with selected birthdate, fashion preferences, and submit button."
+  },
+  {
+   "file": "media/apps/01M88MFSXAEYXT837TADT0EMY3/pp2z1071zkvq7xfk35-lg-7d9631d2.webp",
+   "position": 15,
+   "caption": "Full-page loading indicator with a circular branded animation overlaying the screen."
+  },
+  {
+   "file": "media/apps/01M88MFSXAEYXT837TADT0EMY3/pp1x6epyzs9pqwfa20-lg-681ea48c.webp",
+   "position": 16,
+   "caption": "My Account profile screen featuring user avatar, loyalty program promo banner, and list links."
+  },
+  {
+   "file": "media/apps/01M88MFSXAEYXT837TADT0EMY3/ppzq0pmadwq0jy2qxe-lg-f109d2f4.webp",
+   "position": 17,
+   "caption": "Fashion retail home feed with promotional discount banner, featured brand campaign, and floating tab bar."
+  },
+  {
+   "file": "media/apps/01M88MFSXAEYXT837TADT0EMY3/ppxfe8961kd9ma7mq9-lg-f216713b.webp",
+   "position": 18,
+   "caption": "Personalized feed empty state with a hanger icon and a button prompt to browse recommendations."
+  },
+  {
+   "file": "media/apps/01M88MFSXAEYXT837TADT0EMY3/pp6f543bymrjvg8bys-lg-d0e38900.webp",
+   "position": 19,
+   "caption": "Trending fashion styles page showcasing a hero model image and thumbnail gallery of curated items."
+  },
+  {
+   "file": "media/apps/01M88MFSXAEYXT837TADT0EMY3/ppf0epsrmzf27em206-lg-820b28f7.webp",
+   "position": 20,
+   "caption": "Fashion discovery home feed featuring curated trend edits in a photo grid layout."
+  }
+ ]
+}

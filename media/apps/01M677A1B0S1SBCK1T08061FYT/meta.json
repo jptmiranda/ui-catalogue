@@ -1,0 +1,115 @@
+{
+ "id": "01M677A1B0S1SBCK1T08061FYT",
+ "slug": "bump-6fbw",
+ "name": "Bump",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "map",
+  "chat detail",
+  "home"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/bump-6fbw",
+ "screens": [
+  {
+   "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppjyd9s5gfkebh4331-lg-c028d9fc.webp",
+   "position": 1,
+   "caption": "App splash screen showing a colorful 3D logo centered on a vibrant blue background."
+  },
+  {
+   "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppjpmmh1dh1fvdf1s1-lg-204e72dd.webp",
+   "position": 2,
+   "caption": "Introductory screen featuring the app logo over vibrant layered graphics and photos of friends."
+  },
+  {
+   "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppmepneaqmj08wvqtz-lg-0cf896ce.webp",
+   "position": 3,
+   "caption": "Welcome screen displaying an interactive map preview with friend avatars and a get started button."
+  },
+  {
+   "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppyy27htm2tspp7srj-lg-2c6d417a.webp",
+   "position": 4,
+   "caption": "Name entry step prompting for first and last name with an open keyboard."
+  },
+  {
+   "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp0qtx4ys51gr3qazs-lg-5ecafa7e.webp",
+   "position": 5,
+   "caption": "Name entry field populated with user name and active software keyboard."
+  },
+  {
+   "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppvc3djqy7s690ahm3-lg-3622df24.webp",
+   "position": 6,
+   "caption": "Phone number input screen with a numeric keypad for account registration."
+  },
+  {
+   "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp1b12n09ycc5deszv-lg-3824d7f0.webp",
+   "position": 7,
+   "caption": "Phone number entry step with populated number and an active Continue button."
+  },
+  {
+   "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppsahstavw7c46bqxz-lg-e1f05acf.webp",
+   "position": 8,
+   "caption": "Verification loading screen with a 3D thumbs-up illustration confirming identity."
+  },
+  {
+   "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pptj3nj7mja08fzdfa-lg-25ef90ea.webp",
+   "position": 9,
+   "caption": "Empty four-digit verification code input fields above a numeric keypad."
+  },
+  {
+   "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppt3c6z8bp4g2rmkkd-lg-7d4fe0f5.webp",
+   "position": 10,
+   "caption": "Verification code input in progress with three entered blue digit cards and an active cursor."
+  },
+  {
+   "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp19s1xd64hybhqww2-lg-8d84b65a.webp",
+   "position": 11,
+   "caption": "Completed four-digit verification code displayed in rounded blue blocks."
+  },
+  {
+   "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp3wev0mmef2ss5hw0-lg-08c291e1.webp",
+   "position": 12,
+   "caption": "Minimalist transition screen displaying a text headline about using the app with friends."
+  },
+  {
+   "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppd41jm9kakxbt72ar-lg-92dc1602.webp",
+   "position": 13,
+   "caption": "System share sheet overlay prompting to invite a favorite group chat."
+  },
+  {
+   "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppqgb9p1t8gd9z6s2b-lg-6f7f0f46.webp",
+   "position": 14,
+   "caption": "Alphabetical country code picker list with a search bar."
+  },
+  {
+   "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppaczf6rg59xvf2p4a-lg-aa7fef5a.webp",
+   "position": 15,
+   "caption": "Prompt to copy an invite link with a link button and continue button."
+  },
+  {
+   "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp6bqd29swyf8p8bdy-lg-19ee0ed1.webp",
+   "position": 16,
+   "caption": "Share sheet displayed after copying the profile invite link."
+  },
+  {
+   "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp0hm1q2d899kpqv9x-lg-b520cd39.webp",
+   "position": 17,
+   "caption": "Prompt to copy an invite link with a link button and continue button."
+  },
+  {
+   "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pphzt26688q6ktcap2-lg-e686564a.webp",
+   "position": 18,
+   "caption": "Contacts permission screen featuring a toggle switch to enable access."
+  },
+  {
+   "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pps8a6y8ft5ngq6f0k-lg-850db984.webp",
+   "position": 19,
+   "caption": "System alert requesting contacts access with drawn arrows pointing to continue."
+  },
+  {
+   "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp249r1w9cbz5vvk0h-lg-958758bb.webp",
+   "position": 20,
+   "caption": "Contacts permission screen showing an error state prompting to fix access."
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "id": "01M6E54N1Z9F8F8S0VT0F52NW2",
+ "slug": "stripe-web",
+ "name": "Stripe",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "billing",
+  "dashboard",
+  "account setup"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/stripe-web",
+ "screens": [
+  {
+   "file": "media/apps/01M6E54N1Z9F8F8S0VT0F52NW2/ppsaxkhzgxbn9tx7ph-lg-ed974fbc.webp",
+   "position": 1,
+   "caption": "Landing page with financial infrastructure headline, email signup input, and product preview cards."
+  },
+  {
+   "file": "media/apps/01M6E54N1Z9F8F8S0VT0F52NW2/ppp600w004q602xw8b-lg-ae85ff2f.webp",
+   "position": 2,
+   "caption": "Landing page with an email address entered into the get started field."
+  },
+  {
+   "file": "media/apps/01M6E54N1Z9F8F8S0VT0F52NW2/ppnn6szavkr22j5fnq-lg-1a267b48.webp",
+   "position": 3,
+   "caption": "Account registration form with text fields for email, full name, password, and country selection."
+  },
+  {
+   "file": "media/apps/01M6E54N1Z9F8F8S0VT0F52NW2/pptey7bn6r63dkth5y-lg-16be6d5d.webp",
+   "position": 4,
+   "caption": "Filled account creation form showing user information and a password strength meter."
+  },
+  {
+   "file": "media/apps/01M6E54N1Z9F8F8S0VT0F52NW2/ppy3ztsthhfg151sst-lg-ae13bd71.webp",
+   "position": 5,
+   "caption": "Email verification prompt card asking the user to check their inbox to continue."
+  },
+  {
+   "file": "media/apps/01M6E54N1Z9F8F8S0VT0F52NW2/ppvbdhwcpcsv4tq8ab-lg-da393690.webp",
+   "position": 6,
+   "caption": "Get started choice card offering options to add business details or explore features."
+  },
+  {
+   "file": "media/apps/01M6E54N1Z9F8F8S0VT0F52NW2/ppnp2ax3nd4y64bzmz-lg-3a3ae3cc.webp",
+   "position": 7,
+   "caption": "Test mode dashboard with navigation sidebar, activation banner, and getting started guide cards."
+  },
+  {
+   "file": "media/apps/01M6E54N1Z9F8F8S0VT0F52NW2/ppp0k0xyhda980jqvr-lg-0ee7fd39.webp",
+   "position": 8,
+   "caption": "Selection for business location and type of business with a step progress list on the left."
+  },
+  {
+   "file": "media/apps/01M6E54N1Z9F8F8S0VT0F52NW2/ppxxfj06p0jbzxzmbr-lg-a23acbb2.webp",
+   "position": 9,
+   "caption": "Bank account details form for payouts with payout schedule options and a sidebar stepper."
+  },
+  {
+   "file": "media/apps/01M6E54N1Z9F8F8S0VT0F52NW2/ppta3y6mcrwnzdy6hz-lg-11a7a8f2.webp",
+   "position": 10,
+   "caption": "Open bank selection dropdown menu with an integrated search field and bank options."
+  },
+  {
+   "file": "media/apps/01M6E54N1Z9F8F8S0VT0F52NW2/ppt4pvt2db0hs5bb8v-lg-9dbebd52.webp",
+   "position": 11,
+   "caption": "Filtered bank dropdown list showing search results for cimb."
+  },
+  {
+   "file": "media/apps/01M6E54N1Z9F8F8S0VT0F52NW2/ppe6qzzvgdrbxqg424-lg-3a95996d.webp",
+   "position": 12,
+   "caption": "Completed payout account form with CIMB Bank selected and account numbers filled in."
+  },
+  {
+   "file": "media/apps/01M6E54N1Z9F8F8S0VT0F52NW2/pp21nbzdxysydwkv1f-lg-30773d90.webp",
+   "position": 13,
+   "caption": "Bank payout configuration form with CIMB Bank chosen and blank account number fields."
+  },
+  {
+   "file": "media/apps/01M6E54N1Z9F8F8S0VT0F52NW2/ppf32vap1na19haghd-lg-59519b81.webp",
+   "position": 14,
+   "caption": "Payout bank form with CIMB Bank selected and manual payout schedule option chosen."
+  },
+  {
+   "file": "media/apps/01M6E54N1Z9F8F8S0VT0F52NW2/ppzgg6s26vr436axft-lg-35eb03f5.webp",
+   "position": 15,
+   "caption": "Two-step authentication setup screen offering authenticator app, security key, and passkey options."
+  },
+  {
+   "file": "media/apps/01M6E54N1Z9F8F8S0VT0F52NW2/ppmkeqrsbde2geq6vf-lg-76af16e9.webp",
+   "position": 16,
+   "caption": "Modal dialog with a QR code to scan using an authenticator app for two-step authentication."
+  },
+  {
+   "file": "media/apps/01M6E54N1Z9F8F8S0VT0F52NW2/ppw3pcqkapegq63w8e-lg-bb19c713.webp",
+   "position": 17,
+   "caption": "Modal dialog prompting for a six-digit authentication code with empty input boxes."
+  },
+  {
+   "file": "media/apps/01M6E54N1Z9F8F8S0VT0F52NW2/ppr28pzf6nxn9jsg1v-lg-5ed4cc00.webp",
+   "position": 18,
+   "caption": "Modal dialog with a six-digit verification code entered into input boxes."
+  },
+  {
+   "file": "media/apps/01M6E54N1Z9F8F8S0VT0F52NW2/pppvsvrrjp4036mz8p-lg-349d719a.webp",
+   "position": 19,
+   "caption": "Modal dialog displaying an emergency backup code with copy and download options."
+  },
+  {
+   "file": "media/apps/01M6E54N1Z9F8F8S0VT0F52NW2/pp4dvznsfrmgd585t4-lg-9cdb90f7.webp",
+   "position": 20,
+   "caption": "Confirmation dialog confirming that an authenticator app has been successfully added."
+  }
+ ]
+}

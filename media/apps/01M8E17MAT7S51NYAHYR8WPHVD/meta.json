@@ -1,0 +1,115 @@
+{
+ "id": "01M8E17MAT7S51NYAHYR8WPHVD",
+ "slug": "indrive",
+ "name": "inDrive",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "order detail",
+  "map",
+  "account setup"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/indrive",
+ "screens": [
+  {
+   "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp6rnt5fytnajxkgmg-lg-087a8ce5.webp",
+   "position": 1,
+   "caption": "Welcome screen introducing ride deals with sign-in buttons for phone and passkey."
+  },
+  {
+   "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppczr5d5cj1rpshvq3-lg-6e06eaba.webp",
+   "position": 2,
+   "caption": "Safety feature highlight screen with options to continue using phone or passkey."
+  },
+  {
+   "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppbcykeyyfqnyjbfp8-lg-916d8728.webp",
+   "position": 3,
+   "caption": "Phone number input screen with a country code selector and numeric keypad."
+  },
+  {
+   "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppne5gg2x0sra1t1xb-lg-f2ff9637.webp",
+   "position": 4,
+   "caption": "Bottom sheet offering verification code delivery via WhatsApp or SMS."
+  },
+  {
+   "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppg2bychg81rc6a7n0-lg-916ccaac.webp",
+   "position": 5,
+   "caption": "One-time code verification screen displaying entered digits and keypad."
+  },
+  {
+   "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppztyg26182xbnkgb1-lg-ddc98792.webp",
+   "position": 6,
+   "caption": "Brand splash screen with Spanish slogan and logo over a lime green background."
+  },
+  {
+   "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppkh7kncfdvm24pwh3-lg-2aa753cf.webp",
+   "position": 7,
+   "caption": "Loading screen with a brand slogan, logo, and a circular progress spinner."
+  },
+  {
+   "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp8rkhkhsbtbrh3hc2-lg-6646c658.webp",
+   "position": 8,
+   "caption": "Location prompt asking to confirm current city with map pin illustration."
+  },
+  {
+   "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppyhzywqptdr24mq53-lg-39d91e8f.webp",
+   "position": 9,
+   "caption": "Role selection screen asking if the user is a passenger or a driver with an illustration."
+  },
+  {
+   "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppz4kk9jk0438s0bhg-lg-f3a00a0e.webp",
+   "position": 10,
+   "caption": "Welcome form field asking for user's name with an on-screen keyboard."
+  },
+  {
+   "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppvyd6kan75tkj8wk3-lg-8ed67d9e.webp",
+   "position": 11,
+   "caption": "Loading skeleton state displaying placeholder shapes over a map backdrop."
+  },
+  {
+   "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppz9esg1pkx3jtffys-lg-4dd44a31.webp",
+   "position": 12,
+   "caption": "Map home screen showing pickup location and available ride service cards."
+  },
+  {
+   "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp47efdnjt39h9b2cm-lg-9de37305.webp",
+   "position": 13,
+   "caption": "Expanded bottom sheet displaying destination input and transportation options."
+  },
+  {
+   "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppq3ya45fp4rfc6kas-lg-b862da66.webp",
+   "position": 14,
+   "caption": "Destination search input with autocomplete address suggestions and an active keyboard."
+  },
+  {
+   "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppwyty81br0bq68t0e-lg-8cc0f7e1.webp",
+   "position": 15,
+   "caption": "Ride selection screen with route map, vehicle options, fare stepper, and find driver button."
+  },
+  {
+   "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppawxj4brj5q9grxn1-lg-de2aada1.webp",
+   "position": 16,
+   "caption": "Driver search screen with fare status, countdown timer, and fare adjustment buttons."
+  },
+  {
+   "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppzr55x9a9zm47px10-lg-70b41941.webp",
+   "position": 17,
+   "caption": "Map showing nearby drivers with a bottom sheet prompt to raise the ride fare."
+  },
+  {
+   "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppq4vx66be6qwwc5v5-lg-eae9861e.webp",
+   "position": 18,
+   "caption": "Driver offer cards over map displaying vehicle details, prices, and accept buttons."
+  },
+  {
+   "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp36rqv9h43m74jb52-lg-d9f0a449.webp",
+   "position": 19,
+   "caption": "Driver offer cards matching user fare with accept or decline options and a timer."
+  },
+  {
+   "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppx1fk9ppw21x6y4pg-lg-7b069439.webp",
+   "position": 20,
+   "caption": "Driver arrival card displaying estimated arrival time, car model, and contact button."
+  }
+ ]
+}

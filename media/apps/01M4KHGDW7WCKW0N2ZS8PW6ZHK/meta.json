@@ -1,0 +1,115 @@
+{
+ "id": "01M4KHGDW7WCKW0N2ZS8PW6ZHK",
+ "slug": "google-gemini-j8k7",
+ "name": "Google Gemini",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "chat bot",
+  "home",
+  "login"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/google-gemini-j8k7",
+ "screens": [
+  {
+   "file": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppvcfw2x6wx5281dq2-lg-93643d8b.webp",
+   "position": 1,
+   "caption": "Gemini landing page featuring an AI prompt text box, quick prompt chips, and a top navigation bar."
+  },
+  {
+   "file": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppjhz8f2befrvb4r7d-lg-1e9c6269.webp",
+   "position": 2,
+   "caption": "Google account sign-in card with an email or phone text field."
+  },
+  {
+   "file": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pph42es5eq74gsdtj9-lg-f6571d74.webp",
+   "position": 3,
+   "caption": "Google account sign-in card with an email address typed into the input field."
+  },
+  {
+   "file": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp27jk2zcfdzaqk149-lg-a83197bb.webp",
+   "position": 4,
+   "caption": "Google account sign-in card with a horizontal progress loading bar across the top."
+  },
+  {
+   "file": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp8gsmywd6smbvzpsy-lg-0d01e4f4.webp",
+   "position": 5,
+   "caption": "Google password entry card displaying the user account greeting and an empty password field."
+  },
+  {
+   "file": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp68kcwjbmdym664hc-lg-65a36872.webp",
+   "position": 6,
+   "caption": "Google password entry card with masked characters typed into the password input field."
+  },
+  {
+   "file": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppe72m3y9b9fv4gk61-lg-6f55b098.webp",
+   "position": 7,
+   "caption": "Google password entry card showing the revealed password with the show password checkbox selected."
+  },
+  {
+   "file": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp25fjxr39wsf8j879-lg-1e4b96f8.webp",
+   "position": 8,
+   "caption": "Google password entry card with a full masked password entered."
+  },
+  {
+   "file": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppm00mf0z52ss711ve-lg-b21cf1f0.webp",
+   "position": 9,
+   "caption": "Two-step verification screen showing a number to tap on a mobile device to confirm sign-in."
+  },
+  {
+   "file": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppkq9hga8t1gkasgqc-lg-7181e6ee.webp",
+   "position": 10,
+   "caption": "AI chat assistant home page with a central prompt input bar greeting the user."
+  },
+  {
+   "file": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppa90ft5403w0aexxa-lg-6c49b5b4.webp",
+   "position": 11,
+   "caption": "Centered prompt input bar with typed text and send button on an empty canvas."
+  },
+  {
+   "file": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppt0qkd0j7znm6nrkp-lg-c91ced5c.webp",
+   "position": 12,
+   "caption": "Dropdown menu displaying upload options and generative tools below the prompt bar."
+  },
+  {
+   "file": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppasxjx51jbfv86yme-lg-3065c5eb.webp",
+   "position": 13,
+   "caption": "Prompt input card displaying an attached thumbnail image and text prompt."
+  },
+  {
+   "file": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp5npscq710y34y27j-lg-fcd7d607.webp",
+   "position": 14,
+   "caption": "Expanded prompt card with attached image and active send button."
+  },
+  {
+   "file": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppbj0mgvdb40zekpf6-lg-2730b570.webp",
+   "position": 15,
+   "caption": "Chat feed showing user prompt and a placeholder loading indicator for image generation."
+  },
+  {
+   "file": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp5w88mvz4s7vcb7dq-lg-b86c34d6.webp",
+   "position": 16,
+   "caption": "Chat view rendering an AI-generated festive illustration response."
+  },
+  {
+   "file": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp3xk29xd1vabn7s4m-lg-555c6e99.webp",
+   "position": 17,
+   "caption": "Detailed view of the generated illustration with action buttons below."
+  },
+  {
+   "file": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pppdj442nvvscdgfk1-lg-1c6d4700.webp",
+   "position": 18,
+   "caption": "Chat feed showing a stopped response status message."
+  },
+  {
+   "file": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pphapabcapr998w98g-lg-d6e294a7.webp",
+   "position": 19,
+   "caption": "Image markup editor showing sketch tool options and a color selection palette."
+  },
+  {
+   "file": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppc06vswgfk6xgcp5k-lg-28cd98ee.webp",
+   "position": 20,
+   "caption": "Image editor with drawing tools and a brush size selector active over an illustration."
+  }
+ ]
+}

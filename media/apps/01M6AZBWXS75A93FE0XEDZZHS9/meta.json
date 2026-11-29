@@ -1,0 +1,115 @@
+{
+ "id": "01M6AZBWXS75A93FE0XEDZZHS9",
+ "slug": "quicken",
+ "name": "Quicken",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "dashboard",
+  "charts",
+  "verification"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/quicken",
+ "screens": [
+  {
+   "file": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp7fv1gyjkdv4m6tah-lg-84ba2a5a.webp",
+   "position": 1,
+   "caption": "Marketing landing page with a net worth phone mockup and two plan cards offering free 7-day trials."
+  },
+  {
+   "file": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pphcaxyqhr9495f7dy-lg-5ada9f1f.webp",
+   "position": 2,
+   "caption": "Empty account creation form for name and email beside an order summary with a discounted subscription."
+  },
+  {
+   "file": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp93xsa2e0xf7sa96n-lg-58b5d205.webp",
+   "position": 3,
+   "caption": "Account creation form filled with first name, last name and email next to a subscription order summary."
+  },
+  {
+   "file": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppjpbv6zdzm3dhcrqg-lg-81dbe78b.webp",
+   "position": 4,
+   "caption": "Sign-up step asking for email, mobile phone and password with an order summary panel on the left."
+  },
+  {
+   "file": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp9m7g811q35r30day-lg-020bcd5f.webp",
+   "position": 5,
+   "caption": "Filled sign-up form with email, phone and masked password plus a show-password toggle."
+  },
+  {
+   "file": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppxttj7z0qyz4cyyqq-lg-d39c715d.webp",
+   "position": 6,
+   "caption": "Email verification step with an empty 6-digit code field showing a red validation error."
+  },
+  {
+   "file": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppaxyy7tx9ptmd796m-lg-eaef566c.webp",
+   "position": 7,
+   "caption": "Email verification step with a 6-digit code entered and a submit button beside an order summary."
+  },
+  {
+   "file": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppfqr64pdzg8aawyqx-lg-35ca8511.webp",
+   "position": 8,
+   "caption": "Secure checkout with card or PayPal toggle, card form, order summary and an add-on upsell."
+  },
+  {
+   "file": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppqhnrzy6ny5nr13ke-lg-6a88a67d.webp",
+   "position": 9,
+   "caption": "Checkout page with order summary, Credit/Debit or PayPal payment toggle and a Confirm order button."
+  },
+  {
+   "file": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppw6mks3w7dsmd1dcw-lg-ee7b45fa.webp",
+   "position": 10,
+   "caption": "Empty finance dashboard with account categories, net worth prompt and empty transaction and bill widgets."
+  },
+  {
+   "file": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppqyw2qxbm4zx1q981-lg-c19b5788.webp",
+   "position": 11,
+   "caption": "Finance dashboard with account tree, net worth area chart, recent transactions and upcoming bills cards."
+  },
+  {
+   "file": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppqj392v42cznc9sf0-lg-13d44504.webp",
+   "position": 12,
+   "caption": "Dashboard widgets with income and spending bar charts, spending category donut chart and recurring prompt."
+  },
+  {
+   "file": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppcmfpwbns5gnd6nnh-lg-fdee2be1.webp",
+   "position": 13,
+   "caption": "Dashboard section with spending plan donut, planned spend budgets and savings goal progress cards."
+  },
+  {
+   "file": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppbx75f7dfx38qdzv5-lg-cdff5006.webp",
+   "position": 14,
+   "caption": "Dashboard with spending watchlist cards, top stock holdings list and investments line chart."
+  },
+  {
+   "file": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp94wx3pwrgs4pbwmh-lg-6a10ce60.webp",
+   "position": 15,
+   "caption": "Dashboard bottom with holdings, investments chart, achievement badges with streak progress and credit score."
+  },
+  {
+   "file": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppbaa55h5e21jdzneb-lg-d6d23eca.webp",
+   "position": 16,
+   "caption": "Add account dialog with institution search, a grid of popular bank logos and manual account options."
+  },
+  {
+   "file": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppx7vadbp8hqxjzgm3-lg-6c776ce5.webp",
+   "position": 17,
+   "caption": "Add manual account dialog with an empty account type dropdown and a disabled Continue button."
+  },
+  {
+   "file": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pppkcn61wgcabnrsde-lg-ffabf61a.webp",
+   "position": 18,
+   "caption": "Add manual account dialog with an open account type menu listing banking, credit, investments and more."
+  },
+  {
+   "file": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp17z093h8ne74e7r5-lg-f0663962.webp",
+   "position": 19,
+   "caption": "Nested dropdown submenu showing banking account types like checking, savings and money market."
+  },
+  {
+   "file": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp69az0t3hf3nxwf03-lg-b7f6ce85.webp",
+   "position": 20,
+   "caption": "Manual account form with savings type selected and empty name, opening balance and date fields."
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "id": "01M6776PNTHA0ZV7GN7D0DQ3ZW",
+ "slug": "oura",
+ "name": "Oura",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "dashboard",
+  "charts",
+  "progress"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/oura",
+ "screens": [
+  {
+   "file": "media/apps/01M6776PNTHA0ZV7GN7D0DQ3ZW/pp6dmyw7d5by9cmf4d-lg-12dc3972.webp",
+   "position": 1,
+   "caption": "App splash screen with a white ring logo centered on a dark background."
+  },
+  {
+   "file": "media/apps/01M6776PNTHA0ZV7GN7D0DQ3ZW/ppkeg65yr4at8dkr4h-lg-c610dbac.webp",
+   "position": 2,
+   "caption": "Welcome screen with a photo of a person wearing a smart ring and buttons to get started."
+  },
+  {
+   "file": "media/apps/01M6776PNTHA0ZV7GN7D0DQ3ZW/ppfj5at5a5rz9hb604-lg-91614042.webp",
+   "position": 3,
+   "caption": "Email input form for existing members to sign in or new users to create an account."
+  },
+  {
+   "file": "media/apps/01M6776PNTHA0ZV7GN7D0DQ3ZW/ppg5jkf5syaw1wvr0m-lg-85e30fc0.webp",
+   "position": 4,
+   "caption": "Email input step with an entered address and an enabled continue button."
+  },
+  {
+   "file": "media/apps/01M6776PNTHA0ZV7GN7D0DQ3ZW/ppaf7c3vyk4b6bhcky-lg-00e5b59c.webp",
+   "position": 5,
+   "caption": "Email confirmation screen to verify the address before creating a new account."
+  },
+  {
+   "file": "media/apps/01M6776PNTHA0ZV7GN7D0DQ3ZW/pp742nsjedsebqvjqy-lg-c2aceeae.webp",
+   "position": 6,
+   "caption": "Terms of use and privacy policy agreement screen with toggle switches and a disabled continue button."
+  },
+  {
+   "file": "media/apps/01M6776PNTHA0ZV7GN7D0DQ3ZW/pp4p28mzejr6kek3mr-lg-969fd3ec.webp",
+   "position": 7,
+   "caption": "Terms of use agreement screen with the required policy toggle switched on and continue active."
+  },
+  {
+   "file": "media/apps/01M6776PNTHA0ZV7GN7D0DQ3ZW/ppskz3j3nd43fcrm88-lg-56bfa3cf.webp",
+   "position": 8,
+   "caption": "Hardware setup screen instructing the user to place their smart ring on its charger to connect."
+  },
+  {
+   "file": "media/apps/01M6776PNTHA0ZV7GN7D0DQ3ZW/ppj7x30eymxjcv33r7-lg-6dc09652.webp",
+   "position": 9,
+   "caption": "Searching indicator showing a smart ring resting on its charger dock."
+  },
+  {
+   "file": "media/apps/01M6776PNTHA0ZV7GN7D0DQ3ZW/pp3qpzrr13d12m6zz1-lg-8cf03909.webp",
+   "position": 10,
+   "caption": "Troubleshooting checklist with suggestions to resolve ring connection issues."
+  },
+  {
+   "file": "media/apps/01M6776PNTHA0ZV7GN7D0DQ3ZW/ppvgyhz7tcrmmx2bgt-lg-cc823dae.webp",
+   "position": 11,
+   "caption": "Detected ring preview with model name, color, size, and a connect button."
+  },
+  {
+   "file": "media/apps/01M6776PNTHA0ZV7GN7D0DQ3ZW/pp8tzqmscw5rpmz5tr-lg-ed72db27.webp",
+   "position": 12,
+   "caption": "System Bluetooth pairing request alert displayed over the pairing screen."
+  },
+  {
+   "file": "media/apps/01M6776PNTHA0ZV7GN7D0DQ3ZW/ppxyyzxa0p5k95zvbf-lg-01d46489.webp",
+   "position": 13,
+   "caption": "Device selection screen listing a discovered ring with an option to select it."
+  },
+  {
+   "file": "media/apps/01M6776PNTHA0ZV7GN7D0DQ3ZW/ppyn5tzqv0v0aexr6s-lg-64733a6b.webp",
+   "position": 14,
+   "caption": "Prompt to send a membership setup link to the user's email address."
+  },
+  {
+   "file": "media/apps/01M6776PNTHA0ZV7GN7D0DQ3ZW/ppakw6kqrvc93rwxe5-lg-e8d49db3.webp",
+   "position": 15,
+   "caption": "Instructions to check email for a membership setup link."
+  },
+  {
+   "file": "media/apps/01M6776PNTHA0ZV7GN7D0DQ3ZW/pper6pznj0fyqbs6jd-lg-b1cfb68e.webp",
+   "position": 16,
+   "caption": "Step 1 of membership setup with billing address input fields."
+  },
+  {
+   "file": "media/apps/01M6776PNTHA0ZV7GN7D0DQ3ZW/ppgs5fyqx7a4zdqshn-lg-519f3af2.webp",
+   "position": 17,
+   "caption": "Postal code input and shipping address toggle matching billing address."
+  },
+  {
+   "file": "media/apps/01M6776PNTHA0ZV7GN7D0DQ3ZW/ppt8w78pn4pkny0zt0-lg-b9a20dc3.webp",
+   "position": 18,
+   "caption": "Plan selection screen showing annual and monthly membership options."
+  },
+  {
+   "file": "media/apps/01M6776PNTHA0ZV7GN7D0DQ3ZW/pprc980z7yy9t8ge08-lg-66093441.webp",
+   "position": 19,
+   "caption": "Membership renewal terms and timeline details above a next button."
+  },
+  {
+   "file": "media/apps/01M6776PNTHA0ZV7GN7D0DQ3ZW/ppf12g38yx7jqkmtrr-lg-754e9e56.webp",
+   "position": 20,
+   "caption": "Confirmation screen stating membership setup is complete."
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "id": "01M6E4RSAVM6Y9SK77Y3DDSTHG",
+ "slug": "clickup-web",
+ "name": "ClickUp",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "chat bot",
+  "dashboard",
+  "chat detail"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/clickup-web",
+ "screens": [
+  {
+   "file": "media/apps/01M6E4RSAVM6Y9SK77Y3DDSTHG/pp5e5fckveqqxt7kk0-lg-93371e6f.webp",
+   "position": 1,
+   "caption": "Marketing landing page with a bold headline, gradient CTA button and a workspace feature picker grid."
+  },
+  {
+   "file": "media/apps/01M6E4RSAVM6Y9SK77Y3DDSTHG/pp9cp5zqhkg5sgs0qd-lg-43aebff2.webp",
+   "position": 2,
+   "caption": "Sign-up dialog asking for a work email over a blurred workspace background."
+  },
+  {
+   "file": "media/apps/01M6E4RSAVM6Y9SK77Y3DDSTHG/ppgb3367j80vz6t646-lg-76912977.webp",
+   "position": 3,
+   "caption": "Sign-up dialog with an email entered and a tip explaining why a work email helps coworkers join."
+  },
+  {
+   "file": "media/apps/01M6E4RSAVM6Y9SK77Y3DDSTHG/ppeb15g4eb5b45pj7q-lg-9fd20640.webp",
+   "position": 4,
+   "caption": "Sign-up form card with Google sign-in, name, email and password fields on a purple gradient backdrop."
+  },
+  {
+   "file": "media/apps/01M6E4RSAVM6Y9SK77Y3DDSTHG/pphqdpqjc93cp9vha3-lg-cd7b3297.webp",
+   "position": 5,
+   "caption": "Sign-up form showing a password validation error asking for a number or special character."
+  },
+  {
+   "file": "media/apps/01M6E4RSAVM6Y9SK77Y3DDSTHG/ppejbyxr4vt5n0aevk-lg-666f1ba6.webp",
+   "position": 6,
+   "caption": "Sign-up form with the password revealed and a validation error under the field."
+  },
+  {
+   "file": "media/apps/01M6E4RSAVM6Y9SK77Y3DDSTHG/pp6m8axfsesffa3sh8-lg-1b18c37d.webp",
+   "position": 7,
+   "caption": "Completed sign-up form with name, email and a valid masked password ready to submit."
+  },
+  {
+   "file": "media/apps/01M6E4RSAVM6Y9SK77Y3DDSTHG/pp3n0a32jtwprkssxm-lg-1741745f.webp",
+   "position": 8,
+   "caption": "Account verification card with an envelope drawing and four boxes for the emailed confirmation code."
+  },
+  {
+   "file": "media/apps/01M6E4RSAVM6Y9SK77Y3DDSTHG/pp3bgf3xdjjdgv1zm5-lg-1833f9e2.webp",
+   "position": 9,
+   "caption": "Email verification card with an envelope illustration, four-digit code boxes and a loading button."
+  },
+  {
+   "file": "media/apps/01M6E4RSAVM6Y9SK77Y3DDSTHG/ppasvq3cmhd8gk2m2t-lg-830bcb51.webp",
+   "position": 10,
+   "caption": "Onboarding modal asking whether the product is for work, personal or school use, with a progress bar."
+  },
+  {
+   "file": "media/apps/01M6E4RSAVM6Y9SK77Y3DDSTHG/ppwj11echa7r5jjr3n-lg-0ddaf8ee.webp",
+   "position": 11,
+   "caption": "Onboarding modal asking how the user heard about the product, with source choice chips."
+  },
+  {
+   "file": "media/apps/01M6E4RSAVM6Y9SK77Y3DDSTHG/ppc3jr8pbnp2smcvd2-lg-8b2cf1ba.webp",
+   "position": 12,
+   "caption": "Onboarding modal for inviting people to the workspace by email, with a tip and progress bar."
+  },
+  {
+   "file": "media/apps/01M6E4RSAVM6Y9SK77Y3DDSTHG/ppwjmy9xzxqf1zj2n3-lg-b2eb92a7.webp",
+   "position": 13,
+   "caption": "Workspace invite modal with an email entered, a press-enter hint and an active Invite button."
+  },
+  {
+   "file": "media/apps/01M6E4RSAVM6Y9SK77Y3DDSTHG/pprnc3m1gsnfzxa6pn-lg-83dbe1df.webp",
+   "position": 14,
+   "caption": "Onboarding modal asking which tools the user uses, with a grid of app options with radio circles."
+  },
+  {
+   "file": "media/apps/01M6E4RSAVM6Y9SK77Y3DDSTHG/ppnz7n247pmqc11x8g-lg-8416410c.webp",
+   "position": 15,
+   "caption": "Tool selection modal with GitHub and Slack checked and the Next button now active."
+  },
+  {
+   "file": "media/apps/01M6E4RSAVM6Y9SK77Y3DDSTHG/ppqfkpq9zp0vn2v53d-lg-880f3938.webp",
+   "position": 16,
+   "caption": "Onboarding modal asking which features to try, with a grid of selectable feature options."
+  },
+  {
+   "file": "media/apps/01M6E4RSAVM6Y9SK77Y3DDSTHG/ppbkxz1hn5y6e3vn6d-lg-2b667bfd.webp",
+   "position": 17,
+   "caption": "Onboarding modal asking which features to try, with a grid of selectable feature options and a progress bar."
+  },
+  {
+   "file": "media/apps/01M6E4RSAVM6Y9SK77Y3DDSTHG/ppx0gpmxrgm7qjw8yy-lg-924c008e.webp",
+   "position": 18,
+   "caption": "Onboarding modal asking for a workspace name, with an empty text field and a Finish button."
+  },
+  {
+   "file": "media/apps/01M6E4RSAVM6Y9SK77Y3DDSTHG/ppb2bq8r89q4kphv3t-lg-9dee0a23.webp",
+   "position": 19,
+   "caption": "Workspace name field filled in, with a hint to press enter to continue and a Finish button."
+  },
+  {
+   "file": "media/apps/01M6E4RSAVM6Y9SK77Y3DDSTHG/pp9kxt774vr1rrsaff-lg-8eb7417f.webp",
+   "position": 20,
+   "caption": "Workspace naming modal submitting, with a full progress bar, a spinner button and a closing message."
+  }
+ ]
+}

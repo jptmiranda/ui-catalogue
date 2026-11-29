@@ -1,0 +1,115 @@
+{
+ "id": "01M677NC159WY3H2AF3BNKV355",
+ "slug": "starbucks",
+ "name": "Starbucks",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "product detail",
+  "payment method",
+  "order detail"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/starbucks",
+ "screens": [
+  {
+   "file": "media/apps/01M677NC159WY3H2AF3BNKV355/pp30ftak5zk6a5yqv7-lg-1a6d05be.webp",
+   "position": 1,
+   "caption": "App splash screen displaying brand logo centered over a colorful iced beverage."
+  },
+  {
+   "file": "media/apps/01M677NC159WY3H2AF3BNKV355/ppvya2ehtmpqvagx15-lg-7ee45ffe.webp",
+   "position": 2,
+   "caption": "Welcome modal highlighting rewards benefits with actions to join now or sign in."
+  },
+  {
+   "file": "media/apps/01M677NC159WY3H2AF3BNKV355/ppv7j2zhtdrpfkmeyf-lg-7b50a453.webp",
+   "position": 3,
+   "caption": "Sign up form asking for personal info, gift card details, security, and terms acceptance."
+  },
+  {
+   "file": "media/apps/01M677NC159WY3H2AF3BNKV355/ppcnd7rmcqa38nzkbt-lg-53d51030.webp",
+   "position": 4,
+   "caption": "Sign up form with completed name and email fields."
+  },
+  {
+   "file": "media/apps/01M677NC159WY3H2AF3BNKV355/pp1dz9bat39kn9erv7-lg-714e0526.webp",
+   "position": 5,
+   "caption": "Sign up screen with expanded section to input gift card number and security code."
+  },
+  {
+   "file": "media/apps/01M677NC159WY3H2AF3BNKV355/pp163n19wbp28w2pfb-lg-ff94c10f.webp",
+   "position": 6,
+   "caption": "Bottom of sign up form with opt-in checkboxes and disabled continue button."
+  },
+  {
+   "file": "media/apps/01M677NC159WY3H2AF3BNKV355/ppcdjy59jbnvzkyfba-lg-8fd78bfd.webp",
+   "position": 7,
+   "caption": "Terms of use section in registration with all checkboxes selected and active continue button."
+  },
+  {
+   "file": "media/apps/01M677NC159WY3H2AF3BNKV355/pp1ct2gcjh1wc3b5sk-lg-4f9ff405.webp",
+   "position": 8,
+   "caption": "Pre-permission explanation screen for personalized ads and activity tracking."
+  },
+  {
+   "file": "media/apps/01M677NC159WY3H2AF3BNKV355/ppxmej4b85jj1ya49j-lg-49b7f090.webp",
+   "position": 9,
+   "caption": "Rewards program welcome screen with a dark green background and a status button."
+  },
+  {
+   "file": "media/apps/01M677NC159WY3H2AF3BNKV355/ppt0nx7v1zxfnffxkt-lg-3ed73e31.webp",
+   "position": 10,
+   "caption": "Rewards tier onboarding screen explaining Green status with illustrated tier badges."
+  },
+  {
+   "file": "media/apps/01M677NC159WY3H2AF3BNKV355/pppt8jxetgckt9smfq-lg-36dfb47b.webp",
+   "position": 11,
+   "caption": "Level progression tutorial screen showing progress toward Gold status with an illustration."
+  },
+  {
+   "file": "media/apps/01M677NC159WY3H2AF3BNKV355/ppa2a39cbnfynnvd39-lg-606ec08d.webp",
+   "position": 12,
+   "caption": "App home feed with star balance banner, promotional drinks card, and bottom navigation bar."
+  },
+  {
+   "file": "media/apps/01M677NC159WY3H2AF3BNKV355/pp1y8ethkcrskc4xjg-lg-975055d3.webp",
+   "position": 13,
+   "caption": "Home screen showing rewards star balance, bonus challenge promotion, and scan in store button."
+  },
+  {
+   "file": "media/apps/01M677NC159WY3H2AF3BNKV355/ppwzt57sp07xwjbgz9-lg-375c953c.webp",
+   "position": 14,
+   "caption": "Home screen feed showing payment and ordering shortcuts above featured drink cards."
+  },
+  {
+   "file": "media/apps/01M677NC159WY3H2AF3BNKV355/pp9a1802hb5nz5qjg9-lg-9d634100.webp",
+   "position": 15,
+   "caption": "Home screen feed with an eGift card promo card and featured refresher beverages."
+  },
+  {
+   "file": "media/apps/01M677NC159WY3H2AF3BNKV355/pp6v039wmzj0v0faj4-lg-5e6259aa.webp",
+   "position": 16,
+   "caption": "Home screen section displaying a rewards welcome banner and horizontal quick reorder shortcuts."
+  },
+  {
+   "file": "media/apps/01M677NC159WY3H2AF3BNKV355/ppcyw7j67apt5h7f1n-lg-02584d9e.webp",
+   "position": 17,
+   "caption": "Home screen showing favorites to reorder with a floating checkout button overlay."
+  },
+  {
+   "file": "media/apps/01M677NC159WY3H2AF3BNKV355/ppefp55a268qk08tv3-lg-ea711252.webp",
+   "position": 18,
+   "caption": "Inbox messages tab showing an empty state with an illustration of a mailbox."
+  },
+  {
+   "file": "media/apps/01M677NC159WY3H2AF3BNKV355/ppz3tcjsnx5rywrxvy-lg-5cd4377a.webp",
+   "position": 19,
+   "caption": "Inbox screen displaying an unread rewards welcome notification message card."
+  },
+  {
+   "file": "media/apps/01M677NC159WY3H2AF3BNKV355/ppdqs95zexwstc1bv4-lg-a0c545c1.webp",
+   "position": 20,
+   "caption": "Empty inbox screen displaying a confirmation toast to undo message removal."
+  }
+ ]
+}

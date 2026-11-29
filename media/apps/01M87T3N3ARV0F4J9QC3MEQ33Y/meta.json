@@ -1,0 +1,115 @@
+{
+ "id": "01M87T3N3ARV0F4J9QC3MEQ33Y",
+ "slug": "capcut",
+ "name": "CapCut",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "media editor",
+  "video player",
+  "signup"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/capcut",
+ "screens": [
+  {
+   "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp8vat7wvbbxn4n78g-lg-2fe057e6.webp",
+   "position": 1,
+   "caption": "Splash screen with the app logo centered on a white background."
+  },
+  {
+   "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppmwbjsf3dqxq1xe1y-lg-0c1d9227.webp",
+   "position": 2,
+   "caption": "Terms and privacy agreement dialog appearing over an onboarding questionnaire."
+  },
+  {
+   "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppjt984v1q46c75f4s-lg-657a07fc.webp",
+   "position": 3,
+   "caption": "Multiple-choice questionnaire asking what type of content to create."
+  },
+  {
+   "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppet0fjjt11t1260n9-lg-ebb0cf8c.webp",
+   "position": 4,
+   "caption": "Questionnaire step asking what the user will use the video editor for."
+  },
+  {
+   "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp82d86cwjwacq1v3n-lg-8a12a811.webp",
+   "position": 5,
+   "caption": "Questionnaire step with video editing tools option selected and active confirmation button."
+  },
+  {
+   "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppy652n7fnzpkp7jtm-lg-fa44ca47.webp",
+   "position": 6,
+   "caption": "Video editor home screen featuring quick actions, editing tools grid, and empty projects list."
+  },
+  {
+   "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppznftvx05ckh93bwz-lg-92a550f4.webp",
+   "position": 7,
+   "caption": "User profile screen with a prompt to sign in, a Pro subscription banner, and menu options."
+  },
+  {
+   "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppy7wxcty20brybf4y-lg-09737448.webp",
+   "position": 8,
+   "caption": "Login screen displaying third-party and email sign-in options below the brand logo."
+  },
+  {
+   "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppb36d6bh5wdtdkgp4-lg-4726a374.webp",
+   "position": 9,
+   "caption": "Sign-in form with email and password input fields and an on-screen keyboard."
+  },
+  {
+   "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppjy4j6b5gee39egyn-lg-55f054f7.webp",
+   "position": 10,
+   "caption": "Email registration screen with an email text input and suggested domain chips."
+  },
+  {
+   "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pphbbg2sqat09gze6y-lg-d36a9932.webp",
+   "position": 11,
+   "caption": "Email input screen filled with an address and an active continue button."
+  },
+  {
+   "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppg63x8wt5frcwa2kh-lg-7e049dab.webp",
+   "position": 12,
+   "caption": "Verification screen displaying six-digit code entry boxes and a numeric keypad."
+  },
+  {
+   "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppfcp8xx2wwgmjpex6-lg-45da92fb.webp",
+   "position": 13,
+   "caption": "Verification code screen showing an in-progress loading indicator overlay."
+  },
+  {
+   "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppfnn014hh8jyz4qne-lg-e0c4e8ba.webp",
+   "position": 14,
+   "caption": "Password setup screen with an input field and password criteria instructions."
+  },
+  {
+   "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppcktqp64appc9319c-lg-8e6f00e5.webp",
+   "position": 15,
+   "caption": "Password creation field with character requirements and a continue button."
+  },
+  {
+   "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp13jtrxw9qqqpnb7j-lg-bc1194f9.webp",
+   "position": 16,
+   "caption": "Birthday entry form with month, day, and year wheel picker."
+  },
+  {
+   "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pptnmtsgb5jjfv8mqs-lg-6fc3db45.webp",
+   "position": 17,
+   "caption": "Date of birth selection with date picker wheel active."
+  },
+  {
+   "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppb8p7m3xp5s18j61b-lg-720a396b.webp",
+   "position": 18,
+   "caption": "Completed birthday inputs showing selected year and date."
+  },
+  {
+   "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppf5ebv0xh67wcpyts-lg-a71dc1d7.webp",
+   "position": 19,
+   "caption": "Empty nickname entry field with character counter and on-screen keyboard."
+  },
+  {
+   "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppkbtrxr0t92my0628-lg-0ca93ff3.webp",
+   "position": 20,
+   "caption": "Nickname input with entered text and an active confirmation button."
+  }
+ ]
+}

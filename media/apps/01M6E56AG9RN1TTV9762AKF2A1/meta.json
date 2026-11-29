@@ -1,0 +1,115 @@
+{
+ "id": "01M6E56AG9RN1TTV9762AKF2A1",
+ "slug": "customer-io-web",
+ "name": "Customer.io",
+ "platform": "web",
+ "screen_count": 20,
+ "screen_topics": [
+  "canvas",
+  "dashboard",
+  "media editor"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/customer-io-web",
+ "screens": [
+  {
+   "file": "media/apps/01M6E56AG9RN1TTV9762AKF2A1/ppbt5zyyv51at50sp2-lg-706c4b37.webp",
+   "position": 1,
+   "caption": "Landing page hero section with product tagline, call-to-action buttons, and preview mockup."
+  },
+  {
+   "file": "media/apps/01M6E56AG9RN1TTV9762AKF2A1/ppc9whecfk7eawdjpr-lg-632c8f32.webp",
+   "position": 2,
+   "caption": "Sign up card with a Google authentication button and an email address text field."
+  },
+  {
+   "file": "media/apps/01M6E56AG9RN1TTV9762AKF2A1/pp0yepxpyrx3j4phfw-lg-df16386f.webp",
+   "position": 3,
+   "caption": "Sign up form card with filled email field and next step button enabled."
+  },
+  {
+   "file": "media/apps/01M6E56AG9RN1TTV9762AKF2A1/ppapf2cz661brs7znp-lg-af336a1d.webp",
+   "position": 4,
+   "caption": "Email verification screen with six-digit PIN code input boxes and shortcut to Gmail."
+  },
+  {
+   "file": "media/apps/01M6E56AG9RN1TTV9762AKF2A1/ppfkw6gzb20t9h98rp-lg-a32ab5dd.webp",
+   "position": 5,
+   "caption": "Verification code input screen with partially entered digits and disabled confirmation button."
+  },
+  {
+   "file": "media/apps/01M6E56AG9RN1TTV9762AKF2A1/ppwty0gqpnzts22gat-lg-0d6c1892.webp",
+   "position": 6,
+   "caption": "Password creation step with a password input field and a disabled next button."
+  },
+  {
+   "file": "media/apps/01M6E56AG9RN1TTV9762AKF2A1/pp12asekwz5swctr43-lg-63aa8b5c.webp",
+   "position": 7,
+   "caption": "Password creation form showing validation error message and password confirmation field."
+  },
+  {
+   "file": "media/apps/01M6E56AG9RN1TTV9762AKF2A1/ppwpt7h2fz3kaq03fr-lg-452c2f38.webp",
+   "position": 8,
+   "caption": "Password creation form displaying unmasked password text with validation error guidelines."
+  },
+  {
+   "file": "media/apps/01M6E56AG9RN1TTV9762AKF2A1/ppa5mamd0btgjc00gs-lg-a0705a10.webp",
+   "position": 9,
+   "caption": "Password creation form with password strength indicator and confirmation input."
+  },
+  {
+   "file": "media/apps/01M6E56AG9RN1TTV9762AKF2A1/pp1n5r3nqea5w1frhn-lg-2c46989f.webp",
+   "position": 10,
+   "caption": "Account setup form requesting user name, role, company name, and website."
+  },
+  {
+   "file": "media/apps/01M6E56AG9RN1TTV9762AKF2A1/pp9yr5z94vfb6897hs-lg-c5ef177c.webp",
+   "position": 11,
+   "caption": "Account setup form with an open dropdown menu to select a job role."
+  },
+  {
+   "file": "media/apps/01M6E56AG9RN1TTV9762AKF2A1/ppccc6tt44rcw1kb40-lg-b91a6c4d.webp",
+   "position": 12,
+   "caption": "Account setup form displaying selected role and empty company fields."
+  },
+  {
+   "file": "media/apps/01M6E56AG9RN1TTV9762AKF2A1/pp4rzy932sv126bnmx-lg-19b6157e.webp",
+   "position": 13,
+   "caption": "Completed account setup form with company information filled and an active continue button."
+  },
+  {
+   "file": "media/apps/01M6E56AG9RN1TTV9762AKF2A1/pp2fy73ntpba0s13j2-lg-ae782126.webp",
+   "position": 14,
+   "caption": "Onboarding survey with use-case checkboxes and data center region options."
+  },
+  {
+   "file": "media/apps/01M6E56AG9RN1TTV9762AKF2A1/pp8ksq4d85xvb05yhk-lg-6a711aec.webp",
+   "position": 15,
+   "caption": "Onboarding personalization step with selected use cases and data center region chosen."
+  },
+  {
+   "file": "media/apps/01M6E56AG9RN1TTV9762AKF2A1/ppjjke5tp7p5891zzh-lg-9da69978.webp",
+   "position": 16,
+   "caption": "Onboarding questionnaire asking about communication opt-in methods and channel preferences."
+  },
+  {
+   "file": "media/apps/01M6E56AG9RN1TTV9762AKF2A1/ppxy3hrz7y4p1yt6p5-lg-f1165773.webp",
+   "position": 17,
+   "caption": "Onboarding survey asking how contacts opt in, intended channels, and estimated email volume."
+  },
+  {
+   "file": "media/apps/01M6E56AG9RN1TTV9762AKF2A1/ppeedjzba3ptrzg50j-lg-1330c99d.webp",
+   "position": 18,
+   "caption": "Completed onboarding survey with selected communication channels and an active finish button."
+  },
+  {
+   "file": "media/apps/01M6E56AG9RN1TTV9762AKF2A1/ppj6gnr3p2f5ne1s3v-lg-1faa77da.webp",
+   "position": 19,
+   "caption": "Minimalist loading screen with a spinner animation and loading text."
+  },
+  {
+   "file": "media/apps/01M6E56AG9RN1TTV9762AKF2A1/pps2mg2ehemkvztyn0-lg-d7a0866d.webp",
+   "position": 20,
+   "caption": "Workspace setup dashboard with an onboarding checklist, setup tasks, and side navigation."
+  }
+ ]
+}

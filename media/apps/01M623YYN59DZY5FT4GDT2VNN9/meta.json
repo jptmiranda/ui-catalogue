@@ -1,0 +1,115 @@
+{
+ "id": "01M623YYN59DZY5FT4GDT2VNN9",
+ "slug": "apple-store",
+ "name": "Apple Store",
+ "platform": "mobile",
+ "screen_count": 20,
+ "screen_topics": [
+  "product detail",
+  "checkout",
+  "event detail"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/apple-store",
+ "screens": [
+  {
+   "file": "media/apps/01M623YYN59DZY5FT4GDT2VNN9/pp6yaqsqarrj3747pz-lg-ae12e663.webp",
+   "position": 1,
+   "caption": "Black Apple logo centered on a plain white launch background."
+  },
+  {
+   "file": "media/apps/01M623YYN59DZY5FT4GDT2VNN9/pppsedm1972my577jp-lg-ece4b436.webp",
+   "position": 2,
+   "caption": "Products tab with category tiles for iPhone, Watch and iPad, accessory chips and a featured phone card."
+  },
+  {
+   "file": "media/apps/01M623YYN59DZY5FT4GDT2VNN9/pphbhg03c9vvp6f1mw-lg-aa3f8331.webp",
+   "position": 3,
+   "caption": "Product category row scrolled sideways to Apple TV, HomePod and AirTag tiles above accessory chips."
+  },
+  {
+   "file": "media/apps/01M623YYN59DZY5FT4GDT2VNN9/ppymcqz3zvqcnxaz64-lg-ab32f489.webp",
+   "position": 4,
+   "caption": "Accessory filter chips scrolled to Charging, Cases & Protection, Audio and Beats under product tiles."
+  },
+  {
+   "file": "media/apps/01M623YYN59DZY5FT4GDT2VNN9/pp96thayc8ftabk630-lg-9708d0e7.webp",
+   "position": 5,
+   "caption": "Large featured iPhone 17 Pro card with product photo, starting price and Buy button."
+  },
+  {
+   "file": "media/apps/01M623YYN59DZY5FT4GDT2VNN9/ppyrabcg278yfvfzww-lg-5516d49d.webp",
+   "position": 6,
+   "caption": "Mother's Day picks carousel with an accessories gift card and a Ways to save section below."
+  },
+  {
+   "file": "media/apps/01M623YYN59DZY5FT4GDT2VNN9/ppfh6hpc0r8r7vy3fm-lg-fa1c4dc2.webp",
+   "position": 7,
+   "caption": "Gift carousel card for Apple Watch Series 11 with color swatches, New label, price and bookmark icon."
+  },
+  {
+   "file": "media/apps/01M623YYN59DZY5FT4GDT2VNN9/ppstnm8efxf3bzj958-lg-76426a4f.webp",
+   "position": 8,
+   "caption": "Ways to save section with a Trade In card offering credit toward a new device."
+  },
+  {
+   "file": "media/apps/01M623YYN59DZY5FT4GDT2VNN9/ppwq8qpfqmhtec8yac-lg-cb65a45f.webp",
+   "position": 9,
+   "caption": "Products tab with a swipeable free delivery promo above a Shop for your devices section showing an iPhone."
+  },
+  {
+   "file": "media/apps/01M623YYN59DZY5FT4GDT2VNN9/ppchyf3ehndzg699g9-lg-76d9cc7b.webp",
+   "position": 10,
+   "caption": "Products tab carousel on its second slide promoting free engraving with emoji, names and numbers."
+  },
+  {
+   "file": "media/apps/01M623YYN59DZY5FT4GDT2VNN9/ppgfa3a2sfcjva5st6-lg-a47a3406.webp",
+   "position": 11,
+   "caption": "Grid of iPhone accessory cards with photos, prices, color swatches and bookmark icons above a See all button."
+  },
+  {
+   "file": "media/apps/01M623YYN59DZY5FT4GDT2VNN9/ppjw4ypjt0at7ccdjm-lg-4bdd4fd1.webp",
+   "position": 12,
+   "caption": "Enjoy the Apple experience carousel with a card offering three months of Apple Music free."
+  },
+  {
+   "file": "media/apps/01M623YYN59DZY5FT4GDT2VNN9/pppbr6hg5dphgy1r72-lg-be9bc97b.webp",
+   "position": 13,
+   "caption": "Need help deciding section with specialist photo, chat and phone options, and a turn on notifications card."
+  },
+  {
+   "file": "media/apps/01M623YYN59DZY5FT4GDT2VNN9/ppjpjkrka5v8jdyw1c-lg-d5ec5153.webp",
+   "position": 14,
+   "caption": "Visit an Apple Store carousel of store cards with photos, distance and opening hours, plus a find store link."
+  },
+  {
+   "file": "media/apps/01M623YYN59DZY5FT4GDT2VNN9/ppcsgpfkja5dt4d3jg-lg-0a37fbcb.webp",
+   "position": 15,
+   "caption": "iPhone category page with a large swipeable iPhone 17 Pro card, starting price and Buy button."
+  },
+  {
+   "file": "media/apps/01M623YYN59DZY5FT4GDT2VNN9/pp94cfw8sd4c7y3ees-lg-c2d9e795.webp",
+   "position": 16,
+   "caption": "Swiped product carousel showing an iPhone Air card with a starting price and Buy button."
+  },
+  {
+   "file": "media/apps/01M623YYN59DZY5FT4GDT2VNN9/ppeja9vxdm1ydak047-lg-d755cdec.webp",
+   "position": 17,
+   "caption": "iPhone model list with product images, names and starting prices under a delivery notice."
+  },
+  {
+   "file": "media/apps/01M623YYN59DZY5FT4GDT2VNN9/pp2p57r591h743zanh-lg-fad89994.webp",
+   "position": 18,
+   "caption": "Compare iPhone models section with links, hands holding two phones, and an Apple Arcade promo banner."
+  },
+  {
+   "file": "media/apps/01M623YYN59DZY5FT4GDT2VNN9/pp1k1cs9xa6k6yczcc-lg-12416165.webp",
+   "position": 19,
+   "caption": "Chat prompt with message bubbles and a Chat Now button, above a Powerbeats promo banner."
+  },
+  {
+   "file": "media/apps/01M623YYN59DZY5FT4GDT2VNN9/ppsaefh972rarmekjy-lg-0a6dd6cd.webp",
+   "position": 20,
+   "caption": "Swipeable accessory card showing a TechWoven phone case with price, color swatches and bookmark."
+  }
+ ]
+}
