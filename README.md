@@ -18,6 +18,9 @@ If you made something in here and want it removed, [open an issue](https://githu
 |---|---|
 | **[Catalogue](catalogue/README.md)** | Markdown pages by section and category, with previews, creators and source links |
 | **[Wiki](https://github.com/Danil0v3s/ui-catalogue/wiki)** | The same catalogue as a wiki, with a sidebar |
+| **[Tags](tags/README.md)** | 374 tags (Dark mode, Fintech, Hover effect, Bento grid…) with every design that uses them |
+| **[Creators](creators/README.md)** | 2,919 creators, A to Z, with their designs and profile links |
+| **[Data](data/README.md)** | Clean JSON / JSONL indexes for scripts and AI agents |
 | **Local gallery** | Searchable, filterable grid with a video player (see below) |
 
 | Section | Designs |
@@ -29,6 +32,17 @@ If you made something in here and want it removed, [open an issue](https://githu
 | [Apps & Screenshots](catalogue/Apps-and-Screenshots.md) | 469 |
 | [Ads](catalogue/Ads.md) | 299 |
 | [Apps](catalogue/Apps.md) | 192 apps, 3,840 screens |
+
+## For AI agents
+
+The repo is built to be searched by agents (Claude Code, Cursor, Codex, ChatGPT and the like):
+
+- **[AGENTS.md](AGENTS.md)** explains the layout, gives ready-made `jq` / `grep` / Python recipes and the attribution rules. `CLAUDE.md` points to it.
+- **[llms.txt](llms.txt)** is a short map of the repo for LLMs ([llmstxt.org](https://llmstxt.org) format).
+- **[data/](data/README.md)** has one clean record per design, app and screen, plus tag, creator and taxonomy indexes, with a full field reference.
+- **`media/designs/<id>/meta.json`** sits next to every file, so an agent that lands in a media folder knows what it's looking at.
+
+Example: ask your agent to *"find dark-mode fintech dashboards in ui-catalogue and show me the posters"*. It reads AGENTS.md, filters `data/designs.jsonl` and opens only the matching images.
 
 ### Local gallery
 
@@ -51,18 +65,20 @@ git sparse-checkout set --no-cone '/*' '!*.mp4' '!*.webm'
 ## What's in the repo
 
 ```
-media/            13,991 images (WebP) and videos (MP4/WebM), by pixlpin's design and app IDs
-output/           the data
-  designs.csv       title, description, category, creator, source, keywords, media URLs, date
-  apps.csv          app name and page
-  app_screens.csv   20 screens per app with captions
-  hubs.csv          category and listing pages
-  pages.jsonl       raw structured data from all 6,707 pages
-catalogue/        the Markdown catalogue
+AGENTS.md         guide for AI agents: layout, search recipes, attribution
+llms.txt          short repo map for LLMs
+data/             clean indexes: designs.jsonl, apps.jsonl, screens.jsonl, tags, creators, taxonomy
+media/            13,991 images (WebP) and videos (MP4/WebM)
+  designs/<id>/     one folder per design, with meta.json
+  apps/<id>/        one folder per app, with meta.json
+catalogue/        Markdown catalogue by section and category, with previews
+tags/             one page per tag
+creators/         creators A to Z
+output/           raw crawl: pages.jsonl and CSVs
 gallery/data.json index used by the local gallery
 index.html        the local gallery
 raw/              sitemaps the crawl started from
-scripts/          everything used to build this
+scripts/          everything used to build this (see scripts/README.md)
 ```
 
 ## Rebuilding it
@@ -74,6 +90,7 @@ python3 scripts/crawl.py raw output            # fetch every sitemap page (resum
 python3 scripts/flatten.py output              # pages.jsonl -> CSVs
 python3 scripts/download_media.py output/pages.jsonl media   # images and videos (resumable)
 python3 scripts/build_index.py .               # CSVs -> gallery/data.json
+python3 scripts/build_ai_index.py              # CSVs -> data/, meta.json files, tags/, creators/
 python3 scripts/build_catalogue.py             # data.json -> catalogue/ and wiki/
 ```
 
