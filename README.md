@@ -31,7 +31,7 @@ If you made something in here and want it removed, [open an issue](https://githu
 | [Motion](catalogue/Motion.md) | 520 |
 | [Apps & Screenshots](catalogue/Apps-and-Screenshots.md) | 469 |
 | [Ads](catalogue/Ads.md) | 299 |
-| [Apps](catalogue/Apps.md) | 192 apps, 66,846 screens |
+| [Apps](catalogue/Apps.md) · [A–Z](catalogue/Apps-A-Z.md) | 192 apps, 66,846 screens |
 
 ## For AI agents
 
