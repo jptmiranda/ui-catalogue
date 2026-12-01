@@ -4,7 +4,7 @@ Guide for AI agents and tools working with this repository. Humans: see [README.
 
 ## What this repo is
 
-A design reference library: **5,627 designs** (1,147 images, 4,480 videos) across 6 sections and 136 categories, plus **192 apps** with **3,840 captioned screens**. Every design has a title, description, tags, creator and, usually, a link to the original post. All media files are in the repo.
+A design reference library: **5,627 designs** (1,147 images, 4,480 videos) across 6 sections and 136 categories, plus **192 apps** with **66,846 captioned screens**. Every design has a title, description, tags, creator and, usually, a link to the original post. All media files are in the repo.
 
 Use it to find visual references for UI work, such as "dark-mode fintech dashboards", "onboarding flows on mobile" or "hover effects on cards". Search the data and read the descriptions, captions and tags first, then open only the media you need.
 

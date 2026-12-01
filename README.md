@@ -31,7 +31,7 @@ If you made something in here and want it removed, [open an issue](https://githu
 | [Motion](catalogue/Motion.md) | 520 |
 | [Apps & Screenshots](catalogue/Apps-and-Screenshots.md) | 469 |
 | [Ads](catalogue/Ads.md) | 299 |
-| [Apps](catalogue/Apps.md) | 192 apps, 3,840 screens |
+| [Apps](catalogue/Apps.md) | 192 apps, 66,846 screens |
 
 ## For AI agents
 
@@ -83,7 +83,7 @@ scripts/          everything used to build this (see scripts/README.md)
 
 ## Rebuilding it
 
-All of it comes from pixlpin's public pages and sitemaps. Nothing was taken from logged-in areas or the `/api/` paths their robots.txt excludes.
+The designs and the first 20 screens of each app come from pixlpin's public pages and sitemaps. The rest of the app screens come from the screen lists pixlpin loads for signed-in users (`/api/apps/<slug>/screens`), fetched with a free account.
 
 ```bash
 python3 scripts/crawl.py raw output            # fetch every sitemap page (resumable)
@@ -94,4 +94,4 @@ python3 scripts/build_ai_index.py              # CSVs -> data/, meta.json files,
 python3 scripts/build_catalogue.py             # data.json -> catalogue/ and wiki/
 ```
 
-App pages only include their first 20 screens without logging in, so that's what's here for each app.
+Every listed screen of every app is here. The first 20 of each app are full size; the rest are pixlpin's 480px versions. That's readable for mobile apps, but small for desktop screenshots, so the web apps' full-size screens may be added later. 68 screens that pixlpin itself fails to serve are missing.
