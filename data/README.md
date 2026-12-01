@@ -58,7 +58,7 @@ The same record for a single item is in `media/designs/<id>/meta.json` and `medi
 | `id` | string | Folder name in `media/apps/` |
 | `slug`, `name` | string | |
 | `platform` | `"web"` or `"mobile"` | |
-| `screen_count` | int | Screens included (up to 20) |
+| `screen_count` | int | Screens included |
 | `screen_topics` | string[] | Main flows covered, e.g. `["checkout", "verification"]` |
 | `pixlpin_url` | string | |
 | `screens` | object[] | `{file, position, caption}`, in app order |
