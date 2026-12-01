@@ -3,7 +3,7 @@
  "slug": "one-year-xa8k",
  "name": "one year",
  "platform": "mobile",
- "screen_count": 20,
+ "screen_count": 25,
  "screen_topics": [
   "home",
   "note detail",
@@ -110,6 +110,31 @@
    "file": "media/apps/01M8E8CEAKYN6XRBVW5A21SK3Y/pphr5mka9pz07ar1n2-lg-0cc98a4a.webp",
    "position": 20,
    "caption": "Daily journal entry screen displaying written memory text with bottom view toggle controls."
+  },
+  {
+   "file": "media/apps/01M8E8CEAKYN6XRBVW5A21SK3Y/ppddtm3rrnskrrtdvy-sm-5ae773ce.webp",
+   "position": 21,
+   "caption": "Settings screen with an open time picker wheel set to 5:00 PM for daily reminder notifications."
+  },
+  {
+   "file": "media/apps/01M8E8CEAKYN6XRBVW5A21SK3Y/ppkcjnv5grd7e51vjh-sm-e808f128.webp",
+   "position": 22,
+   "caption": "Settings screen displaying a time picker wheel scrolled to 8:00 PM to adjust reminder alerts."
+  },
+  {
+   "file": "media/apps/01M8E8CEAKYN6XRBVW5A21SK3Y/ppcpck3ra5xh1st7dy-sm-fe6099f3.webp",
+   "position": 23,
+   "caption": "Settings page showing the updated notification reminder time saved to 8:00 PM."
+  },
+  {
+   "file": "media/apps/01M8E8CEAKYN6XRBVW5A21SK3Y/ppfrxv6jetpakn7srs-sm-02a8382a.webp",
+   "position": 24,
+   "caption": "Home screen widget previews showing daily growth doodles and a year grid tracker."
+  },
+  {
+   "file": "media/apps/01M8E8CEAKYN6XRBVW5A21SK3Y/ppzrfqkt452900r8dn-sm-5ff29296.webp",
+   "position": 25,
+   "caption": "Dark-themed home screen widget previews showing a year dot grid countdown."
   }
  ]
 }
