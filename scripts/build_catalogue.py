@@ -16,6 +16,7 @@ RAW = f"https://raw.githubusercontent.com/{REPO}/main/"
 data = json.load(open(os.path.join(ROOT, "gallery/data.json")))
 designs, apps = data["designs"], data["apps"]
 
+SHOTS = 100  # screens per app page
 SECTION_ORDER = ["Apps & Screenshots", "Sites", "UI Elements", "Motion", "Graphic", "Ads", "Other"]
 
 def slug(*parts):
@@ -87,20 +88,27 @@ def build(t):
 
     # Apps
     index += [f"## [Apps]({t.page('Apps')}) · {len(apps)}", "",
-              "Real product screens, 20 per app.", ""]
+              f"Real product screens, {sum(len(a['sc']) for a in apps):,} in all.", ""]
     ap = ["# Apps", "", f"{len(apps)} apps, {sum(len(a['sc']) for a in apps):,} screens.", "",
           "| Preview | App | Screens |", "|---|---|---:|"]
     for a in sorted(apps, key=lambda a: a["n"].lower()):
         page = "App-" + slug(a["n"])
         ap.append(f'| <img src="{t.media(a["sc"][0]["m"])}" width="120" alt=""> | [{cell(a["n"])}]({t.page(page)}) | {len(a["sc"])} |')
-        shots = ["| | |", "|---|---|"]
-        for i in range(0, len(a["sc"]), 2):
-            pair = a["sc"][i:i + 2]
-            shots.append("| " + " | ".join(
-                f'<a href="{t.media(s["m"])}"><img src="{t.media(s["m"])}" width="360" alt=""></a><br><sub>{cell(s["c"])}</sub>'
-                for s in pair) + (" | |" if len(pair) == 1 else " |"))
-        t.write(page, "\n".join([f"# {a['n']}", "", f"{len(a['sc'])} screens.", "",
-                                 f"[Back to Apps]({t.page('Apps')})", "", *shots]))
+        names = [page] + [f"{page}-{n}" for n in range(2, (len(a["sc"]) - 1) // SHOTS + 2)]
+        for n, name in enumerate(names):
+            chunk = a["sc"][n * SHOTS:(n + 1) * SHOTS]
+            nav = (" · ".join(f"**{i + 1}**" if i == n else f"[{i + 1}]({t.page(nm)})" for i, nm in enumerate(names))
+                   if len(names) > 1 else "")
+            shots = ["| | |", "|---|---|"]
+            for i in range(0, len(chunk), 2):
+                pair = chunk[i:i + 2]
+                shots.append("| " + " | ".join(
+                    f'<a href="{t.media(s["m"])}"><img src="{t.media(s["m"])}" width="360" alt=""></a><br><sub>{cell(s["c"])}</sub>'
+                    for s in pair) + (" | |" if len(pair) == 1 else " |"))
+            head = f"Screens {n * SHOTS + 1}–{n * SHOTS + len(chunk)} of {len(a['sc'])}." if nav else f"{len(a['sc'])} screens."
+            t.write(name, "\n".join([f"# {a['n']}", "", head, "",
+                                     f"[Back to Apps]({t.page('Apps')})" + (f" · Page {nav}" if nav else ""), "", *shots,
+                                     *(["", f"Page {nav}"] if nav else [])]))
     t.write("Apps", "\n".join(ap))
 
     if t.wiki:
